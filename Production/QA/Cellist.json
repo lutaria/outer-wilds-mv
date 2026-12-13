@@ -1,0 +1,20 @@
+{
+ "name": "Cellist",
+ "kind": "actor",
+ "bones": 56,
+ "joints": 4,
+ "triangles": 107258,
+ "materials": 32,
+ "frames": 120,
+ "pmx_max_coord_delta": 6.765536602060251e-07,
+ "pmx_max_bone_delta": 5.21540641784668e-07,
+ "blend_max_bone_delta": 5.21540641784668e-07,
+ "blended_pmx_vertices": 7480,
+ "hashes": {
+  "Cellist.vmd": "9524ac18741eaa7605021d6cd0bc076482f05639ae8d5871453af74552c8fca8",
+  "Cellist.pmx": "a5540bc745bebd16b1137d86a898344abbe286efe3a43c2b507774d96ff6f615",
+  "Cellist.blend": "b6f67630268a589b69a3f60676ef5024ad460d5b3ea73435c490f9c6c3a5f98e",
+  "Cellist.png": "ad7d2cd0960507db7ac0d5a226152fa6bd8af55092d420fe906fbf31f91b5122",
+  "Cellist.glb": "00a02ea06c13a721766d6e74e73fe0e7f1970c3dd59f56241baebcf7e8243c94"
+ }
+}

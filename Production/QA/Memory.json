@@ -1,0 +1,20 @@
+{
+ "name": "Memory",
+ "kind": "prop",
+ "bones": 6,
+ "joints": 3,
+ "triangles": 21848,
+ "materials": 13,
+ "frames": 120,
+ "pmx_max_coord_delta": 2.9802322387695312e-08,
+ "pmx_max_bone_delta": 2.9802322387695312e-08,
+ "blend_max_bone_delta": 2.9802322387695312e-08,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Memory.png": "8f70836b2f0764f704207b76cf3528a7b976f4f9737492bb78025d3d25047ee9",
+  "Memory.pmx": "06505e93fa31971571a4a2fdc17df451c42a25aa4956e8cfbc9d7a26297d139c",
+  "Memory.blend": "7b8b9df915fab92756865d35505fff6c927b43450fe2f92d265ac13777fbfa9b",
+  "Memory.vmd": "cd51884cf121e3bf0c03158e50b18f5ccb996d50f24aa6f9148e96b651d06459",
+  "Memory.glb": "18dca3a94daf4b41831092843107dd9f10d86b9e054d0a09db4e443e84a721c5"
+ }
+}

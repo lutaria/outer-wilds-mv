@@ -1,0 +1,20 @@
+{
+ "name": "Stranger",
+ "kind": "scene",
+ "bones": 3,
+ "joints": 1,
+ "triangles": 181216,
+ "materials": 12,
+ "frames": 120,
+ "pmx_max_coord_delta": 5.252026262780873e-07,
+ "pmx_max_bone_delta": 2.9802322387695312e-08,
+ "blend_max_bone_delta": 5.960464477539063e-08,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Stranger.pmx": "ca1ba546be2b698fb92a4d0b4705b6acdb9438806516c66a6087775ccd766132",
+  "Stranger.vmd": "f7aab15b1b4fa45a1b778ac00d2f22a401ca1a2aff65af638f0eaaaf5e015d20",
+  "Stranger.glb": "fe998ddba44ed5ddbc779ea97efaa1584861795f8a079e7d8208e2cb7eab09d2",
+  "Stranger.png": "81059ddb61898b7a086744e38013364eb9b95aa828a96ac876f21d00ccf6d763",
+  "Stranger.blend": "610e7e48a23b08c18ae2381b47274e727c2f13d4b1af577b84ad891f9059e323"
+ }
+}

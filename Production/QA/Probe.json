@@ -1,0 +1,20 @@
+{
+ "name": "Probe",
+ "kind": "scene",
+ "bones": 9,
+ "joints": 6,
+ "triangles": 120044,
+ "materials": 14,
+ "frames": 120,
+ "pmx_max_coord_delta": 5.036592483520508e-06,
+ "pmx_max_bone_delta": 3.814697265625e-06,
+ "blend_max_bone_delta": 3.814697265625e-06,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Probe.vmd": "006224388a7667bfc31810d9f2c2292514a5afd7a5b342effa7242e354e674dc",
+  "Probe.png": "d11c752bf8cc71225643a2980e9ee51977d29cfad09c0382872eb1cb0d0c5034",
+  "Probe.blend": "48f062c99a4bbc9dd651ef80e07825fe28e7104afecf01cb517f03ebfc336b12",
+  "Probe.glb": "bbd2a8710a62d045cfc7cf11b3d389999eb521d2f61b7086fc25f795dc1f2512",
+  "Probe.pmx": "11a2f4e38aaefa5c0fedd600dba6627aa6a153039ccebc30ccfeeafae1ea39ee"
+ }
+}

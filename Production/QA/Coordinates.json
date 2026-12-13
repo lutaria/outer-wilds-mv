@@ -1,0 +1,20 @@
+{
+ "name": "Coordinates",
+ "kind": "prop",
+ "bones": 6,
+ "joints": 3,
+ "triangles": 15536,
+ "materials": 11,
+ "frames": 120,
+ "pmx_max_coord_delta": 7.450580596923828e-09,
+ "pmx_max_bone_delta": 3.725290298461914e-09,
+ "blend_max_bone_delta": 7.450580596923828e-09,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Coordinates.pmx": "1ee5f5606bb4be04b64e6e6be367ffbae53c3c5f5646285be2123af59e4ad833",
+  "Coordinates.png": "cc515d24a9c2a7ef845488a1a17f13f0bdc8058e6ab82c8b03adb53442c68a6f",
+  "Coordinates.vmd": "2a938dd2d4cd60043f3f655ed60361492119b7e2024fc8af30f1b817e2c42696",
+  "Coordinates.blend": "e602647bc29dcbd8040e2ece108b2bba9579578a44d145dc0f3f7d7296be1573",
+  "Coordinates.glb": "b00bd87dade814ddcae8e82a6cf95a2440408f155dad31f236e4930b255d289a"
+ }
+}

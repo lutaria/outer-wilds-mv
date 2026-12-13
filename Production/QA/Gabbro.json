@@ -1,0 +1,20 @@
+{
+ "name": "Gabbro",
+ "kind": "actor",
+ "bones": 33,
+ "joints": 4,
+ "triangles": 26984,
+ "materials": 24,
+ "frames": 120,
+ "pmx_max_coord_delta": 3.0684180218898405e-07,
+ "pmx_max_bone_delta": 3.129243850708008e-07,
+ "blend_max_bone_delta": 2.980232238769531e-07,
+ "blended_pmx_vertices": 112,
+ "hashes": {
+  "Gabbro.pmx": "1437dab695a20fd4d5cd74279ca3f031e05283f9ecf0efa8b85e07eab7a6934e",
+  "Gabbro.glb": "a085cffd4e754b200d6ba2f6cab207cfee24bde97a3ec203b733d8702e9f2310",
+  "Gabbro.blend": "f062fe2ada70a9d90b558984cb445eebd5b530475752a362dae5870cf7b39917",
+  "Gabbro.png": "4ca9103e01069a0e83868fec35baf37a15f5f14a6422a9348d9c9cdbd3916a60",
+  "Gabbro.vmd": "e79cd315c92b9b87cea2622318ce2848fe655c745677871dc0f71a2d20fc217d"
+ }
+}

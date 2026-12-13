@@ -1,0 +1,20 @@
+{
+ "name": "Campfire",
+ "kind": "scene",
+ "bones": 19,
+ "joints": 16,
+ "triangles": 74922,
+ "materials": 26,
+ "frames": 120,
+ "pmx_max_coord_delta": 2.384185791015625e-07,
+ "pmx_max_bone_delta": 2.384185791015625e-07,
+ "blend_max_bone_delta": 4.76837158203125e-07,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Campfire.png": "d3aa6ea80466d4771830b6be8ca2138a4e5fd11567b04000758d9447297489e4",
+  "Campfire.blend": "dcbc04c8a777ffd71f268beff0d27facede07d19f33f25451f43b4701bcc66e6",
+  "Campfire.vmd": "ec22e1aa307ff231fb2a6d73f3053276c263179f2159e1ff18ccb74b34a9073b",
+  "Campfire.pmx": "ec6b65eccee7decbf720ed87261dcc3f0dad81a9559e86fd58da24889c14c662",
+  "Campfire.glb": "d1ac8042a98724b8510bf2e21fe35b2aab41c6a3baa8ec0de083f7ce31115766"
+ }
+}

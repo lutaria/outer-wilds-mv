@@ -1,0 +1,20 @@
+{
+ "name": "Chert",
+ "kind": "actor",
+ "bones": 33,
+ "joints": 6,
+ "triangles": 24836,
+ "materials": 25,
+ "frames": 120,
+ "pmx_max_coord_delta": 1.9065980583210518e-07,
+ "pmx_max_bone_delta": 3.5762786865234375e-07,
+ "blend_max_bone_delta": 5.364418029785156e-07,
+ "blended_pmx_vertices": 154,
+ "hashes": {
+  "Chert.pmx": "06ae238873c4d9d03ac0e4c7d11b437ff371ee3ff375b90c3d3eab9da1d1b909",
+  "Chert.glb": "e555238825c4c86377a0af578754b39389daf2be59b4a6da3326adad57b488b1",
+  "Chert.vmd": "f2ca7dbf431cdb3741c929a63b25a6949b405b32464a5687f2e73c7a5e7286a2",
+  "Chert.blend": "035607e596ca189aba0505d911de42b0f564ae9bb5948b2a920f85854f79b58d",
+  "Chert.png": "b51b07334575de263604defd7e70da5eca1b86c9f47ab1ecac595f81ef09c00e"
+ }
+}

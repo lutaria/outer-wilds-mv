@@ -1,0 +1,20 @@
+{
+ "name": "Feldspar",
+ "kind": "actor",
+ "bones": 33,
+ "joints": 4,
+ "triangles": 25200,
+ "materials": 19,
+ "frames": 120,
+ "pmx_max_coord_delta": 3.575414484480177e-07,
+ "pmx_max_bone_delta": 3.4284312278032303e-07,
+ "blend_max_bone_delta": 3.068562364205718e-07,
+ "blended_pmx_vertices": 112,
+ "hashes": {
+  "Feldspar.vmd": "136360b5c095d9c7ee80c8c7d27b88953c88968bc12b5d9d745a3fd7fb23cfe6",
+  "Feldspar.glb": "1ba6324744e8f3093d7fc295a8377f9079fec647b8473b3b6edde0513b651daf",
+  "Feldspar.png": "a5a2ae2b136d393eb842fca4999bbced746b6e59b57901914d402cb39b0ee77e",
+  "Feldspar.blend": "98cb70fe17e44c2a62881fb927238eee751da03837d75d7a1af844e2b44b1538",
+  "Feldspar.pmx": "47bb5207037da0d9544aa524ac66f6e8c19492adc61a7d92666f81856b44d639"
+ }
+}

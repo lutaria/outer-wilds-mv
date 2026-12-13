@@ -1,0 +1,20 @@
+{
+ "name": "River",
+ "kind": "scene",
+ "bones": 5,
+ "joints": 1,
+ "triangles": 152052,
+ "materials": 22,
+ "frames": 120,
+ "pmx_max_coord_delta": 9.436625987291336e-07,
+ "pmx_max_bone_delta": 2.9802322387695312e-08,
+ "blend_max_bone_delta": 2.9802322387695312e-08,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "River.png": "eede5cf0f3e045620578ee2498abffee311aeb03dc5d824158f6601f3e7dc681",
+  "River.glb": "84bede9a26ee73cc64f47c410682a55fa68a9b6fa011d87b394790c13c7f5582",
+  "River.pmx": "10089003c9b452752967af3cddce8cee7587bcf5f381a4a0f83d35473f760503",
+  "River.blend": "533d708081dc96bf6249ea672a762016d773ad0bad22f4e84feec8c6e0c8fbbc",
+  "River.vmd": "5483c4658bd01e7193cc5322ab74c8ae4ede29b8c7bbee3fe8ca91f03829a977"
+ }
+}

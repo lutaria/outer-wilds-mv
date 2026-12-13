@@ -1,0 +1,24 @@
+{
+ "name": "Solanum",
+ "kind": "actor",
+ "bones": 41,
+ "joints": 14,
+ "triangles": 61552,
+ "materials": 29,
+ "frames": 120,
+ "pmx_max_coord_delta": 5.027210669972249e-07,
+ "pmx_max_bone_delta": 7.152557373046875e-07,
+ "blend_max_bone_delta": 5.960464477539062e-07,
+ "blended_pmx_vertices": 6292,
+ "ground_error_m": 3.116234026379061e-08,
+ "collision_pairs": 36,
+ "collision_frames": 120,
+ "contacts": {},
+ "hashes": {
+  "Solanum.png": "4e829394ff14d652bd759525ee1e397247b33b123d553efb59027aa71246ba20",
+  "Solanum.glb": "3c2842f89c1b8802abb2730caebae041a6c69b6164589aefc309221b893c0d6d",
+  "Solanum.pmx": "ba1952f2e1412825ce4495614f19ede86bdc82670b7f2049410bb4613fb759b4",
+  "Solanum.vmd": "4187e9a72ec382db8b9264a496ec3b2c3ade84d36e80636c08b53935ce7dceb5",
+  "Solanum.blend": "8bf521600950671b188366fc77d191321005c7c9cbd3975ac40add0c6a3c7fa1"
+ }
+}

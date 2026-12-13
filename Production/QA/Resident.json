@@ -1,0 +1,20 @@
+{
+ "name": "Resident",
+ "kind": "actor",
+ "bones": 54,
+ "joints": 5,
+ "triangles": 103950,
+ "materials": 26,
+ "frames": 120,
+ "pmx_max_coord_delta": 7.146013447645316e-07,
+ "pmx_max_bone_delta": 6.891787052154541e-07,
+ "blend_max_bone_delta": 6.854534149169922e-07,
+ "blended_pmx_vertices": 7443,
+ "hashes": {
+  "Resident.glb": "1de656ff1c5fac46006b62ca89a90d3d8f0164a35e83c61052b4a731b557ea19",
+  "Resident.vmd": "1ba9143a6f1a550531415ae6b83cda5bbe89f48c27f61c8acb34a5e848a6826c",
+  "Resident.pmx": "3f717b9c6a7059de108290878e5025e662f5baeea8e5c8cb6bba5cab99d9989e",
+  "Resident.blend": "7d826383793745d0b0317a6e8349ce1b965cf7e3bbf8582e6d15509411e749dd",
+  "Resident.png": "681bc3b7910ba3ba95b8ccc2e3145d9fe2788e2d49ff4e9560396f46c4cbbc6d"
+ }
+}

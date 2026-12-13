@@ -1,0 +1,10 @@
+﻿分镜,入点,出点不含,主时间轴首帧,主时间轴末帧,分镜标题,布景工程,已置入的资产含重复实例,单独调用的插镜候选,待制作
+S01,00:00,00:15,1,450,看见,Scenes/S01.blend,Cradle Farwatch Resident Resident Resident,Stranger River,补故乡倒影、离乡远景和镜片转场。
+S02,00:15,00:30,451,900,放行,Scenes/S02.blend,Chamber Gate Prisoner Resident Vault,Stranger,制作幽禁者触发控制台、信号穿过屏蔽的连续动作。
+S03,00:30,00:48,901,1440,收到,Scenes/S03.blend,Bridge Nomai Nomai Nomai Tracker,,补接收记录、黑棘跃迁和幸存者分流。两名具名船员共用群演外形。
+S04,00:48,01:07,1441,2010,留给后来者,Scenes/S04.blend,Binary Forge Memory Nomai Nomai Tracker,AshTwin Probe,补不同年代的手部动作、太阳站实验与闯入者灾变。
+S05,01:07,01:24,2011,2520,"第 9,318,054 次",Scenes/S05.blend,Grove Hatchling Memory,AshTwin Probe DeepRead,把超新星、探测轨迹和计数收束到雕像睁眼。
+S06,01:24,01:42,2521,3060,读懂,Scenes/S06.blend,HatchlingSuit Reader Shore Solanum Tablets,,补石板交接和仰望。哈尔独立造型尚缺，可让翻译器承担他的叙事。
+S07,01:42,01:58,3061,3540,回信,Scenes/S07.blend,Beacon Crypt HatchlingSuit Prisoner Projector,,补投影内容、反射光和松手反应。
+S08,01:58,02:19,3541,4170,抵达,Scenes/S08.blend,Binary Coordinates HatchlingSuit Return,DeepRead AshTwin Eye,对齐取芯、插芯、输入和跨越黑棘的镜头。舷窗外的眼需另做合成。
+S09,02:19,02:30,4171,4500,观察,Scenes/S09.blend,Campfire Cellist Chert Esker Feldspar Gabbro Riebeck Solanum,Eye Dawn,合奏要对齐节拍，所莱内姆现为手杖版。补小哈斯主观视角与宇宙新生。

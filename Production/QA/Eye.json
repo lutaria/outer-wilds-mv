@@ -1,0 +1,20 @@
+{
+ "name": "Eye",
+ "kind": "scene",
+ "bones": 10,
+ "joints": 1,
+ "triangles": 109928,
+ "materials": 19,
+ "frames": 120,
+ "pmx_max_coord_delta": 3.768681686722175e-07,
+ "pmx_max_bone_delta": 2.384185791015625e-07,
+ "blend_max_bone_delta": 2.384185791015625e-07,
+ "blended_pmx_vertices": 0,
+ "hashes": {
+  "Eye.pmx": "c89270f6b96baec46babb2ec12653967974e5b4b97a9d8e6e1bc9bfe80ff6d9c",
+  "Eye.glb": "2e45de92125869e78b653b36fb2f7503bd79756bb13491d7924de543532ce90c",
+  "Eye.blend": "739d742e3cf7ed41f1dea1e8fc9b3997523acd1ca7c04683e057850665b4d4f7",
+  "Eye.vmd": "485f2699eb3820c2da59595b65301455c5547320b5bcb0e93e0793e30b2a06d5",
+  "Eye.png": "d0b9be944c0652c77dea0c34ee85cc19ab6d9f8c34529fe3ea607d383bee6346"
+ }
+}

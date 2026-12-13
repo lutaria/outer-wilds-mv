@@ -1,0 +1,20 @@
+{
+ "name": "Esker",
+ "kind": "actor",
+ "bones": 42,
+ "joints": 2,
+ "triangles": 57352,
+ "materials": 29,
+ "frames": 120,
+ "pmx_max_coord_delta": 4.988237447545174e-07,
+ "pmx_max_bone_delta": 3.520399332046509e-07,
+ "blend_max_bone_delta": 3.762543201446533e-07,
+ "blended_pmx_vertices": 7295,
+ "hashes": {
+  "Esker.png": "85032916cb0005e149212a8833702147761036ee75351440d4bdb4b27d37185c",
+  "Esker.glb": "18ceaa36e78afbaaafeb6a371accdfbca13ab47cf0aed48b6ac2557ecc4b1839",
+  "Esker.blend": "41a0f4d813c79307fbbca3357c3e69f2d1e59b9924793249da5b1499ad53edac",
+  "Esker.pmx": "e5b7ebd490f2a25c3a7d6008dab4c378edc0b86b08f956e1f2eaedfdc4ee60d5",
+  "Esker.vmd": "8abb4a2668bac39db0bb850d5ed3811baaf8929a8bcd5c372849b0445a452bd3"
+ }
+}

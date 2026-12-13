@@ -1,0 +1,40 @@
+﻿标识,名称,用途,已在合场,可用插镜,Blender,PMX,示例VMD,静态GLB,渲染图
+Resident,双角鹿人,披肩眼纹、双角与反折腿。群演使用不同色调和动作起点。,S01 S02,,Resident/Resident.blend,Resident/Resident.pmx,Resident/Resident.vmd,Resident/Resident.glb,Resident/Resident.png
+Prisoner,幽禁者 · 持灯,断角、眉羽和提灯。放行与回信段用这套。,S02 S07,,../Characters/Prisoner/MMD/Prisoner.blend,../Characters/Prisoner/MMD/Prisoner.pmx,../Characters/Prisoner/MMD/Prisoner.vmd,../Characters/Prisoner/MMD/Prisoner.glb,../Characters/Prisoner/MMD/Prisoner.png
+Nomai,挪麦群演,三眼面具、背包与记录笔。舰桥和工坊共用。,S03 S04,,Nomai/Nomai.blend,Nomai/Nomai.pmx,Nomai/Nomai.vmd,Nomai/Nomai.glb,Nomai/Nomai.png
+Solanum,所莱内姆,带手杖与三眼面具，适合石板问答。,S06 S09,,../Characters/Solanum/Solanum.blend,../Characters/Solanum/Solanum.pmx,../Characters/Solanum/Solanum.vmd,../Characters/Solanum/Solanum.glb,../Characters/Solanum/Solanum.png
+Hatchling,小哈斯 · 便服,四眼和下唇可控。用于记忆雕像配对。,S05,,../Characters/Hatchling/MMD/Casual/Hatchling.blend,../Characters/Hatchling/MMD/Casual/Hatchling.pmx,../Characters/Hatchling/MMD/Casual/Hatchling.vmd,../Characters/Hatchling/MMD/Casual/Hatchling.glb,../Characters/Hatchling/MMD/Casual/Hatchling.png
+HatchlingSuit,小哈斯 · 宇航服,面罩、软管和背包。用于月面、会面与舰桥。,S06 S07 S08,,../Characters/Hatchling/MMD/Suit/HatchlingSuit.blend,../Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,../Characters/Hatchling/MMD/Suit/HatchlingSuit.vmd,../Characters/Hatchling/MMD/Suit/HatchlingSuit.glb,../Characters/Hatchling/MMD/Suit/HatchlingSuit.png
+Stranger,外星站,环状外壳与旋转轮廓，适合太空外景。,,S01 S02,Stranger/Stranger.blend,Stranger/Stranger.pmx,Stranger/Stranger.vmd,Stranger/Stranger.glb,Stranger/Stranger.png
+River,环内河谷,河流、木屋和码头沿环内壁弯曲。,,S01,River/River.blend,River/River.pmx,River/River.vmd,River/River.glb,River/River.png
+Memory,挪麦记忆雕像,三枚眼睛可独立调节，带配对演示。,S04 S05,,Memory/Memory.blend,Memory/Memory.pmx,Memory/Memory.vmd,Memory/Memory.glb,Memory/Memory.png
+AshTwin,灰烬双星计划内部,球壳内壁、环台、面具阵列和可移出的核心。,,S04 S05 S08,AshTwin/AshTwin.blend,AshTwin/AshTwin.pmx,AshTwin/AshTwin.vmd,AshTwin/AshTwin.glb,AshTwin/AshTwin.png
+Probe,轨道探测炮,外观与解体示意，带分离的环段和移动光点。,,S04 S05,Probe/Probe.blend,Probe/Probe.pmx,Probe/Probe.vmd,Probe/Probe.glb,Probe/Probe.png
+DeepRead,深巨星 · 坐标读数,深海闪回。三组符号和舰桥输入顺序一致。,,S05 S08,DeepRead/DeepRead.blend,DeepRead/DeepRead.pmx,DeepRead/DeepRead.vmd,DeepRead/DeepRead.glb,DeepRead/DeepRead.png
+Coordinates,舰桥 · 坐标台,三组符号依次显现，下方留出跃迁核心位置。,S08,,Coordinates/Coordinates.blend,Coordinates/Coordinates.pmx,Coordinates/Coordinates.vmd,Coordinates/Coordinates.glb,Coordinates/Coordinates.png
+Eye,宇宙之眼 · 地表,六组岩门、蓝紫岩纹与旋转漩涡。,,S08 S09,Eye/Eye.blend,Eye/Eye.pmx,Eye/Eye.vmd,Eye/Eye.glb,Eye/Eye.png
+Campfire,终章营火,松林、石圈、火星和悬浮光球。七人同场见 S09。,S09,,Campfire/Campfire.blend,Campfire/Campfire.pmx,Campfire/Campfire.vmd,Campfire/Campfire.glb,Campfire/Campfire.png
+Chert,切特 · 鼓,蛋形面罩、鼓和交替抬手。,S09,,Chert/Chert.blend,Chert/Chert.pmx,Chert/Chert.vmd,Chert/Chert.glb,Chert/Chert.png
+Riebeck,瑞拜克 · 班卓琴,四孔铜盔、交叉坐姿和拨弦手势。,S09,,Riebeck/Riebeck.blend,Riebeck/Riebeck.pmx,Riebeck/Riebeck.vmd,Riebeck/Riebeck.glb,Riebeck/Riebeck.png
+Gabbro,加布罗 · 长笛,绿色宇航服和支架天线，持笛坐姿。,S09,,Gabbro/Gabbro.blend,Gabbro/Gabbro.pmx,Gabbro/Gabbro.vmd,Gabbro/Gabbro.glb,Gabbro/Gabbro.png
+Feldspar,费尔德斯巴 · 口琴,深色头盔、面罩纹路和持琴手势。,S09,,Feldspar/Feldspar.blend,Feldspar/Feldspar.pmx,Feldspar/Feldspar.vmd,Feldspar/Feldspar.glb,Feldspar/Feldspar.png
+Esker,埃斯科 · 口哨,四眼、宽檐帽和摇椅，保留吹口哨的坐姿。,S09,,Esker/Esker.blend,Esker/Esker.pmx,Esker/Esker.vmd,Esker/Esker.glb,Esker/Esker.png
+Cellist,幽禁者 · 演奏,断角、独立弓与琴。用于营火合奏。,S09,,Cellist/Cellist.blend,Cellist/Cellist.pmx,Cellist/Cellist.vmd,Cellist/Cellist.glb,Cellist/Cellist.png
+Cradle,环星观测台,木制平台、环形故乡与可移动居住船。,S01,,Library/Cradle/Cradle.blend,Library/Cradle/Cradle.pmx,Library/Cradle/Cradle.vmd,Library/Cradle/Cradle.glb,Library/Cradle/Cradle.png
+Farwatch,铜制望远镜,三脚观测架，主镜可调仰角。,S01,,Library/Farwatch/Farwatch.blend,Library/Farwatch/Farwatch.pmx,Library/Farwatch/Farwatch.vmd,Library/Farwatch/Farwatch.glb,Library/Farwatch/Farwatch.png
+Chamber,信号控制室,双侧操纵杆可动，正中预留装置位。,S02,,Library/Chamber/Chamber.blend,Library/Chamber/Chamber.pmx,Library/Chamber/Chamber.vmd,Library/Chamber/Chamber.glb,Library/Chamber/Chamber.png
+Gate,七叶信号闸,七片闸叶从中央向外依次转开。,S02,,Library/Gate/Gate.blend,Library/Gate/Gate.pmx,Library/Gate/Gate.vmd,Library/Gate/Gate.glb,Library/Gate/Gate.png
+Vault,三锁舱门,锁盘旋转、退闩，双扇门侧移。,S02,,Library/Vault/Vault.blend,Library/Vault/Vault.pmx,Library/Vault/Vault.vmd,Library/Vault/Vault.glb,Library/Vault/Vault.png
+Bridge,初航舰桥,暖色通讯屏，舷窗外的信号与荆棘。,S03,,Library/Bridge/Bridge.blend,Library/Bridge/Bridge.pmx,,Library/Bridge/Bridge.glb,Library/Bridge/Bridge.png
+Tracker,轨迹跟踪仪,探测指针扫过旧轨迹，最后锁定方向。,S03 S04,,Library/Tracker/Tracker.blend,Library/Tracker/Tracker.pmx,Library/Tracker/Tracker.vmd,Library/Tracker/Tracker.glb,Library/Tracker/Tracker.png
+Binary,双星核心,冷暖两颗晶体反向旋转。,S04 S08,,Library/Binary/Binary.blend,Library/Binary/Binary.pmx,Library/Binary/Binary.vmd,Library/Binary/Binary.glb,Library/Binary/Binary.png
+Forge,恒星工坊,工作台、恒星旁的空间站和掠过的冰彗星。,S04,,Library/Forge/Forge.blend,Library/Forge/Forge.pmx,Library/Forge/Forge.vmd,Library/Forge/Forge.glb,Library/Forge/Forge.png
+Grove,林间营地,木屋、观测塔、篝火和飞散的余烬。,S05,,Library/Grove/Grove.blend,Library/Grove/Grove.pmx,Library/Grove/Grove.vmd,Library/Grove/Grove.glb,Library/Grove/Grove.png
+Reader,手持译读器,刻线扫过屏面，可独立移动。,S06,,Library/Reader/Reader.blend,Library/Reader/Reader.pmx,Library/Reader/Reader.vmd,Library/Reader/Reader.glb,Library/Reader/Reader.png
+Shore,浮石月岸,台阶、环形天门和六枚独立浮石。,S06,,Library/Shore/Shore.blend,Library/Shore/Shore.pmx,Library/Shore/Shore.vmd,Library/Shore/Shore.glb,Library/Shore/Shore.png
+Tablets,六枚交流石板,六块刻字石板依次落座。,S06,,Library/Tablets/Tablets.blend,Library/Tablets/Tablets.pmx,Library/Tablets/Tablets.vmd,Library/Tablets/Tablets.glb,Library/Tablets/Tablets.png
+Beacon,青焰提灯,提梁与铜笼，火芯独立旋转。,S07,,Library/Beacon/Beacon.blend,Library/Beacon/Beacon.pmx,Library/Beacon/Beacon.vmd,Library/Beacon/Beacon.glb,Library/Beacon/Beacon.png
+Crypt,回忆室,水面、石阶、绿焰与层叠的拱门。,S07,,Library/Crypt/Crypt.blend,Library/Crypt/Crypt.pmx,,Library/Crypt/Crypt.glb,Library/Crypt/Crypt.png
+Projector,记忆放映机,七格胶片盘步进，镜头前光点旋转。,S07,,Library/Projector/Projector.blend,Library/Projector/Projector.pmx,Library/Projector/Projector.vmd,Library/Projector/Projector.glb,Library/Projector/Projector.png
+Return,重返舰桥,保持旧日机位，断缆、残片与深空暗环。,S08,,Library/Return/Return.blend,Library/Return/Return.pmx,,Library/Return/Return.glb,Library/Return/Return.png
+Dawn,第一束星光,三色光流汇向旋转的星云中心。,,S09,Library/Dawn/Dawn.blend,Library/Dawn/Dawn.pmx,Library/Dawn/Dawn.vmd,Library/Dawn/Dawn.glb,Library/Dawn/Dawn.png

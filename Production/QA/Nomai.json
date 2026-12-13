@@ -1,0 +1,20 @@
+{
+ "name": "Nomai",
+ "kind": "actor",
+ "bones": 40,
+ "joints": 14,
+ "triangles": 55576,
+ "materials": 27,
+ "frames": 120,
+ "pmx_max_coord_delta": 5.027210669972249e-07,
+ "pmx_max_bone_delta": 7.152557373046875e-07,
+ "blend_max_bone_delta": 5.960464477539062e-07,
+ "blended_pmx_vertices": 6292,
+ "hashes": {
+  "Nomai.png": "ecb0581b629af9b16ac5def7c7358d3e19f3ede743c38f8235274d17eaccf92c",
+  "Nomai.pmx": "c552a8de4c8d2e982de1daca18372874485a97198ff6bfea523e5be2b5e7d545",
+  "Nomai.blend": "3dde64ad12ab5ec2a64a34c41279d4b410633ee5b219ad27a422d946fcd25d8f",
+  "Nomai.glb": "aeed595df3d74e0a438ac6da4469f57250747c84358fa7af7f91b205f8644ae0",
+  "Nomai.vmd": "c3810cfd86b743c95eeedbfcd856b6635f4e1e16a6b2852f6eda03236e35ec91"
+ }
+}

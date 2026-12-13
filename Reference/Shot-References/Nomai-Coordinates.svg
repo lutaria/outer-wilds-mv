@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="150" fill="none">
+    <g stroke="gold" fill="transparent" stroke-width="0.125" stroke-linecap="square" transform="translate(0,3.125) scale(2)">
+        <g transform="scale(50) translate(0.25,0.25)">
+            <path d="M0.75,0 L0,0.433 L0.25,0.866"/>
+        </g>
+        <g transform="scale(50) translate(1.25,0.25)">
+            <path d="M0.25,0.866 L0.75,0 L0.25,0 L0.75,0.866"/>
+        </g>
+        <g transform="scale(50) translate(2.5,0.25)">
+            <path d="M0.25,0.866 L0,0.433 L0.25,0 L0.75,0.866 L1,0.433 L0.75,0"/>
+        </g>
+    </g>
+</svg>
