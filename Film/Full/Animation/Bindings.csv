@@ -1,0 +1,65 @@
+﻿VMD 相对制作目录,PMX 相对项目根目录,总工程入点,总工程末帧,本地首帧,本地末帧,骨骼数,Blender 独有的缩放轨
+Animation/VMD/A-Resident.vmd,Production/Resident/Resident.pmx,1,181,0,180,22,右目 / 左目
+Animation/VMD/A-Resident.001.vmd,Production/Resident/Resident.pmx,1,181,0,180,19,右目 / 左目
+Animation/VMD/A-Resident.002.vmd,Production/Resident/Resident.pmx,1,181,0,180,19,右目 / 左目
+Animation/VMD/D-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,301,414,0,113,22,右目 / 左目
+Animation/VMD/D-Resident.vmd,Production/Resident/Resident.pmx,301,414,0,113,22,右目 / 左目
+Animation/VMD/j-Resident.vmd,Production/Resident/Resident.pmx,415,465,0,50,28,右目 / 左目
+Animation/VMD/j-Resident.001.vmd,Production/Resident/Resident.pmx,415,465,0,50,28,右目 / 左目
+Animation/VMD/j-Resident.002.vmd,Production/Resident/Resident.pmx,415,465,0,50,28,右目 / 左目
+Animation/VMD/o-Resident.vmd,Production/Resident/Resident.pmx,466,520,0,54,28,
+Animation/VMD/o-Resident.001.vmd,Production/Resident/Resident.pmx,466,520,0,54,28,
+Animation/VMD/o-Resident.002.vmd,Production/Resident/Resident.pmx,466,520,0,54,28,
+Animation/VMD/E-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,521,653,0,132,27,右目 / 左目
+Animation/VMD/k-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,708,814,0,106,27,右目 / 左目
+Animation/VMD/k-Resident.vmd,Production/Resident/Resident.pmx,708,814,0,106,19,
+Animation/VMD/k-Resident.001.vmd,Production/Resident/Resident.pmx,708,814,0,106,20,
+Animation/VMD/n-Resident.vmd,Production/Resident/Resident.pmx,851,900,0,49,28,右目 / 左目
+Animation/VMD/n-Resident.001.vmd,Production/Resident/Resident.pmx,851,900,0,49,28,右目 / 左目
+Animation/VMD/n-Resident.002.vmd,Production/Resident/Resident.pmx,851,900,0,49,28,右目 / 左目
+Animation/VMD/G-Nomai.vmd,Production/Nomai/Nomai.pmx,901,1006,0,105,14,
+Animation/VMD/G-Nomai.001.vmd,Production/Nomai/Nomai.pmx,901,1006,0,105,14,
+Animation/VMD/G-Nomai.002.vmd,Production/Nomai/Nomai.pmx,901,1006,0,105,14,
+Animation/VMD/H-Nomai.vmd,Production/Nomai/Nomai.pmx,1007,1154,0,147,17,
+Animation/VMD/H-Nomai.001.vmd,Production/Nomai/Nomai.pmx,1007,1154,0,147,17,
+Animation/VMD/H-Nomai.002.vmd,Production/Nomai/Nomai.pmx,1007,1154,0,147,11,
+Animation/VMD/K-Nomai.vmd,Production/Nomai/Nomai.pmx,1441,1665,0,224,20,
+Animation/VMD/K-Nomai.001.vmd,Production/Nomai/Nomai.pmx,1441,1665,0,224,17,
+Animation/VMD/M-Nomai.vmd,Production/Nomai/Nomai.pmx,1880,2010,0,130,20,
+Animation/VMD/M-Nomai.001.vmd,Production/Nomai/Nomai.pmx,1880,2010,0,130,20,
+Animation/VMD/R-Hatchling.vmd,Characters/Hatchling/MMD/Casual/Hatchling.pmx,2383,2520,0,137,17,
+Animation/VMD/S-Hatchling.vmd,Characters/Hatchling/MMD/Casual/Hatchling.pmx,2521,2670,0,149,23,右下目 / 右目 / 左下目 / 左目
+Animation/VMD/T-Solanum.vmd,Characters/Solanum/Solanum.pmx,2671,2874,0,203,17,
+Animation/VMD/T-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,2671,2874,0,203,19,
+Animation/VMD/U-Solanum.vmd,Characters/Solanum/Solanum.pmx,2875,2992,0,117,16,
+Animation/VMD/U-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,2875,2992,0,117,16,
+Animation/VMD/V-Solanum.vmd,Characters/Solanum/Solanum.pmx,2993,3060,0,67,17,
+Animation/VMD/V-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,2993,3060,0,67,10,
+Animation/VMD/W-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,3061,3178,0,117,27,右目 / 左目
+Animation/VMD/W-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,3061,3178,0,117,17,
+Animation/VMD/X-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,3179,3440,0,261,27,右目 / 左目
+Animation/VMD/X-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,3179,3440,0,261,17,
+Animation/VMD/r-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,3441,3584,0,143,27,右目 / 左目
+Animation/VMD/t-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,3726,3906,0,180,27,右目 / 左目
+Animation/VMD/t-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,3726,3906,0,180,19,
+Animation/VMD/u-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,3907,4040,0,133,27,右目 / 左目
+Animation/VMD/Y-Prisoner.vmd,Characters/Prisoner/MMD/Prisoner.pmx,4041,4140,0,99,27,右目 / 左目
+Animation/VMD/Y-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,4041,4140,0,99,13,
+Animation/VMD/a-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,4217,4311,0,94,19,
+Animation/VMD/c-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,4384,4475,0,91,19,
+Animation/VMD/d-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,4476,4605,0,129,17,
+Animation/VMD/f-HatchlingSuit.vmd,Characters/Hatchling/MMD/Suit/HatchlingSuit.pmx,4667,4770,0,103,10,
+Animation/VMD/g-Solanum.vmd,Characters/Solanum/Solanum.pmx,4771,4848,0,77,14,
+Animation/VMD/g-Chert.vmd,Production/Chert/Chert.pmx,4771,4848,0,77,10,
+Animation/VMD/g-Riebeck.vmd,Production/Riebeck/Riebeck.pmx,4771,4848,0,77,10,
+Animation/VMD/g-Cellist.vmd,Production/Cellist/Cellist.pmx,4771,4848,0,77,24,右目 / 左目
+Animation/VMD/g-Esker.vmd,Production/Esker/Esker.pmx,4771,4848,0,77,16,右下目 / 右目 / 左下目 / 左目
+Animation/VMD/g-Gabbro.vmd,Production/Gabbro/Gabbro.pmx,4771,4848,0,77,12,
+Animation/VMD/g-Feldspar.vmd,Production/Feldspar/Feldspar.pmx,4771,4848,0,77,12,
+Animation/VMD/h-Solanum.vmd,Characters/Solanum/Solanum.pmx,4849,5018,0,169,14,
+Animation/VMD/h-Chert.vmd,Production/Chert/Chert.pmx,4849,5018,0,169,10,
+Animation/VMD/h-Riebeck.vmd,Production/Riebeck/Riebeck.pmx,4849,5018,0,169,10,
+Animation/VMD/h-Cellist.vmd,Production/Cellist/Cellist.pmx,4849,5018,0,169,22,
+Animation/VMD/h-Esker.vmd,Production/Esker/Esker.pmx,4849,5018,0,169,16,
+Animation/VMD/h-Gabbro.vmd,Production/Gabbro/Gabbro.pmx,4849,5018,0,169,12,
+Animation/VMD/h-Feldspar.vmd,Production/Feldspar/Feldspar.pmx,4849,5018,0,169,12,

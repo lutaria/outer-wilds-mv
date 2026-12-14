@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信号抵达之后 · 有声放映</title>
+<style>
+:root{color-scheme:dark;--ice:#bcf6dd;--ink:#081214;--faint:#96a9ab}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 620px at 16% 1%,#11282b,transparent),#070c10;font:15px/1.55 system-ui,"Microsoft Yahei",sans-serif;color:#e3eae8}main{max-width:min(1260px,calc((100vh - 252px)*1.78 + 56px));min-width:min(900px,100%);margin:auto;padding:22px 28px 14px}
+header,.panel,nav,footer,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:15px}h1{font-size:23px;letter-spacing:.15em;font-weight:600;margin:0;display:flex;gap:12px;align-items:center}svg{width:45px;height:36px;stroke:var(--ice);fill:none}small,.note{color:var(--faint);font-size:13px}header small{font:12px ui-monospace,monospace;letter-spacing:.05em}
+figure{margin:0;position:relative;aspect-ratio:16/9;background:#03070b;overflow:hidden;border-radius:5px;box-shadow:0 0 0 1px #56838050,0 18px 74px #010a0d5e}video{display:block;width:100%;height:100%;object-fit:contain}button,select,a{font:inherit;cursor:pointer}button,select{padding:8px 14px;border-radius:6px;background:#0a141a;color:#d5e2e1;border:1px solid #395055;transition:border-color .2s}
+button:hover,select:hover{border-color:var(--ice)}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+#play{background:var(--ice);border-color:var(--ice);color:#0b2422;font-weight:650;display:inline-block;min-width:117px}
+.panel{justify-content:space-between;margin:18px 0 12px}.actions{gap:10px}#state{color:var(--ice);font-size:13px}
+nav{gap:7px;padding:10px 0 14px;border-bottom:1px solid #293438}nav button{padding:4px 8px;font-size:13px;color:#bacbc9;background:transparent;border-color:transparent}nav button:first-child{margin-left:-8px}nav i{font:12px ui-monospace,monospace;font-style:normal;color:#dcab73;font-variant-numeric:tabular-nums;margin-right:6px}nav button.active{background:#18312f;color:#e6f6f1}
+footer{justify-content:space-between;margin-top:11px}a{color:#a7c8c3;text-decoration-color:#476262;text-underline-offset:3px}a:hover{color:#e4f8ed}#error{color:#ffd2a0;margin:5px 0}audio{display:none}#wavlevel{color:var(--ice);font-size:13px}input{accent-color:var(--ice);vertical-align:middle;width:90px}
+@media (max-width:730px){main{padding:15px 12px}h1{font-size:19px}header{gap:7px}header small{font-size:11px}.panel{gap:7px}nav{gap:5px}footer{gap:6px}select{max-width:55vw}nav button{margin-left:-5px}.actions{gap:8px}button,select{font-size:14px;padding:9px}}
+</style>
+<main>
+<header>
+<h1><svg viewBox="0 0 48 36" aria-hidden="true"><circle cx="24" cy="18" r="13"/><circle cx="24" cy="18" r="9" opacity=".4"/><ellipse cx="24" cy="18" rx="23" ry="4" transform="rotate(-20 24 18)"/><circle cx="39" cy="9.5" r="1.8" fill="#bcf6dd"/></svg>信号抵达之后</h1>
+<small>02:50　·　1080p　·　立体声</small>
+</header>
+<figure><video playsinline preload="metadata" controls poster="Stills/52-3796.png" aria-label="信号抵达之后 170 秒完整版"></video></figure>
+<audio preload="none" src="outer-wilds-mmd.wav"></audio>
+<div class="panel">
+<div class="actions">
+<button type="button" id="play">▶　有声播放</button>
+<select id="mode" aria-label="选择播放格式">
+<option value="webm">WebM · Opus 原声</option>
+<option value="mp4">MP4 · AAC 原声</option>
+<option value="pcm">MP4 画面 + WAV 原声</option>
+</select>
+<label id="wavlevel" hidden>独立原声音量 <input type="range" id="level" aria-label="WAV 音量" min="0" max="1" step="0.01" value="1"></label>
+<span id="state" role="status">准备就绪</span>
+</div>
+<div class="note">若听不到声音，可切换到独立 WAV 原声。</div>
+</div>
+<div id="error" role="alert" hidden></div>
+<nav aria-label="跳至章节">
+<button data-t="0"><i>00:00</i>离乡</button><button data-t="10"><i>00:10</i>一瞬与一生</button><button data-t="30"><i>00:30</i>失航</button><button data-t="48"><i>00:48</i>遗产</button><button data-t="67"><i>01:07</i>第 9,318,054 次</button><button data-t="84"><i>01:24</i>读懂</button><button data-t="102"><i>01:42</i>回信</button><button data-t="114.6667"><i>01:54</i>星河作答</button><button data-t="138"><i>02:18</i>抵达</button><button data-t="159"><i>02:39</i>新生</button>
+</nav>
+<footer><small>《星际拓荒》非官方同人动画　·　含本篇与 DLC 结局剧透</small><small>
+<a href="outer-wilds-mmd.mp4">MP4</a>　<a href="outer-wilds-mmd.webm">WebM</a>　<a href="outer-wilds-mmd.wav">单听原声</a>　<a href="../Credits.md">署名</a>
+</small></footer>
+</main>
+<script>
+const v=document.querySelector('video'),a=document.querySelector('audio'),sel=document.querySelector('#mode'),go=document.querySelector('#play'),statusLine=document.querySelector('#state'),message=document.querySelector('#error'),ch=[...document.querySelectorAll('[data-t]')]
+const wav=document.querySelector('#wavlevel'),level=document.querySelector('#level')
+const separate=()=>sel.value==='pcm'
+const file=()=>sel.value==='webm'?'outer-wilds-mmd.webm':'outer-wilds-mmd.mp4'
+const supported=v.canPlayType('video/webm; codecs="vp9, opus"')
+if(!supported)sel.value='mp4'
+function issue(text){message.hidden=false;message.textContent=text}
+function display(){
+ const snd=separate()?a:v, mute=snd.muted||snd.volume===0
+ go.textContent=v.paused||mute?'▶　有声播放':'Ⅱ　暂停'
+ statusLine.textContent=v.ended?'放映结束':mute?'已静音':v.paused?'已暂停':(separate()?'WAV 同步播放中':'播放中')+' · '+Math.round(100*snd.volume)+'%'
+ const index=ch.reduce((m,b,i)=>Number(b.dataset.t)<=v.currentTime+.005?i:m,0)
+ ch.forEach((b,i)=>b.classList.toggle('active',i===index))
+}
+function setSound(){
+ a.volume=+level.value;a.muted=false
+ const delta=v.currentTime-a.currentTime
+ if(!a.seeking && Math.abs(delta)>.18){
+  a.currentTime=Math.min(169.999,v.currentTime+(v.paused?0:.035))
+  a.playbackRate=v.playbackRate
+ }else if(!a.seeking){
+  const adjust=Math.abs(delta)>.012?Math.min(.068,Math.max(-.068,delta*2.2)):0
+  const rate=v.playbackRate*(1+adjust)
+  if(Math.abs(a.playbackRate-rate)>.005)a.playbackRate=rate
+ }
+}
+function sync(){
+ if(!separate()||v.paused||v.ended||v.seeking||v.readyState<3){a.pause();return}
+ setSound()
+ if(a.paused)a.play().catch(e=>{if(e.name!=='AbortError')issue('独立音轨打开失败。请保留 WAV 文件，并点击“有声播放”。')})
+}
+setInterval(()=>{if(separate()&&!v.paused&&!v.seeking&&!a.paused)setSound()},85)
+function start(){
+ message.hidden=true
+ if(v.ended)v.currentTime=0
+ v.muted=separate()
+ if(separate()&&a.volume===0)level.value=1
+ if(v.volume<.01)v.volume=1
+ if(separate()){
+  setSound()
+  a.play().catch(e=>{if(e.name!=='AbortError')issue('请检查原声文件 outer-wilds-mmd.wav 是否和播放器在同一目录。')})
+ }
+ v.play().then(sync).catch(e=>{if(e.name!=='AbortError')issue('播放失败。请切换格式，或用浏览器打开本页。')})
+}
+function changeSource(autostart){
+ const t=v.ended?0:v.currentTime
+ message.hidden=true
+ a.pause()
+ wav.hidden=!separate()
+ v.muted=separate()
+ if(v.getAttribute('src')!==file()){v.src=file();v.currentTime=t}
+ if(autostart)start()
+}
+go.onclick=()=>v.paused||(separate()?a.volume===0:v.muted||v.volume===0)?start():v.pause()
+level.oninput=()=>{a.volume=+level.value;display()}
+v.addEventListener('volumechange',()=>{
+ if(separate()&&!v.muted){a.pause();wav.hidden=true;sel.value='mp4'}
+})
+sel.onchange=()=>changeSource(true)
+ch.forEach(b=>b.onclick=()=>{v.currentTime=Number(b.dataset.t);start()})
+v.addEventListener('error',()=>issue('当前格式无法播放。请确认文件完整，或选择另一种格式。'))
+a.addEventListener('error',()=>{if(separate())issue('请确认播放器与 WAV 文件放在一起。')})
+for(const event of ['play','pause','ended','waiting','volumechange','ratechange','seeking','seeked','playing','timeupdate']){
+ v.addEventListener(event,()=>{
+  if(['waiting','seeking','pause','ended'].includes(event))a.pause()
+  else if(separate())sync()
+  display()
+ })
+}
+changeSource(false)
+</script>
+</html>

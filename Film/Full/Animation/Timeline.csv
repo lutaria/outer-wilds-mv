@@ -1,0 +1,73 @@
+﻿镜号,镜名,入点 分:秒:帧,出点不含,首帧,末帧,代表帧,工程,角色动作文件,动作与摄影,光与特效,转场,音乐落点,新增声部,本镜新增起音数
+01,故乡,00:00:00,00:01:27,1,57,33,Scenes/01-A.blend,A-Resident / A-Resident.001 / A-Resident.002,从甲板掠过望远镜向环星抬头,星光穿过松枝,环星下的甲板接到望远镜旁,Echoes · 2 帧 · F♯3 · 力度 56,Flute,1
+02,一道回声,00:01:27,00:03:28,58,118,92,Scenes/01-A.blend,A-Resident / A-Resident.001 / A-Resident.002,鹿人俯身转动镜筒，同伴循声回头,镜面浮起冷光,镜片的冷光转入瞳孔,Echoes · 89 帧 · D3 · 力度 82,Flute / Violoncello / Slow violas,6
+03,看见,00:03:28,00:06:01,119,181,160,Scenes/01-A.blend,A-Resident / A-Resident.001 / A-Resident.002,瞳孔中长出眼的轮廓，迟半拍才睁大,浅焦切环星,眼中倒影接环星,Echoes · 176 帧 · E3 · 力度 82,Violoncello / Slow violas,4
+04,告别,00:06:01,00:08:04,182,244,221,Scenes/02-B.blend,,居住船离开，故乡缩入镜片的反光,蓝绿色海岸退远,环星接巨舰的圆环,Echoes · 187 帧 · C♯4 · 力度 56,,0
+05,外星站,00:08:04,00:10:00,245,300,284,Scenes/03-C.blend,,圆环换成木与金属构成的巨舰,恒星从背面露出,外景的光源转至室内投影,Echoes · 263 帧 · F♯3 · 力度 82,Violoncello / Contrabass / Slow violas,5
+06,预示,00:10:00,00:12:04,301,364,341,Scenes/04-D.blend,D-Prisoner / D-Resident,绿色灯火投出凋零的星系，居民惊退,投影爆裂成灰烬,惊退后切到屏蔽器,Echoes · 306 帧 · C♯4 · 力度 82,Contrabass / Slow violas,4
+07,屏蔽,00:12:04,00:13:24,365,414,399,Scenes/04-D.blend,D-Prisoner / D-Resident,一只手落下，七叶闸合拢,冷光逐层熄灭,闸芯熄灭，绿火亮起,Echoes · 366 帧 · A3 · 力度 82,Slow violas,3
+08,入梦,00:13:24,00:15:15,415,465,452,Scenes/05-j.blend,j-Resident / j-Resident.001 / j-Resident.002,三名族人手边的灯随绿火亮起，眼睛依次闭合,绿火照亮面具，镜头在最后一双眼睛前停住,合眼，切到梦里的灯火,Echoes · 436 帧 · A3 · 力度 82,Celesta / Slow violas,6
+09,借来的故乡,00:15:15,00:17:10,466,520,493,Scenes/06-o.blend,o-Resident / o-Resident.001 / o-Resident.002,灯火亮在另一片水面。双角族人在梦中的环星下抬头,湖岸灯塔、松林、长桥与火星,梦中抬头接到断角者睁眼,Echoes · 479 帧 · C♯4 · 力度 82,Celesta,1
+10,醒来,00:17:10,00:19:24,521,594,566,Scenes/07-E.blend,E-Prisoner,断角者独自睁眼，回望后低头,提灯与呼吸轻晃,视线往下，切到指尖,Echoes · 523 帧 · A2 · 力度 82,Slow violas / Oboe,5
+11,短暂放行,00:19:24,00:21:23,595,653,634,Scenes/07-E.blend,E-Prisoner,手指悬停，按下屏蔽器开关,七道闸叶打开,闸叶分开，接到外景,Echoes · 609 帧 · D4 · 力度 85,Oboe / Slow violas / Contrabass / Flute,7
+12,一束信号,00:21:23,00:23:17,654,707,686,Scenes/08-F.blend,,向黑暗中发出一段青绿脉冲,前沿与尾迹分离,脉冲离开，切回留下的人,Echoes · 664 帧 · C♯4 · 力度 82,Flute / Slow violas / Contrabass / Violoncello,7
+13,门内的人,00:23:17,00:25:02,708,752,731,Scenes/09-k.blend,k-Prisoner / k-Resident / k-Resident.001,两名族人看着断角者抬手，舱门逐渐挡住他的脸,断角背光与眼中的反光,近景门缝变窄，退至门外,Echoes · 718 帧 · F♯3 · 力度 82,Violoncello,1
+14,三道封印,00:25:02,00:27:04,753,814,805,Scenes/09-k.blend,k-Prisoner / k-Resident / k-Resident.001,门扇撞合，三锁从上到下逐道锁死，身后只剩绿火,三道锁的方位和解封镜头相同,门锁扣紧，切回屏蔽器,Echoes · 772 帧 · F♯3 · 力度 82,Timpani / Contrabass,4
+15,再次屏蔽,00:27:04,00:28:10,815,850,839,Scenes/10-l.blend,,七叶闸合上，中心信号被切断,闸芯迅速变暗,光源消失，回到睡去的族人,Echoes · 826 帧 · A♭3 · 力度 82,,0
+16,只剩一盏空灯,00:28:10,00:30:00,851,900,885,Scenes/11-n.blend,n-Resident / n-Resident.001 / n-Resident.002,族人再度合眼归入梦中，空位旁的灯熄灭,火焰亮点与舰桥接收器匹配,空位旁的灯接接收器,Echoes · 859 帧 · A3 · 力度 82,,0
+17,收到,00:30:00,00:33:16,901,1006,986,Scenes/12-G.blend,G-Nomai / G-Nomai.001 / G-Nomai.002,接收器只捕捉到一次短促的回声，挪麦人回头,冷光点亮接收器,收到信号，切向发出指令的舰员,Echoes · 902 帧 · A3 · 力度 82,Celesta / Clarinet / Slow violas / Pizzicato / Contrabass,17
+18,立刻出发,00:33:16,00:36:05,1007,1085,1054,Scenes/13-H.blend,H-Nomai / H-Nomai.001 / H-Nomai.002,舰长望向远方抬手指令跃迁,舷窗星线拉长,抬手接到匆忙书写的手,Echoes · 1011 帧 · B3 · 力度 82,Pizzicato / Celesta / Slow violas / Contrabass / Timpani / Violoncello / Clarinet / Horn,17
+19,未发出的信,00:36:05,00:38:14,1086,1154,1125,Scenes/13-H.blend,H-Nomai / H-Nomai.001 / H-Nomai.002,另一双手赶写讯息，最后一笔突然中断,刻痕接闪光,刻痕与跃迁闪光相接,Echoes · 1087 帧 · A♭4 · 力度 82,Pizzicato / Timpani / Violoncello / Horn / Slow violas / Contrabass / Violins,21
+20,折跃,00:38:14,00:41:06,1155,1236,1207,Scenes/14-I.blend,,完整母舰被跃迁环包围,蓝白曲面折入黑棘,跃迁环白光交给黑棘,Echoes · 1163 帧 · C♯4 · 力度 82,Pizzicato / Violoncello / Timpani / Violins,13
+21,母舰断裂,00:41:06,00:44:00,1237,1320,1292,Scenes/14-I.blend,,黑棘刺穿船体，侧翼折断，舷窗熄灭,破口、断片与火花,暗下去的舷窗接到分开的逃生舱,Echoes · 1260 帧 · A3 · 力度 82,Contrabass / Timpani / Violoncello,3
+22,失散,00:44:00,00:46:07,1321,1387,1371,Scenes/15-J.blend,,救生舱分头离开，两处亮点相隔星海,三颗舱灯一颗湮没,幸存的两个亮点变成两座新家,Echoes · 1347 帧 · A♭3 · 力度 82,Celesta,3
+23,沿着同一行字,00:46:07,00:48:00,1388,1440,1424,Scenes/15-J.blend,,两股螺旋记录从两座新家延展,笔尖接工作台,双螺旋引入工作台,Echoes · 1390 帧 · F♯3 · 力度 82,Violoncello / Slow violas / Harp,10
+24,核心,00:48:00,00:50:18,1441,1518,1486,Scenes/16-K.blend,K-Nomai / K-Nomai.001,左边的工匠转动手腕让两股能量相遇,青铜反射,同一工作台，另一双手,Echoes · 1477 帧 · A3 · 力度 82,Harp / Flute / Violoncello / Slow violas,15
+25,雕像,00:50:18,00:53:05,1519,1595,1555,Scenes/16-K.blend,K-Nomai / K-Nomai.001,换手和换代，另一侧的面具进入光中,眼眶里浮起金光,雕像旁的光接到追踪仪,Echoes · 1520 帧 · C♯4 · 力度 82,Harp / Flute / Slow violas / Violoncello,15
+26,追踪,00:53:05,00:55:15,1596,1665,1635,Scenes/16-K.blend,K-Nomai / K-Nomai.001,同一工作台上的追踪指针划过镜头,笔尖的弧接恒星轮缘,指针划圆接到太阳边缘,Echoes · 1650 帧 · C♯6 · 力度 96,Harp / Flute / Violoncello / Slow violas,13
+27,太阳站,00:55:15,00:57:26,1666,1736,1708,Scenes/17-L.blend,,观察站掠过不曾爆发的恒星,指示环逐圈熄灭,恒星未爆发，另切彗星长尾,Echoes · 1667 帧 · C♯4 · 力度 82,Harp / Violoncello / Timpani,8
+28,闯入者,00:57:26,01:00:29,1737,1829,1799,Scenes/17-L.blend,,冰核接近恒星，内部破裂,幽灵物质越过镜头,冰核炸裂，换到行星尺度,Echoes · 1737 帧 · C♯6 · 力度 97,Contrabass / Violins / Violoncello / Timpani,11
+29,幽灵物质,01:00:29,01:02:19,1830,1879,1860,Scenes/18-m.blend,,从破裂冰核跟随青白色的冲击前沿，直至吞没两颗有定居点的行星,星体边缘冷光掠过，定居灯火同时熄灭,星系中的波前切入屋内,Echoes · 1856 帧 · A3 · 力度 82,Timpani / Contrabass / Violins / Violoncello,10
+30,最后一双手,01:02:19,01:05:03,1880,1953,1930,Scenes/19-M.blend,M-Nomai / M-Nomai.001,幽灵物质冲入工坊，挪麦人丢下笔，手指松开,色温骤变,笔离手，切近观察坠落后的静止,Echoes · 1900 帧 · A3 · 力度 82,Timpani / Contrabass / Violoncello,9
+31,没有写完的信,01:05:03,01:07:00,1954,2010,1986,Scenes/19-M.blend,M-Nomai / M-Nomai.001,工匠倒伏在工作台前，异色晶簇下的笔迹渐暗,青白光退去，仪器停摆,未完成的工作接漫长的星轨,Echoes · 1970 帧 · C♯4 · 力度 94,Slow violas,2
+32,二十八万年,01:07:00,01:10:19,2011,2119,2089,Scenes/20-N.blend,,星轨加速，老去的太阳塌缩后自然爆发,火焰回流变蓝,超新星的光接到灰烬双星的能量,Echoes · 2057 帧 · C♯4 · 力度 98,Slow violas / Pizzicato / Timpani / Violoncello / Contrabass / Horn,17
+33,灰烬双星,01:10:19,01:13:04,2120,2194,2162,Scenes/21-O.blend,,能量沿环台流向核心,转入探测方向,核心启动，接向探测器,Echoes · 2128 帧 · F♯3 · 力度 91,Slow violas / Contrabass / Pizzicato / Violoncello / Horn / Timpani,34
+34,第一次发射,01:13:04,01:16:05,2195,2285,2240,Scenes/22-P.blend,,掠过深巨星，探测器冲出断裂的环段,尾迹接天球,尾迹接到不同方向的轨迹,Echoes · 2214 帧 · F♯3 · 力度 91,Pizzicato / Violoncello / Slow violas / Horn / Contrabass / Timpani / Harp,39
+35,"第 9,318,054 次",01:16:05,01:19:12,2286,2382,2360,Scenes/23-Q.blend,,"探测轨迹不断改变方向，第 9,318,054 次发射找到宇宙之眼的位置",金色回波与计数,锁定目标，切到记忆雕像,Echoes · 2301 帧 · F♯3 · 力度 91,Violoncello / Pizzicato / Harp / Slow violas / Timpani / Contrabass / Violins / Horn / Tubular bells,62
+36,睁开,01:19:12,01:21:21,2383,2451,2440,Scenes/24-R.blend,R-Hatchling,记忆雕像由下向上睁开三眼,金色记忆升起,三只眼接四只眼,Echoes · 2447 帧 · A♭3 · 力度 104,Slow violas / Timpani / Pizzicato / Harp / Violoncello / Contrabass / Violins,41
+37,四只眼睛,01:21:21,01:24:00,2452,2520,2494,Scenes/24-R.blend,R-Hatchling,光流越过小哈斯的脸，身体向后缩,视线移到记录,惊讶的目光接到翻译器,Echoes · 2464 帧 · A3 · 力度 117,Harp / Pizzicato,8
+38,读懂,01:24:00,01:26:21,2521,2601,2571,Scenes/25-S.blend,S-Hatchling,木炉星上小哈斯举起翻译器，扫描螺旋,夕照越过耳廓,推近越肩视角,Echoes · 2529 帧 · C♯4 · 力度 81,Clarinet,2
+39,旧日文字,01:26:21,01:29:00,2602,2670,2645,Scenes/25-S.blend,S-Hatchling,越肩进入译读屏幕，刻痕化为图形,圆形刻痕接月岸,圆形记录接到月岸,Echoes · 2605 帧 · F♯3 · 力度 62,Clarinet,2
+40,量子卫星,01:29:00,01:32:03,2671,2763,2728,Scenes/26-T.blend,T-Solanum / T-HatchlingSuit,越过浮石看见第六处月岸的身影,冷月光与碎岩,由远处所莱内姆切到近处石板,Echoes · 2691 帧 · B2 · 力度 57,Oboe,2
+41,你与眼,01:32:03,01:35:24,2764,2874,2845,Scenes/26-T.blend,T-Solanum / T-HatchlingSuit,小哈斯挑选两枚石板，放到一起,两条刻痕相接,两枚石板接到摊开的手掌,Echoes · 2822 帧 · B1 · 力度 60,Oboe / Slow violas / Flute,6
+42,提问,01:35:24,01:39:22,2875,2992,2968,Scenes/27-U.blend,U-Solanum / U-HatchlingSuit,所莱内姆撑杖抬手，掌心翻向天空,视线越过掌心,循手势抬头,Echoes · 2908 帧 · C♯2 · 力度 72,Slow violas / Flute,5
+43,观察者,01:39:22,01:42:00,2993,3060,3044,Scenes/28-V.blend,V-Solanum / V-HatchlingSuit,仰头，两人一同等待回答,面具上的第三只眼,留出等待，切入黑暗中的牢门,Echoes · 2995 帧 · E♭2 · 力度 81,Slow violas / Flute,4
+44,三道封印,01:42:00,01:44:08,3061,3128,3107,Scenes/29-W.blend,W-Prisoner / W-HatchlingSuit,门闩松脱，暗门分开,青焰从缝隙里渗出,门缝亮起，切到相望的两个人,Echoes · 3082 帧 · C♯2 · 力度 96,Harp,3
+45,相认,01:44:08,01:45:28,3129,3178,3165,Scenes/29-W.blend,W-Prisoner / W-HatchlingSuit,两个时代的人第一次对望,光落在放映轮上,目光移向放映装置,Echoes · 3169 帧 · B2 · 力度 119,Violoncello / Harp / Slow violas,7
+46,回信,01:45:28,01:49:09,3179,3279,3253,Scenes/30-X.blend,X-Prisoner / X-HatchlingSuit,小哈斯将挪麦母舰带到幽禁者面前,投影照亮羽毛,金色投影映回幽禁者的脸,Echoes · 3212 帧 · B♭3 · 力度 116,Harp / Violoncello / Slow violas,10
+47,有人听见了,01:49:09,01:54:20,3280,3440,3406,Scenes/30-X.blend,X-Prisoner / X-HatchlingSuit,指尖松动，视线抬起，闭眼再睁开,青绿转金色再转篝火橙,火光照亮瞳孔，推入幽禁者的眼神,Echoes · 3418 帧 · F♯3 · 力度 119,Harp / Slow violas / Violoncello,12
+48,余烬,01:54:20,01:56:29,3441,3509,3488,Scenes/31-r.blend,r-Prisoner,眼睛忽然睁大，三色光从眼底升起,灯火熄暗，眼中亮起一圈波纹,从眼中的光点切到胸口,一声孤独的弦音,Violoncello / Celesta,4
+49,想起那道光,01:56:29,01:59:14,3510,3584,3564,Scenes/31-r.blend,r-Prisoner,幽禁者向后缩，低头，颤抖着收手到胸前,指尖一粒青光从暗处升起,指尖接到远方的青光,心跳与灯的轻响,Violoncello / Celesta / Slow violas / Piano / Contrabass,15
+50,那一瞬,01:59:14,02:01:23,3585,3653,3639,Scenes/32-s.blend,,那次短暂的信号划破长夜，在湖面上点亮金色母舰,青色波纹与金色的舷窗,随弧线转向母舰,独奏木管，微光追上母舰,Piano / Harp / Flute / Voices / Oboe / Slow violas / Violins / Contrabass,26
+51,每一代人,02:01:23,02:04:05,3654,3725,3698,Scenes/32-s.blend,,母舰侧身掠过，尾迹写出一代代延续的螺旋,金色手迹的末端亮起橙色火种,从最后一笔转入湖上银河,中低弦和竖琴接力,Harp / Piano / Flute / Oboe / Voices / Slow violas / Violins / Contrabass / Horn / Tubular bells / Timpani,56
+52,星河作答,02:04:05,02:07:19,3726,3829,3807,Scenes/33-t.blend,t-Prisoner / t-HatchlingSuit,从两人的背后退到湖上，故乡上空浮出三色星河,星河绕过环星倒映在水面，萤火如繁星,回到星海下的两人,弦乐与圆号打开声场,Piano / Horn / Oboe / Harp / Violins / Voices / Slow violas / Contrabass / Tubular bells / Timpani,54
+53,交到你手中,02:07:19,02:10:06,3830,3906,3884,Scenes/33-t.blend,t-Prisoner / t-HatchlingSuit,断角者向小哈斯伸出手，火光从指尖落进手套,近处的暖光依次照亮两只手,火光飞入眼底,口琴接过长笛的三音短句,Piano / Harp / Harmonica / Voices / Slow violas / Violins / Contrabass / Horn,48
+54,仰头长鸣,02:10:06,02:12:26,3907,3986,3960,Scenes/34-u.blend,u-Prisoner,幽禁者屏息俯身，仰起头，张开左臂，羽毛随身体舒展,金色光雨升起，映亮断角,镜头贴近，光雨渐止,长音越过乐队，重音后收声,Piano / Harp / Horn / Violins / Voices / Slow violas / Contrabass / Timpani / Tubular bells,45
+55,回望,02:12:26,02:14:20,3987,4040,4015,Scenes/34-u.blend,u-Prisoner,他合眼，缓缓将目光落回小哈斯,三色微光退回牢房中的火色,回到牢房里的垂首和松手,琴弦余音，落回一粒琴音,Harp / Piano / Celesta,13
+56,余温,02:14:20,02:16:10,4041,4090,4065,Scenes/35-Y.blend,Y-Prisoner / Y-HatchlingSuit,灯光不再颤抖，幽禁者向小哈斯垂首,金光渐弱,垂首后切手,Echoes · 4072 帧 · A♭3 · 力度 117,,0
+57,松开,02:16:10,02:18:00,4091,4140,4122,Scenes/35-Y.blend,Y-Prisoner / Y-HatchlingSuit,手放下，掌心打开,手势接到取芯,掌心松开，闪回坐标,Echoes · 4094 帧 · C♯4 · 力度 119,Slow violas / Timpani / Violoncello / Contrabass / Pizzicato,9
+58,深巨星,02:18:00,02:20:16,4141,4216,4191,Scenes/36-Z.blend,,记忆闪回，三组坐标在深海一起浮现,水里明灭的光幕,深海的光接到跃迁核心,Echoes · 4159 帧 · B♭3 · 力度 116,Violoncello / Pizzicato / Timpani / Violins / Slow violas / Contrabass,19
+59,取芯,02:20:16,02:23:21,4217,4311,4281,Scenes/37-a.blend,a-HatchlingSuit,宇航服手套从转移座中取出跃迁核心,环台失去光源,取芯后的黑暗接入黑棘,Echoes · 4267 帧 · F♯3 · 力度 116,Pizzicato / Violoncello / Timpani / Violins / Slow violas / Horn / Harp / Contrabass,25
+60,重返黑棘,02:23:21,02:26:03,4312,4383,4361,Scenes/38-b.blend,,循暗红的藤蔓找到残破的母舰,头灯回到舷窗,从折断的侧翼进到舰桥,Echoes · 4365 帧 · F♯3 · 力度 119,Harp / Violoncello / Pizzicato / Horn / Timpani / Violins / Slow violas / Contrabass,26
+61,空着的位置,02:26:03,02:29:05,4384,4475,4443,Scenes/39-c.blend,c-HatchlingSuit,小哈斯站在旧日舰员的位置，将核心推入底座,安装环合拢,锁紧核心，切到坐标输入,Echoes · 4441 帧 · C♯4 · 力度 119,Pizzicato / Harp / Violoncello / Horn / Timpani / Violins / Slow violas / Contrabass / Voices,35
+62,输入坐标,02:29:05,02:31:26,4476,4556,4537,Scenes/40-d.blend,d-HatchlingSuit,三组符号依次接通,飞船重新亮起,第三组符号接到电流,Echoes · 4506 帧 · C♯6 · 力度 82,Harp / Pizzicato / Violoncello / Timpani / Slow violas,20
+63,第二次跃迁,02:31:26,02:33:15,4557,4605,4570,Scenes/40-d.blend,d-HatchlingSuit,两枚晶体反转，光环掠过镜头,跃迁回到最初的目的地,光环掠过，切到宇宙之眼前,Echoes · 4593 帧 · C♯6 · 力度 74,Violins / Flute,4
+64,抵达,02:33:15,02:35:16,4606,4666,4646,Scenes/41-e.blend,,残破母舰冲出跃迁口，三道光沿飞船尾迹在眼前相会,雷光刻出舰身,从母舰切向岩门与渺小身影,Echoes · 4636 帧 · F♯6 · 力度 82,Flute,2
+65,最后一步,02:35:16,02:39:00,4667,4770,4701,Scenes/42-f.blend,f-HatchlingSuit,越过微小的人影，升至蓝紫漩涡上方,白光接记忆,白光接到记忆中的火光,Echoes · 4679 帧 · C♯6 · 力度 82,Violoncello,1
+66,记得断角,02:39:00,02:39:26,4771,4796,4783,Scenes/43-g.blend,g-Solanum / g-Chert / g-Riebeck / g-Cellist / g-Esker / g-Gabbro / g-Feldspar,演奏者迎向火光,反光点,断角接三眼,Echoes · 4772 帧 · C♯4 · 力度 28 / Encore · 4771 帧 · E5 · 力度 112,Banjo / Violoncello,3
+67,记得三眼,02:39:26,02:40:22,4797,4822,4809,Scenes/43-g.blend,g-Solanum / g-Chert / g-Riebeck / g-Cellist / g-Esker / g-Gabbro / g-Feldspar,面具在火星旁转动,反光点,三眼接四眼,Encore · 4813 帧 · A4 · 力度 102,Banjo / Harmonica / Violoncello,4
+68,记得四眼,02:40:22,02:41:18,4823,4848,4839,Scenes/43-g.blend,g-Solanum / g-Chert / g-Riebeck / g-Cellist / g-Esker / g-Gabbro / g-Feldspar,埃斯科抬起头，吹起口哨,口哨接拨弦,口哨接拨弦,Encore · 4834 帧 · E5 · 力度 112,Banjo / Harmonica / Violoncello,5
+69,拨弦,02:41:18,02:43:00,4849,4890,4876,Scenes/44-h.blend,h-Solanum / h-Chert / h-Riebeck / h-Cellist / h-Esker / h-Gabbro / h-Feldspar,瑞拜克的手和弦振动,合奏进入,拨弦接运弓与鼓点,Encore · 4876 帧 · G5 · 力度 112,Banjo / Violoncello / Harmonica,5
+70,应和,02:43:00,02:44:12,4891,4932,4915,Scenes/44-h.blend,h-Solanum / h-Chert / h-Riebeck / h-Cellist / h-Esker / h-Gabbro / h-Feldspar,弓毛掠过弦，鼓手应拍,火星上升,局部动作展开到七人全景,Encore · 4918 帧 · D5 · 力度 109,Banjo / Harmonica,4
+71,最后一次合奏,02:44:12,02:47:08,4933,5018,4984,Scenes/44-h.blend,h-Solanum / h-Chert / h-Riebeck / h-Cellist / h-Esker / h-Gabbro / h-Feldspar,记忆中的主观视角，七人围火，后退并仰望,火光化为新星,仰望火星，接到星空中的第一束光,Encore · 5002 帧 · G5 · 力度 118,Harmonica / Banjo / Slow violas,15
+72,第一束光,02:47:08,02:50:00,5019,5100,5063,Scenes/45-i.blend,,三色星流在终止和弦上展开，退入远方,留在星空中,延音消散，停在新生宇宙,Encore · 5023 帧 · A4 · 力度 121,Banjo / Harmonica / Violins / Horn / Violoncello / Tubular bells,12
