@@ -1,6 +1,6 @@
-# 星际拓荒 MMD · 仅免费素材
+# 星际拓荒 MV · 仅免费素材
 
-[Agent 制作指令](outer-wilds-mmd.md) · [九段合场与模型](Production/index.html) · [造型与取帧出处](Production/References.md) · [离线选材册](index.html) · [文件与校验值](assets.csv)
+[Blender 制作指令](outer-wilds-mv.md) · [Tela 制作指令](outer-wilds-mv-tela.md) · [九段合场与模型](Production/index.html) · [造型与取帧出处](Production/References.md) · [离线选材册](index.html) · [文件与校验值](assets.csv)
 
 **个人工作目录，含本篇和 DLC 剧透。请勿把整包转发或上传。**
 

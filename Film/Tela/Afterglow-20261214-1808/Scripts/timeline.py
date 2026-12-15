@@ -34,8 +34,10 @@ def savecsv(path,rows):
   writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
 def reference_path(path):
  # Keep the original manifests intact when reopening the project in a different checkout.
- root,mark,rel=path.partition('/outer-wilds-mmd/')
- return os.path.relpath(W.parents[2]/rel if mark else path,W)
+ for prefix in ('/outer-wilds-mv/', '/outer-wilds-mmd/'):
+  _,mark,rel=path.partition(prefix)
+  if mark:return os.path.relpath(W.parents[2]/rel,W)
+ return os.path.relpath(path,W)
 def index():
  shots={}
  for p in sorted(W.glob('Runs/*/run.json')):
