@@ -1,0 +1,16 @@
+{
+ "blender": "4.5.17 LTS",
+ "file": "out-wilds-mv-v2.blend",
+ "strips": 73,
+ "images": 8340,
+ "errors": [],
+ "audio": "//Audio/Answer.wav",
+ "sound_in": 1,
+ "sound_end_exclusive": 8341,
+ "fps": 30,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "markers": 72
+}

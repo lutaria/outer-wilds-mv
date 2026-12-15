@@ -1,0 +1,90 @@
+{
+ "browser": "156.0.8078.4",
+ "chapters_and_switches": [
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 0.016636,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 20.004649,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 55.012939,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 75,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 102.01133,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 123.505712,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 139.002451,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 187,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 218,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.webm",
+   "t": 218.31723,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  },
+  {
+   "src": "Output/out-wilds-mv-v2.mp4",
+   "t": 218.352824,
+   "playing": true,
+   "muted": false,
+   "volume": 1
+  }
+ ],
+ "mp3": {
+  "src": "Output/out-wilds-mv-v2.mp3",
+  "t": 0.502133,
+  "playing": true,
+  "muted": false,
+  "volume": 1
+ },
+ "script_errors": []
+}

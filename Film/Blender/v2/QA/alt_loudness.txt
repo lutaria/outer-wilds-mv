@@ -1,0 +1,57 @@
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, matroska,webm, from 'Output/out-wilds-mv-v2.webm':
+  Metadata:
+    title           : 信号抵达之后
+    COMMENT         : Non-commercial fan film. Mobius Digital / Andrew Prahlow / MikoWorks • https://www.youtube.com/@miko-works
+    ARTIST          : Return Wave • Outer Wilds fan film
+    ENCODER         : Lavf60.16.100
+  Duration: 00:04:38.01, start: -0.007000, bitrate: 16156 kb/s
+  Stream #0:0: Video: vp9 (Profile 0), yuv420p(tv, bt709, progressive), 1920x1080, SAR 1:1 DAR 16:9, 30 fps, 30 tbr, 1k tbn
+    Metadata:
+      ENCODER         : Lavc60.31.102 libvpx-vp9
+      DURATION        : 00:04:38.000000000
+  Stream #0:1: Audio: opus, 48000 Hz, stereo, fltp (default)
+    Metadata:
+      title           : Original mix • stereo
+      ENCODER         : Lavc60.31.102 libopus
+      DURATION        : 00:04:38.008000000
+Stream mapping:
+  Stream #0:1 -> #0:0 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    title           : 信号抵达之后
+    COMMENT         : Non-commercial fan film. Mobius Digital / Andrew Prahlow / MikoWorks • https://www.youtube.com/@miko-works
+    ARTIST          : Return Wave • Outer Wilds fan film
+    encoder         : Lavf60.16.100
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      title           : Original mix • stereo
+      DURATION        : 00:04:38.008000000
+      encoder         : Lavc60.31.102 pcm_s16le
+[out#0/null @ 0x641354fc0240] video:0kB audio:52125kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+size=N/A time=00:04:37.90 bitrate=N/A speed= 110x
+[Parsed_ebur128_0 @ 0x64135502a240] Summary:
+
+  Integrated loudness:
+    I:         -20.9 LUFS
+    Threshold: -31.4 LUFS
+
+  Loudness range:
+    LRA:        11.8 LU
+    Threshold: -41.4 LUFS
+    LRA low:   -28.9 LUFS
+    LRA high:  -17.1 LUFS
+
+  True peak:
+    Peak:       -3.7 dBFS

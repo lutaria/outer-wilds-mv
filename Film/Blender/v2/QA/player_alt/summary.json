@@ -1,0 +1,86 @@
+{
+ "player": "156.0.8078.4",
+ "duration_monotonic": 20.09891695700935,
+ "last": {
+  "t": 278.008,
+  "muted": false,
+  "volume": 1,
+  "rate": 1,
+  "paused": true,
+  "ctx": "running",
+  "ended": true,
+  "quality": {
+   "total": 900,
+   "dropped": 0,
+   "corrupted": 0
+  },
+  "src": "Output/out-wilds-mv-v2.webm",
+  "level": [
+   3.164018245234009e-08,
+   3.125102902700374e-08
+  ]
+ },
+ "sample_count": 200,
+ "mute_events": 0,
+ "min_volume": 1,
+ "speeds": [
+  1
+ ],
+ "time_jumps_over_0.4": 4,
+ "levels_schema": [
+  "start",
+  "end",
+  "samples",
+  "L max RMS",
+  "R max RMS",
+  "L mean RMS",
+  "R mean RMS"
+ ],
+ "levels": [
+  [
+   0,
+   5,
+   32,
+   0.07136,
+   0.056702,
+   0.030577,
+   0.032322
+  ],
+  [
+   137,
+   143,
+   12,
+   0.054813,
+   0.045251,
+   0.029959,
+   0.029332
+  ],
+  [
+   244,
+   250,
+   32,
+   0.124311,
+   0.115345,
+   0.066963,
+   0.067508
+  ],
+  [
+   272,
+   276,
+   45,
+   0.077723,
+   0.068892,
+   0.021895,
+   0.019632
+  ],
+  [
+   276,
+   278,
+   20,
+   0.001744,
+   0.001145,
+   0.000691,
+   0.000431
+  ]
+ ]
+}

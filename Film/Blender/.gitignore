@@ -1,0 +1,20 @@
+# The v2 master reads these JPEGs directly. Keep other render stages local.
+!v2/Renders/
+v2/Renders/*
+!v2/Renders/grade/
+v2/Temp/
+v2/Working/
+v2/QA/logs/
+v2/QA/*.pid
+v2/QA/*.npy
+v2/QA/*_review/reference.npy
+
+# Small, cited production records.
+!v2/QA/gpu.log
+!v2/QA/music.log
+!v2/QA/sound_map.log
+!v2/QA/heart_collisions.log
+!v2/QA/feed_mp4.log
+!v2/QA/feed_webm.log
+!v2/QA/final_checks.log
+!v2/QA/hairtest.log

@@ -1,0 +1,34 @@
+{
+  "source": "Audio/Answer.wav",
+  "frames_examined": 13344000,
+  "channels": [
+    {
+      "channel": 0,
+      "max_adjacent_step_fullscale": 0.12031,
+      "at": 51.858938,
+      "isolated_over_0.08_and_11x_rms_within_10ms": [],
+      "quiet_below_80db_for_over_0.4s": [
+        [
+          98.82,
+          102.01
+        ]
+      ],
+      "end_step": 0.0,
+      "max_10ms_before_end": 0.0
+    },
+    {
+      "channel": 1,
+      "max_adjacent_step_fullscale": 0.123493,
+      "at": 51.858938,
+      "isolated_over_0.08_and_11x_rms_within_10ms": [],
+      "quiet_below_80db_for_over_0.4s": [
+        [
+          98.91,
+          102.01
+        ]
+      ],
+      "end_step": 0.0,
+      "max_10ms_before_end": 0.0
+    }
+  ]
+}

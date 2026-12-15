@@ -1,0 +1,34 @@
+{
+  "source": "Output/out-wilds-mv-v2.mp3",
+  "frames_examined": 13344000,
+  "channels": [
+    {
+      "channel": 0,
+      "max_adjacent_step_fullscale": 0.120031,
+      "at": 51.858938,
+      "isolated_over_0.08_and_11x_rms_within_10ms": [],
+      "quiet_below_80db_for_over_0.4s": [
+        [
+          98.82,
+          102.01
+        ]
+      ],
+      "end_step": 2.213870579914623e-12,
+      "max_10ms_before_end": 7.60482699035947e-09
+    },
+    {
+      "channel": 1,
+      "max_adjacent_step_fullscale": 0.123086,
+      "at": 51.858938,
+      "isolated_over_0.08_and_11x_rms_within_10ms": [],
+      "quiet_below_80db_for_over_0.4s": [
+        [
+          98.91,
+          102.01
+        ]
+      ],
+      "end_step": 1.2484262755518838e-13,
+      "max_10ms_before_end": 7.510455368731073e-09
+    }
+  ]
+}

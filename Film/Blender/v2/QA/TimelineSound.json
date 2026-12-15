@@ -1,0 +1,16 @@
+{
+  "rate": 48000,
+  "subtype": "PCM_24",
+  "frames_rendered": 13344256,
+  "frames_master": 13344000,
+  "abs_error_peak": [
+    0.0,
+    0.0
+  ],
+  "abs_error_rms": [
+    0.0,
+    0.0
+  ],
+  "trailing_frames": 256,
+  "trailing_abs_peak": 0.0
+}

@@ -1,0 +1,44 @@
+{
+ "checked": "2026-12-15T14:27:53+08:00",
+ "start": "2026-12-15T13:05:21+08:00",
+ "end": "2026-12-15T13:49:16+08:00",
+ "elapsed_s": 2635.0,
+ "delivered_fps": 3.1651,
+ "renders_including_retake": 8595,
+ "raw_bytes_final": 3977958831,
+ "grade_bytes_final": 5858021716,
+ "disk_allocated_bytes": {
+  "Renders/grade": 5875261440,
+  "Scenes": 287789056,
+  "Animation": 20070400,
+  "Scripts": 184905728,
+  "Audio": 714858496,
+  "QA": 39661568,
+  "Output": 1249406976,
+  "out-wilds-mv-v2.blend": 208896,
+  ".": 8372191232
+ },
+ "file_bytes": {
+  "out-wilds-mv-v2.webm": 561462414,
+  "out-wilds-mv-v2.mp4": 631109257,
+  "Poster.jpg": 158375,
+  "Highlights.jpg": 1262426,
+  "Play.html": 4802,
+  "out-wilds-mv-v2.mp3": 11122811
+ },
+ "usage_percent": {
+  "samples": 99,
+  "max": 100.0,
+  "mean": 83.63
+ },
+ "memory_MiB": {
+  "samples": 99,
+  "max": 9820.0,
+  "mean": 7061.05
+ },
+ "temperature_C": {
+  "samples": 99,
+  "max": 65.0,
+  "mean": 61.36
+ }
+}

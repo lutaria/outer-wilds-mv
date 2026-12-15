@@ -1,0 +1,97 @@
+{
+ "graded_frame_stream_sha256": "fdc68e4a162db8e53597866f11134973af3d6aae0aa3d0b53ea0f664c5cc70e6",
+ "editor_vs_grade": {
+  "24": {
+   "shot": "water",
+   "local": "0024.jpg",
+   "MAE": 0.0,
+   "max": 0
+  },
+  "1441": {
+   "shot": "jail",
+   "local": "0031.jpg",
+   "MAE": 0.0,
+   "max": 0
+  },
+  "5186": {
+   "shot": "release",
+   "local": "0086.jpg",
+   "MAE": 0.0,
+   "max": 0
+  },
+  "6127": {
+   "shot": "input",
+   "local": "0097.jpg",
+   "MAE": 0.0,
+   "max": 0
+  },
+  "7675": {
+   "shot": "cello",
+   "local": "0031.jpg",
+   "MAE": 0.0,
+   "max": 0
+  },
+  "8236": {
+   "shot": "birth",
+   "local": "0136.jpg",
+   "MAE": 0.0,
+   "max": 0
+  }
+ },
+ "input_from_streamed_export": {
+  "mp4": "fdc68e4a162db8e53597866f11134973af3d6aae0aa3d0b53ea0f664c5cc70e6",
+  "webm": "fdc68e4a162db8e53597866f11134973af3d6aae0aa3d0b53ea0f664c5cc70e6"
+ },
+ "decoded_full_timeline_48x27_luma_MAE": {
+  "mean": 0.15809972392456406,
+  "max": 0.4868827160493827,
+  "at": 6534,
+  "frames_over_4": []
+ },
+ "main": {
+  "max_abs_audio_lag_samples": 0,
+  "min_corr": 0.999959,
+  "warnings": [
+   [
+    8340,
+    "black?",
+    4.173929988662132
+   ]
+  ],
+  "outliers": [
+   [
+    43.64,
+    2918,
+    "kill"
+   ],
+   [
+    39.57,
+    2917,
+    "kill"
+   ]
+  ]
+ },
+ "alt": {
+  "max_abs_audio_lag_samples": 0,
+  "min_corr": 0.997355,
+  "warnings": [
+   [
+    8340,
+    "black?",
+    4.459467120181406
+   ]
+  ],
+  "outliers": [
+   [
+    43.63,
+    2918,
+    "kill"
+   ],
+   [
+    39.56,
+    2917,
+    "kill"
+   ]
+  ]
+ }
+}

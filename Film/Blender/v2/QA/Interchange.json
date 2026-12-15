@@ -1,0 +1,25 @@
+{
+  "timeline_frames": 8340,
+  "scenes": 72,
+  "working_assets": 39,
+  "vmd_files": 133,
+  "actors": [
+    "Cellist",
+    "Chert",
+    "Esker",
+    "Feldspar",
+    "Gabbro",
+    "Hatchling",
+    "HatchlingSuit",
+    "Nomai",
+    "Prisoner",
+    "Resident",
+    "Riebeck",
+    "Solanum"
+  ],
+  "sampled_poses": 1197,
+  "bound": 0.0001,
+  "max_quaternion_component": 2.384185791015625e-07,
+  "max_position_component": 1.1920928955078125e-07,
+  "scene_pose_keys": 208221
+}
