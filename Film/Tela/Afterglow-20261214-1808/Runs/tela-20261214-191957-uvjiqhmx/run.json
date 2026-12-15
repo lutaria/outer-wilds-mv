@@ -1,0 +1,102 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Hatchling.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Solanum.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Prisoner.png"
+  ],
+  "prompts": [
+    "A wide firelit group portrait in a single continuous stylized low-poly 3D animation. First person from the empty side of a campfire, at seated eye level in a dark pine clearing under stars. Exactly seven friends sit in a semicircle on logs, all playing together. Five small blue amphibian travelers of the species in <Picture 1> wear different rustic outdoor clothes in rust, ochre, blue and brown. They beat a hand drum, pick a round banjo, play a flute and a harmonica and whistle. On the left the single masked green-robed musician from <Picture 2> plays a stone keyboard. On the far right the tall owl from <Picture 3> with one broken antler bows a wooden string instrument. Nobody standing. Warm rim light traces their profiles. Heads nod at different times, hands keep time, the fire flares sending sparks high. Camera slowly retreats through foreground pine branches to reveal the whole intimate circle. Crackle and wind only, no speech, no soundtrack, text or edits.\n"
+  ],
+  "seed": 714520,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 714520,
+      "file": "shot-01-v01-s714520.mp4",
+      "sheet": "shot-01-v01-s714520.jpg",
+      "request_s": 598.423,
+      "trim_s": 1.246,
+      "exact5_s": 599.669,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 95703.024358,
+        "dit_ms": 390469.0625,
+        "encode_ms": 84950.541467,
+        "io_ms": 1531.23283,
+        "wall_ms": 598321.000342
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-b9xabkx8.host.csv",
+  "startup_s": 210.205,
+  "total_s": 811.544
+}

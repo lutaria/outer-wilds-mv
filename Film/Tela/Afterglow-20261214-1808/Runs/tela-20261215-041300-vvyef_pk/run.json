@@ -1,0 +1,102 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Door.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Prisoner.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Mantle.png"
+  ],
+  "prompts": [
+    "A prisoner is forced into a wooden cell. Camera from inside, fixed looking out through a black arched doorway like <Picture 1>, its heavy plank door wide open. In the middle the captive from <Picture 2> with his short stump on screen left, tall antler on the right and green lantern stumbles forward over the threshold looking down. Two much taller guards behind him with matching owl faces both have TWO immense, tall, SYMMETRICAL fully branched deer antlers like great crowns, and the patterned maroon shoulder cloth of <Picture 3>. The intact paired antlers of both guards stand out clearly against bright blue-green fog. They let go of his shoulders and step back. The prisoner turns fearfully to look back as the heavy door swings closed excluding the guards, the light shrinks to a slit. One unbroken filmic low-poly 3D shot. Restrained green rim light, natural cloth settling. No music, voices or text, only a caught breath and iron latch.\n"
+  ],
+  "seed": 716120,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716120,
+      "file": "shot-01-v01-s716120.mp4",
+      "sheet": "shot-01-v01-s716120.jpg",
+      "request_s": 611.907,
+      "trim_s": 0.96,
+      "exact5_s": 612.867,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99341.838562,
+        "dit_ms": 382530.984375,
+        "encode_ms": 91140.341478,
+        "io_ms": 1216.414888,
+        "wall_ms": 611823.410177
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-042jmwkq.host.csv",
+  "startup_s": 218.651,
+  "total_s": 833.279
+}

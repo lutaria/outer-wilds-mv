@@ -1,0 +1,80 @@
+{
+  "L1": {
+    "frame": 2565,
+    "area": 92352.0,
+    "order": [
+      84.1,
+      84.38,
+      84.66
+    ],
+    "lines": [
+      {
+        "vertices": 3,
+        "fraction_above_160": 1.0,
+        "median": 252.0
+      },
+      {
+        "vertices": 4,
+        "fraction_above_160": 1.0,
+        "median": 252.0
+      },
+      {
+        "vertices": 6,
+        "fraction_above_160": 1.0,
+        "median": 252.0
+      }
+    ]
+  },
+  "V1": {
+    "frame": 3603,
+    "area": 301107.9267578125,
+    "order": [
+      118.94,
+      119.22,
+      119.5
+    ],
+    "lines": [
+      {
+        "vertices": 3,
+        "fraction_above_160": 1.0,
+        "median": 248.0
+      },
+      {
+        "vertices": 4,
+        "fraction_above_160": 1.0,
+        "median": 252.0
+      },
+      {
+        "vertices": 6,
+        "fraction_above_160": 1.0,
+        "median": 252.0
+      }
+    ]
+  },
+  "V4": {
+    "frame": 3992,
+    "area": 376660.5,
+    "order": [
+      130.13,
+      130.84,
+      132.37
+    ],
+    "lines": [
+      {
+        "vertices": 3,
+        "fraction_above_160": 1.0,
+        "median": 248.0
+      },
+      {
+        "vertices": 4,
+        "fraction_above_160": 1.0,
+        "median": 251.0
+      },
+      {
+        "vertices": 6,
+        "fraction_above_160": 1.0,
+        "median": 250.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,518 @@
+{
+ "args": [
+  "ffmpeg",
+  "-nostdin",
+  "-loglevel",
+  "error",
+  "-y",
+  "-f",
+  "rawvideo",
+  "-pix_fmt",
+  "bgr24",
+  "-s:v",
+  "960x540",
+  "-framerate",
+  "30",
+  "-i",
+  "pipe:0",
+  "-ss",
+  "0.0",
+  "-t",
+  "170.0",
+  "-i",
+  "Audio/Mix.wav",
+  "-map",
+  "0:v:0",
+  "-map",
+  "1:a:0",
+  "-vf",
+  "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1",
+  "-color_primaries",
+  "bt709",
+  "-color_trc",
+  "bt709",
+  "-colorspace",
+  "bt709",
+  "-c:v",
+  "libx264",
+  "-preset",
+  "veryfast",
+  "-threads:v",
+  "6",
+  "-crf",
+  "17",
+  "-profile:v",
+  "high",
+  "-level:v",
+  "4.1",
+  "-g",
+  "90",
+  "-video_track_timescale",
+  "30000",
+  "-c:a",
+  "aac",
+  "-profile:a",
+  "aac_low",
+  "-b:a",
+  "256k",
+  "-ar",
+  "48000",
+  "-ac",
+  "2",
+  "-disposition:a:0",
+  "default",
+  "-metadata",
+  "title=信号抵达之后",
+  "-metadata",
+  "artist=非官方同人作品 · MikoWorks / Andrew Prahlow",
+  "-metadata",
+  "comment=Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial",
+  "-movflags",
+  "+faststart",
+  "Edit/Preview.mp4"
+ ],
+ "clips": [
+  {
+   "id": "A1",
+   "frames": 114,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-01-v01-s715400.mp4",
+   "hash_bgr": "ac58397a889a79c85c5c3a0115ed0bc7065852b25da129541157208400bea8d9",
+   "elapsed": 1.179
+  },
+  {
+   "id": "A2",
+   "frames": 102,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-03-v01-s715003.mp4",
+   "hash_bgr": "ca3a217ee718de8de50f43b3120a5828dd21d1806a4fc7e6090c5083a1bef1dd",
+   "elapsed": 2.124
+  },
+  {
+   "id": "A3",
+   "frames": 102,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-04-v01-s715004.mp4",
+   "hash_bgr": "6b125c69811a205a7d4f29e2a51248fb83d310fbcb10cb498eca70aadc0295d7",
+   "elapsed": 3.07
+  },
+  {
+   "id": "B1",
+   "frames": 84,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-02-v01-s715401.mp4",
+   "hash_bgr": "aed1954dbf17f77d201e088cfb6b654a148229cb6ce26ffa1b96f3ed7fea0a3a",
+   "elapsed": 3.977
+  },
+  {
+   "id": "B2",
+   "frames": 69,
+   "source": "Runs/tela-20261214-194321-hw9rlhza/shot-01-v01-s715000.mp4",
+   "hash_bgr": "e92dcb2d62cfcb3e7a006e8f4249d554c6196cdfce5ef332ae6cfe17279bc50b",
+   "elapsed": 4.663
+  },
+  {
+   "id": "B3",
+   "frames": 78,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-03-v01-s715402.mp4",
+   "hash_bgr": "7f407905b3f06ad8fe4c6927c2dfd110936d5aea4ebdf35d82115d4cd76bb3ce",
+   "elapsed": 5.457
+  },
+  {
+   "id": "B4",
+   "frames": 63,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-04-v01-s715403.mp4",
+   "hash_bgr": "368b6c9b050548040d975d0fd42ea67146ddc423f6d4da3273a421ccfcf9776a",
+   "elapsed": 6.163
+  },
+  {
+   "id": "B5",
+   "frames": 81,
+   "source": "Runs/tela-20261215-000112-yf0tdj90/shot-01-v01-s715500.mp4",
+   "hash_bgr": "8d6638f71b3d58f8fc9e909f1afb511df822c21582f1e354220d1072ebd81a9b",
+   "elapsed": 6.937
+  },
+  {
+   "id": "B6",
+   "frames": 99,
+   "source": "Runs/tela-20261215-003458-5bglrxhi/shot-01-v01-s715501.mp4",
+   "hash_bgr": "1d0193ea06fe4f3235af644cfff80c83d593bb3c4bbed11fbf587729f87423db",
+   "elapsed": 7.839
+  },
+  {
+   "id": "B7",
+   "frames": 81,
+   "source": "Runs/tela-20261215-045604-ajxbj7vm/shot-01-v01-s716300.mp4",
+   "hash_bgr": "d7c911395282df24f9da692ba7e2d4936b5f6277b8c469215795a6b88e0aa3ec",
+   "elapsed": 8.588
+  },
+  {
+   "id": "B8",
+   "frames": 57,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-05-v01-s715404.mp4",
+   "hash_bgr": "e9aa8b65c68bb2b0816bc08d6768b5ab2abf20c7417f10639664f6656e9d084a",
+   "elapsed": 9.114
+  },
+  {
+   "id": "B9",
+   "frames": 32,
+   "source": "Runs/tela-20261215-072258-mibm3k9r/shot-01-v01-s717200.mp4",
+   "hash_bgr": "d67453505e3379bf0ab4bdd3f4f7276de7bd0f0674a390a492270bf35a726532",
+   "elapsed": 9.396
+  },
+  {
+   "id": "B9a",
+   "frames": 52,
+   "source": "Runs/tela-20261214-222500-knurqvko/shot-01-v01-s715200.mp4",
+   "hash_bgr": "1c50503bd7f061ff85f7b84aa6400902993227e453b090787074673ee3794d9d",
+   "elapsed": 9.884
+  },
+  {
+   "id": "B10",
+   "frames": 46,
+   "source": "Runs/tela-20261215-044034-nftcb9fg/shot-01-v01-s716200.mp4",
+   "hash_bgr": "f4983ec0859275a03b01e5762163610fc6a26f48b4cc191c64b968ad2e59b6c4",
+   "elapsed": 10.307
+  },
+  {
+   "id": "B11a",
+   "frames": 40,
+   "source": "Runs/tela-20261214-233511-r8t9el81/shot-03-v01-s715402.mp4",
+   "hash_bgr": "f666656591b77d80e84c62408aa14568baa00d825f7d0960cb18d446e4d1f79e",
+   "elapsed": 10.694
+  },
+  {
+   "id": "B11",
+   "frames": 55,
+   "source": "Runs/tela-20261215-010901-m2jgc07t/shot-01-v01-s715502.mp4",
+   "hash_bgr": "5759c0d4c9bc46b7132a88f67ca195d796120d14f50c41e1b9ff1d3a7c35be36",
+   "elapsed": 11.201
+  },
+  {
+   "id": "C1",
+   "frames": 62,
+   "source": "Runs/tela-20261214-220914-jfbtwr_u/shot-01-v01-s715100.mp4",
+   "hash_bgr": "f8ebb8f9b075cbfb00a835414d5d7a48126e70f3df4bd0d821e08a6ef705d115",
+   "elapsed": 11.779
+  },
+  {
+   "id": "C2",
+   "frames": 110,
+   "source": "Runs/tela-20261215-051202-vgo305bc/shot-01-v01-s716400.mp4",
+   "hash_bgr": "c7642acfbb8dc9d31a77965f43a5a3b26868c06fc291364f5a37c8fbfa51ca28",
+   "elapsed": 12.743
+  },
+  {
+   "id": "C3",
+   "frames": 58,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-01-v01-s715001.mp4",
+   "hash_bgr": "f03e0d3e7677dcfcdf2d7469c1b3b8946632001fa3b0f786ae9ef11677792e43",
+   "elapsed": 13.274
+  },
+  {
+   "id": "C3b",
+   "frames": 40,
+   "source": "Runs/tela-20261215-042647-ycda1yzn/shot-01-v01-s716150.mp4",
+   "hash_bgr": "19f7210c9ec2e95949276507e1caffbfbd88c17c5ab0c238fb2bb197074fc955",
+   "elapsed": 13.658
+  },
+  {
+   "id": "C4",
+   "frames": 81,
+   "source": "Runs/tela-20261215-065341-gyq1wk4u/shot-01-v01-s716500.mp4",
+   "hash_bgr": "a7e190a3547cbfd8be32d6d5454e2328621a70ce9640a21a6328779653e5c0a7",
+   "elapsed": 14.369
+  },
+  {
+   "id": "D1",
+   "frames": 69,
+   "source": "Runs/tela-20261214-220914-jfbtwr_u/shot-02-v01-s715101.mp4",
+   "hash_bgr": "47666a8dbfb635ca0ddd82135f9f9beed23000bfdcca155a85b879fdd7c14590",
+   "elapsed": 14.981
+  },
+  {
+   "id": "D2",
+   "frames": 79,
+   "source": "Runs/tela-20261214-220914-jfbtwr_u/shot-03-v01-s715102.mp4",
+   "hash_bgr": "862966a68f2c30c91c1b9334d5fd6b9c3c25e638a1f9ae1b0f1cb5c17e111587",
+   "elapsed": 15.687
+  },
+  {
+   "id": "D3",
+   "frames": 38,
+   "source": "Runs/tela-20261214-224142-47q56lzm/shot-01-v01-s715300.mp4",
+   "hash_bgr": "59e22d008ef8b7a76c7d8861e51ce013339b08ff8e1c797449438ec8930c66e1",
+   "elapsed": 16.043
+  },
+  {
+   "id": "D3b",
+   "frames": 42,
+   "source": "Runs/tela-20261214-224142-47q56lzm/shot-01-v01-s715300.mp4",
+   "hash_bgr": "6fcef0ea21379fccc5bf0ce3d43ef6763bec83daa0bf7947317ed4bd422a3164",
+   "elapsed": 16.449
+  },
+  {
+   "id": "D4",
+   "frames": 66,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-02-v01-s715002.mp4",
+   "hash_bgr": "ea8fbfb479bfdc90d974456ab5b2a936f50e37595662824aec139f48dcc7f9ea",
+   "elapsed": 17.054
+  },
+  {
+   "id": "D5",
+   "frames": 78,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-05-v01-s715005.mp4",
+   "hash_bgr": "785cf470163c16b8e08be6edbb66d798edae3351189972c5c14acc2875454420",
+   "elapsed": 17.779
+  },
+  {
+   "id": "D6",
+   "frames": 27,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-06-v01-s715006.mp4",
+   "hash_bgr": "e7ae7aaf88dd930ab860c465e5aedd15555cf2f8e673b522c2f2b8005da4f508",
+   "elapsed": 18.041
+  },
+  {
+   "id": "D6b",
+   "frames": 45,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-06-v01-s715006.mp4",
+   "hash_bgr": "a0aac596e766f7395e892cbda29e9141fd6485d8c460ea430cb1af281cc28e3d",
+   "elapsed": 18.477
+  },
+  {
+   "id": "D7",
+   "frames": 93,
+   "source": "Runs/tela-20261214-220914-jfbtwr_u/shot-04-v01-s715103.mp4",
+   "hash_bgr": "1ab05581bda25eb1fd9f6f6ab46dab8b1c0027e74fa7542e5a3339266e429b74",
+   "elapsed": 19.34
+  },
+  {
+   "id": "E1",
+   "frames": 99,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-07-v01-s715007.mp4",
+   "hash_bgr": "92c35978744f24259ccfb0ea8b80ffa6df9a479cff5cad39c3e2bc7dd79ef2a6",
+   "elapsed": 20.252
+  },
+  {
+   "id": "E2",
+   "frames": 72,
+   "source": "Runs/tela-20261215-052546-dhsn_ei0/shot-01-v01-s716600.mp4",
+   "hash_bgr": "caa262207db1aed114f8bc029be816232d4833f611c1eb97872890af621f420f",
+   "elapsed": 20.892
+  },
+  {
+   "id": "E3",
+   "frames": 34,
+   "source": "Runs/tela-20261215-053929-rqgvrdzk/shot-01-v01-s716700.mp4",
+   "hash_bgr": "1840ec2ea73093231b7f5e5d9dda90c66eda3a0df80357acd245fb657384480a",
+   "elapsed": 21.214
+  },
+  {
+   "id": "E3t",
+   "frames": 86,
+   "source": "Runs/tela-20261215-073935-r_19odnt/shot-01-v01-s717300.mp4",
+   "hash_bgr": "c1b57986f89b23e52e26ca5f90fd4977629ed6626ccf96ab814324cb43e44959",
+   "elapsed": 22.005
+  },
+  {
+   "id": "E4",
+   "frames": 69,
+   "source": "Runs/tela-20261215-024306-n23_lyvn/shot-01-v01-s715800.mp4",
+   "hash_bgr": "0f1982dd6dcaef95bc3567b0797dd6a07bee539a3fcc4ab731faad58ea813441",
+   "elapsed": 22.619
+  },
+  {
+   "id": "E5",
+   "frames": 78,
+   "source": "Runs/tela-20261215-020451-dq19eote/shot-01-v01-s715600.mp4",
+   "hash_bgr": "2752670e9d9fbc87e1715f92696298eec2708ea98d390620bcc2ae184a303008",
+   "elapsed": 23.293
+  },
+  {
+   "id": "L1",
+   "frames": 99,
+   "source": "Runs/tela-20261215-020451-dq19eote/shot-02-v01-s715601.mp4",
+   "hash_bgr": "6d781bb0f94894ddaa0846d8016079c14bf47075efae73b70d14884e337bf7f2",
+   "elapsed": 25.334
+  },
+  {
+   "id": "L2",
+   "frames": 96,
+   "source": "Runs/tela-20261215-022927-5b4h6gp0/shot-01-v01-s715700.mp4",
+   "hash_bgr": "9c9bd8d629d71b876e298b0fa74c477bb3f7d451c82b16410f81cb8987cd13d5",
+   "elapsed": 26.171
+  },
+  {
+   "id": "L3",
+   "frames": 84,
+   "source": "Runs/tela-20261215-022927-5b4h6gp0/shot-02-v01-s715701.mp4",
+   "hash_bgr": "255bc62a6ffad94443c8841e11ba350f5bbbed6a1ed8507852a1d17798862eda",
+   "elapsed": 26.937
+  },
+  {
+   "id": "R1",
+   "frames": 78,
+   "source": "Runs/tela-20261215-031846-gmzy0f3a/shot-01-v01-s715900.mp4",
+   "hash_bgr": "4e5d1b256a1c54101e2e23c063e9f924a3e77fa8951256c32de8e3eb65e1ca9f",
+   "elapsed": 27.631
+  },
+  {
+   "id": "R2",
+   "frames": 102,
+   "source": "Runs/tela-20261215-055441-h7uwru4c/shot-01-v01-s716800.mp4",
+   "hash_bgr": "9c3b29ff3c87f429a243c21a1c7d446945e688a5fbaaf114942711e968589133",
+   "elapsed": 28.51
+  },
+  {
+   "id": "R3",
+   "frames": 99,
+   "source": "Runs/tela-20261215-034139-bypj0nhk/shot-01-v01-s716000.mp4",
+   "hash_bgr": "8fa3c2fdfca421330e7f426c269d46ae36ed2eed0d34e8ece6abd5a04dd3983e",
+   "elapsed": 29.388
+  },
+  {
+   "id": "R4",
+   "frames": 96,
+   "source": "Runs/tela-20261215-010901-m2jgc07t/shot-02-v01-s715503.mp4",
+   "hash_bgr": "2603992295b3b30dd7fad19876a9e86f0458da41dd03d2534ba7a0187228d126",
+   "elapsed": 30.43
+  },
+  {
+   "id": "R5a",
+   "frames": 44,
+   "source": "Runs/tela-20261214-220914-jfbtwr_u/shot-01-v01-s715100.mp4",
+   "hash_bgr": "5decdc2f9af7deaa62b053d5fae3ee97e62b8fbf70130c9e94d90a6f7545268d",
+   "elapsed": 30.942
+  },
+  {
+   "id": "R5b",
+   "frames": 37,
+   "source": "Runs/tela-20261214-224142-47q56lzm/shot-01-v01-s715300.mp4",
+   "hash_bgr": "03ca9154516b484622223790e174a4b289abd5342ef1e7c399632a9539b37f66",
+   "elapsed": 31.385
+  },
+  {
+   "id": "R5c",
+   "frames": 51,
+   "source": "Runs/tela-20261215-020451-dq19eote/shot-02-v01-s715601.mp4",
+   "hash_bgr": "c3bdbeea7beaa345b6c27bddb363b21b53c2a220e01eb307d340f80f40a912f7",
+   "elapsed": 31.97
+  },
+  {
+   "id": "R6",
+   "frames": 138,
+   "source": "Runs/tela-20261214-181207-tv-gbs90dv7/shot-01-v01-s714500.mp4",
+   "hash_bgr": "794390a294f5d324988c67bf5d4353aba3880ba4c2682a0933509222720d9ca3",
+   "elapsed": 33.299
+  },
+  {
+   "id": "R7",
+   "frames": 132,
+   "source": "Runs/tela-20261215-034139-bypj0nhk/shot-02-v01-s716001.mp4",
+   "hash_bgr": "c50a2361836d76a41ad5a5e72f390772bee22e3e862f062be2150a6c6f071411",
+   "elapsed": 34.435
+  },
+  {
+   "id": "V1",
+   "frames": 87,
+   "source": "Runs/tela-20261215-031846-gmzy0f3a/shot-02-v01-s715901.mp4",
+   "hash_bgr": "9aceae494101ecb0dfb2ffc7396075788b4a72e17598742df60e15f061617718",
+   "elapsed": 36.358
+  },
+  {
+   "id": "V2",
+   "frames": 35,
+   "source": "Runs/tela-20261215-062124-hazyl9lq/shot-01-v01-s716900.mp4",
+   "hash_bgr": "90cfd2f26f6f8cbaa1ecb207794a11445801ea4ccafb13bf9d83561276dd8f49",
+   "elapsed": 36.652
+  },
+  {
+   "id": "V2a",
+   "frames": 61,
+   "source": "Runs/tela-20261215-062124-hazyl9lq/shot-01-v01-s716900.mp4",
+   "hash_bgr": "0d581e3bb69845993eb5c68f1794f3e3295a3b50890a3fe322dda2bf951656dc",
+   "elapsed": 37.202
+  },
+  {
+   "id": "V3",
+   "frames": 81,
+   "source": "Runs/tela-20261215-070724-4w7wzyy8/shot-01-v01-s717000.mp4",
+   "hash_bgr": "c49ad23c5d1416440ea5bb5ce7ff7e38c82c3cdf33490d071c99d6153ea3334d",
+   "elapsed": 37.902
+  },
+  {
+   "id": "V3b",
+   "frames": 90,
+   "source": "Runs/tela-20261215-062124-hazyl9lq/shot-02-v01-s716901.mp4",
+   "hash_bgr": "921e1b553fdfaea71958df217452eafa52f499f64c8524414459ee77fdf15a7a",
+   "elapsed": 38.685
+  },
+  {
+   "id": "V4",
+   "frames": 108,
+   "source": "Runs/tela-20261214-185248-ljruwebc/shot-01-v01-s714510.mp4",
+   "hash_bgr": "1599b2dc523d9f561cd6c818b23173002bf87442344bbb190699fbf080f5c020",
+   "elapsed": 41.52
+  },
+  {
+   "id": "V5",
+   "frames": 96,
+   "source": "Runs/tela-20261215-063716-gq3oeahp/shot-01-v01-s717100.mp4",
+   "hash_bgr": "b1c1c17a8450f00fb70cff21512d6e676868ef717747632437364bc7cc09aa4e",
+   "elapsed": 42.372
+  },
+  {
+   "id": "V6",
+   "frames": 123,
+   "source": "Runs/tela-20261215-031846-gmzy0f3a/shot-03-v01-s715902.mp4",
+   "hash_bgr": "4c1f59259795a70d3df253660eecf88a241244e244e79aa2c020231ddb93b00d",
+   "elapsed": 43.443
+  },
+  {
+   "id": "F1",
+   "frames": 108,
+   "source": "Runs/tela-20261215-020451-dq19eote/shot-03-v01-s715602.mp4",
+   "hash_bgr": "41be743cedc4c5f05b833d9da3403dfede08837f32a2474bba35341c1fa23e9f",
+   "elapsed": 44.386
+  },
+  {
+   "id": "F2",
+   "frames": 111,
+   "source": "Runs/tela-20261215-020451-dq19eote/shot-04-v01-s715603.mp4",
+   "hash_bgr": "eac3a03410629ec0a9ece987ba404ee581faacc1a57377366b758d96787ce436",
+   "elapsed": 45.325
+  },
+  {
+   "id": "F3",
+   "frames": 99,
+   "source": "Runs/tela-20261215-035710-u1pph8rl/shot-01-v01-s716100.mp4",
+   "hash_bgr": "4b794eab68ac18272cf6965e8815423437a34ab9cdafbecb5f509c4869e8bfd0",
+   "elapsed": 46.183
+  },
+  {
+   "id": "F3b",
+   "frames": 123,
+   "source": "Runs/tela-20261215-012352-ngl2sfqp/shot-01-v01-s715504.mp4",
+   "hash_bgr": "ac7f0eb98866a8f2367048f317822f5cb6aa79b7f1c1a49315bb353ae5b7f7eb",
+   "elapsed": 47.25
+  },
+  {
+   "id": "F4",
+   "frames": 141,
+   "source": "Runs/tela-20261214-191957-uvjiqhmx/shot-01-v01-s714520.mp4",
+   "hash_bgr": "af1125f0bfd0e0043f1538885e700ceb5a4e19816f09aab86767efa345384d8f",
+   "elapsed": 48.469
+  },
+  {
+   "id": "F5",
+   "frames": 150,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-08-v01-s715008.mp4",
+   "hash_bgr": "63eef91c14a8b9d3ed58540b2f00c0f1b6fe24fc067de1f93d35f125af0682c9",
+   "elapsed": 49.756
+  },
+  {
+   "id": "F6",
+   "frames": 150,
+   "source": "Runs/tela-20261214-212154-94zzn_d1/shot-09-v01-s715009.mp4",
+   "hash_bgr": "f02ff5fde2a855b038e4d085ae0bbb0fe2426f863b89b6b4277e35b34aaf4ece",
+   "elapsed": 51.225
+  }
+ ],
+ "elapsed": 51.307253243008745
+}

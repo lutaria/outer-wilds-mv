@@ -1,0 +1,10 @@
+{
+ "passage": {"black":7,"gain":0.89,"gamma":0.966,"saturation":0.98,"shadows":[-0.4,1.6,1.4],"highlights":[0.96,1.037,0.99]},
+ "derelict": {"black":3,"gain":0.92,"gamma":0.977,"saturation":0.835,"shadows":[-0.35,0.8,2.25],"highlights":[0.975,1.004,1.048]},
+ "forest": {"black":2,"gain":1.044,"gamma":1.045,"saturation":1.03,"shadows":[-0.4,1.4,1.5],"highlights":[0.99,1.011,1.0]},
+ "vessel": {"black":2,"gain":1.025,"gamma":1.028,"saturation":1.035,"shadows":[0.8,0.25,2.2],"highlights":[1.014,1.001,0.991]},
+ "relic": {"black":2,"gain":1.032,"gamma":1.02,"saturation":1.016,"shadows":[0,0.8,1.6],"highlights":[1.017,1.002,0.978]},
+ "memory": {"black":2,"gain":1.036,"gamma":1.049,"saturation":1.028,"shadows":[0,1.1,1.9],"highlights":[1.01,1.001,0.98]},
+ "embers": {"black":2,"gain":1.034,"gamma":1.036,"saturation":1.008,"shadows":[0.4,0.45,1.5],"highlights":[1.025,0.997,0.96]},
+ "neutral": {"black":0,"gain":1,"gamma":1,"saturation":1,"shadows":[0,0,0],"highlights":[1,1,1]}
+}

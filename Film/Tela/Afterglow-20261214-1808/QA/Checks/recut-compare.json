@@ -1,0 +1,23 @@
+{
+  "first": 3040,
+  "last": 3537,
+  "frame_count": 498,
+  "clips": [
+    "R4",
+    "R5a",
+    "R5b",
+    "R5c",
+    "R6",
+    "R7"
+  ],
+  "all_hashes_identical": true,
+  "decoded_audio_samples": 796800,
+  "master_vs_recut": [
+    0.999938,
+    0.9999448
+  ],
+  "mix_vs_recut": [
+    0.9999658,
+    0.999973
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Prisoner.png"
+  ],
+  "prompts": [
+    "One continuous emotional close-up of the owl-deer prisoner from <Picture 1>, same long grey feathered neck, bright unblinking pale eyes, short broken antler stump on screen LEFT, tall branched antler on screen RIGHT, maroon patterned cape. Cinematic faceted low-poly 3D animation, deep charcoal wooden prison, a thin shaft of teal haze behind. At first hunched, he stares down in disbelief at a pin of gold reflected in his lantern. The reflection swells like a sunrise across his eyes. His brows lift sharply and his entire body recoils on an intake of breath. He presses one long trembling hand to his chest, bows his head and lets the tension go. The other hand keeps the lantern low. Follow his face with a tender slow push closer, finish on trembling brow feathers in warm light. Quiet breath and soft cloth only. No talking, no score, no typography, no cut.\n"
+  ],
+  "seed": 714500,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 714500,
+      "file": "shot-01-v01-s714500.mp4",
+      "sheet": "shot-01-v01-s714500.jpg",
+      "request_s": 593.176,
+      "trim_s": 1.276,
+      "exact5_s": 594.452,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 75171.582945,
+        "dit_ms": 391930.53125,
+        "encode_ms": 89127.451347,
+        "io_ms": 1211.407529,
+        "wall_ms": 593070.658696
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 714501,
+      "file": "shot-01-v02-s714501.mp4",
+      "sheet": "shot-01-v02-s714501.jpg",
+      "request_s": 507.905,
+      "trim_s": 1.346,
+      "exact5_s": 509.251,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98579.892079,
+        "dit_ms": 378442.828125,
+        "encode_ms": 8.983608,
+        "io_ms": 1362.063495,
+        "wall_ms": 507821.598387
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-gbs90dv7.host.csv",
+  "startup_s": 215.362
+}

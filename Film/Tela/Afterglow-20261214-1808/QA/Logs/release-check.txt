@@ -1,0 +1,19 @@
+PASS 18 media and entry hashes, 13 HD PNGs, all links on disk, source audio and playback evidence verified.
+Output/After-the-Signal.mp4: OK
+Output/After-the-Signal.webm: OK
+Output/After-the-Signal.mp3: OK
+Output/Play.html: OK
+Audio/Mix.wav: OK
+Output/Stills/01-Lake-f97.png: OK
+Output/Stills/02-Signal-f830.png: OK
+Output/Stills/03-Escape-f1481.png: OK
+Output/Stills/04-Unfinished-f1992.png: OK
+Output/Stills/05-Awakening-f2442.png: OK
+Output/Stills/06-Moon-f2718.png: OK
+Output/Stills/07-Reply-f3261.png: OK
+Output/Stills/08-Understood-f3319.png: OK
+Output/Stills/09-Together-f3483.png: OK
+Output/Stills/10-Coordinates-f3596.png: OK
+Output/Stills/11-Arrival-f4089.png: OK
+Output/Stills/12-Travelers-f4772.png: OK
+Output/Stills/13-Afterglow-f5014.png: OK

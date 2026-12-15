@@ -1,0 +1,74 @@
+{
+ "duration": 170,
+ "last": 170,
+ "clock": 1,
+ "trusted": true,
+ "ended": true,
+ "state": "running",
+ "volume": 0.0001,
+ "muted": true,
+ "device_length": 169.412,
+ "player_frames": 5100,
+ "player_drops": 0,
+ "active_intervals": 1359,
+ "device_levels": [
+  {
+   "peak_dBFS": -200.0,
+   "rms_dBFS": -200.0,
+   "dc": 0.0,
+   "clips": 0
+  },
+  {
+   "peak_dBFS": -200.0,
+   "rms_dBFS": -200.0,
+   "dc": 0.0,
+   "clips": 0
+  }
+ ],
+ "player_meter": [
+  {
+   "t": [
+    0,
+    4
+   ],
+   "measurements": 32,
+   "peak_rms": [
+    -120,
+    -120
+   ]
+  },
+  {
+   "t": [
+    82,
+    88
+   ],
+   "measurements": 48,
+   "peak_rms": [
+    -120,
+    -120
+   ]
+  },
+  {
+   "t": [
+    151,
+    160
+   ],
+   "measurements": 72,
+   "peak_rms": [
+    -120,
+    -120
+   ]
+  },
+  {
+   "t": [
+    165,
+    169.8
+   ],
+   "measurements": 39,
+   "peak_rms": [
+    -120,
+    -120
+   ]
+  }
+ ]
+}

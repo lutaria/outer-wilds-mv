@@ -1,0 +1,100 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Core.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Return exactly to the ancient tilted bronze ring socket of <Picture 1>, now worn, buried underground in sand and deserted, no people. A sudden blue-white surge streams through the outer conductor, gold tracery awakens one link at a time, the glass cylinder with the double helix fills with light, and a perfectly black sphere opens at centre. Ribbons of golden memories stream back into the sphere. Dead centre, very slow forward drift following the energy. Cold darkness to warm ochre. Subtle backwards magnetic pulses only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 716600,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716600,
+      "file": "shot-01-v01-s716600.mp4",
+      "sheet": "shot-01-v01-s716600.jpg",
+      "request_s": 596.232,
+      "trim_s": 1.272,
+      "exact5_s": 597.504,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 75035.699922,
+        "dit_ms": 391394.4375,
+        "encode_ms": 89882.821985,
+        "io_ms": 1168.641169,
+        "wall_ms": 596100.66496
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-pf6jbs5w.host.csv",
+  "startup_s": 218.32,
+  "total_s": 818.035
+}

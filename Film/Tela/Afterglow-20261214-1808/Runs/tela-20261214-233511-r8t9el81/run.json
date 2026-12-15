@@ -1,0 +1,244 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Resident-back.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. At the blue hour, camera glides just above a forest lake reflecting a vast striped ringed planet and two perfect moons. A new bright teal point in the reflection sends three narrow ripples across the rings. Tilt up following the gaze of ONE tall owl-deer astronomer from behind, matching the patterned mantle in <Picture 1>, two equally tall branched antlers, long pale neck. The observer at the right edge leans toward a carved bronze telescope then tenses and raises their face in wonder at the same light in the sky. Cool mist, dark firs. Leave the left sky clear. Subtle lapping water and distant resonance only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Over the shoulder of one double-antlered owl astronomer wearing the patterned cloak of <Picture 1> in a sunken timber observatory. Long fingers reach into a floating miniature universe projected by a green flame. A violet spiral with a black centre convulses. The tiny orange sun and its planets crumble to ash, stars wink out in a wave. The horrified astronomer jerks one hand back, fingers splayed, recoils and hunches away into the dark. Stay close to the floating vision, camera edging forward, green light reflected on their hand. Subtle sharp breath and falling ash only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Inside a nearly black circular cedar lodge lit only by a green campfire, several tall owl inhabitants from <Picture 1>, each with TWO full antlers, sit in tall chairs round the hearth holding dark metal lanterns in their laps. Side view through a doorway. A tongue of green flame leaps into each lantern in turn. Their heads nod forward one after another, long fingers relax, shoulders settle as they fall asleep. Glide close to one flame, pine trees shimmering in its reflection. Dusky blue-green atmosphere. Subtle fire and creaking chairs only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. A dream in emerald mist. Looking past the back of the two-antlered cloaked owl inhabitant of <Picture 1>, follow two slow steps through luminous, intact pine woods to a peaceful lakeside village of timber stilt houses. A huge ringed planet glows in the water and sky. The walker lets their long arms hang at ease and turns to the familiar view. Drifting green fireflies, soft dark vignette, slight bloom on windows. Everything is alive again. Subtle pine wind and lake water only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. A tall guard with two intact branching antlers and the back pattern of <Picture 1> wheels toward a brass lever in a green-lit wooden observation room. Tight over the shoulder shot. One long hand forcefully snaps the lever back up. Beyond it the green glow of a circular metal shutter goes out as the iris slams shut over a violet point. The hand maintains pressure. A quick tilt from the grip to the shutter, the room plunges into teal shadow. Subtle metal braking only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715400,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715400,
+      "file": "shot-01-v01-s715400.mp4",
+      "sheet": "shot-01-v01-s715400.jpg",
+      "request_s": 581.932,
+      "trim_s": 1.596,
+      "exact5_s": 583.528,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 73384.65975,
+        "dit_ms": 383227.4375,
+        "encode_ms": 86894.763048,
+        "io_ms": 1706.495116,
+        "wall_ms": 581809.415388
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 715401,
+      "file": "shot-02-v01-s715401.mp4",
+      "sheet": "shot-02-v01-s715401.jpg",
+      "request_s": 569.587,
+      "trim_s": 1.478,
+      "exact5_s": 571.065,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 96885.612575,
+        "dit_ms": 380207.0859375,
+        "encode_ms": 70154.530008,
+        "io_ms": 1437.471769,
+        "wall_ms": 569506.434359
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 3,
+      "seed": 715402,
+      "file": "shot-03-v01-s715402.mp4",
+      "sheet": "shot-03-v01-s715402.jpg",
+      "request_s": 579.362,
+      "trim_s": 1.595,
+      "exact5_s": 580.958,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 101113.27689,
+        "dit_ms": 375875.875,
+        "encode_ms": 69589.807187,
+        "io_ms": 1751.970675,
+        "wall_ms": 579284.721134
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 4,
+      "seed": 715403,
+      "file": "shot-04-v01-s715403.mp4",
+      "sheet": "shot-04-v01-s715403.jpg",
+      "request_s": 583.13,
+      "trim_s": 1.338,
+      "exact5_s": 584.469,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 100763.068417,
+        "dit_ms": 375650.125,
+        "encode_ms": 70736.379598,
+        "io_ms": 1506.300601,
+        "wall_ms": 583053.934709
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 5,
+      "seed": 715404,
+      "file": "shot-05-v01-s715404.mp4",
+      "sheet": "shot-05-v01-s715404.jpg",
+      "request_s": 586.982,
+      "trim_s": 1.478,
+      "exact5_s": 588.459,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 102404.295871,
+        "dit_ms": 378542.6640625,
+        "encode_ms": 69686.863319,
+        "io_ms": 1530.840822,
+        "wall_ms": 586860.239607
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-dvf12vcw.host.csv",
+  "startup_s": 217.233,
+  "total_s": 3130.038
+}

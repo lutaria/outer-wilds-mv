@@ -1,0 +1,141 @@
+{
+ "duration": 170,
+ "last": 170,
+ "clock": 1,
+ "trusted": true,
+ "ended": true,
+ "state": "running",
+ "volume": 0.76,
+ "muted": false,
+ "device_length": 170.7483,
+ "player_frames": 0,
+ "player_drops": 0,
+ "active_intervals": 1359,
+ "device_levels": [
+  {
+   "peak_dBFS": -4.527,
+   "rms_dBFS": -22.738,
+   "dc": -1e-07,
+   "clips": 0
+  },
+  {
+   "peak_dBFS": -4.487,
+   "rms_dBFS": -22.477,
+   "dc": -4e-07,
+   "clips": 0
+  }
+ ],
+ "player_meter": [
+  {
+   "t": [
+    0,
+    4
+   ],
+   "measurements": 42,
+   "peak_rms": [
+    -17.92,
+    -19.79
+   ]
+  },
+  {
+   "t": [
+    82,
+    88
+   ],
+   "measurements": 48,
+   "peak_rms": [
+    -16.07,
+    -16.35
+   ]
+  },
+  {
+   "t": [
+    151,
+    160
+   ],
+   "measurements": 72,
+   "peak_rms": [
+    -14.63,
+    -13.16
+   ]
+  },
+  {
+   "t": [
+    165,
+    169.8
+   ],
+   "measurements": 38,
+   "peak_rms": [
+    -34.93,
+    -33.61
+   ]
+  }
+ ],
+ "loopback": [
+  {
+   "pts": 1,
+   "start_offset_samples": 1248,
+   "similarity": 0.99989,
+   "rms_dBFS": [
+    -29.817,
+    -28.677
+   ]
+  },
+  {
+   "pts": 27,
+   "start_offset_samples": 1248,
+   "similarity": 0.99974,
+   "rms_dBFS": [
+    -23.621,
+    -23.632
+   ]
+  },
+  {
+   "pts": 43,
+   "start_offset_samples": 1248,
+   "similarity": 0.99991,
+   "rms_dBFS": [
+    -21.088,
+    -18.504
+   ]
+  },
+  {
+   "pts": 84,
+   "start_offset_samples": 1248,
+   "similarity": 0.99994,
+   "rms_dBFS": [
+    -19.266,
+    -18.814
+   ]
+  },
+  {
+   "pts": 111,
+   "start_offset_samples": 1248,
+   "similarity": 0.99988,
+   "rms_dBFS": [
+    -17.294,
+    -16.358
+   ]
+  },
+  {
+   "pts": 155,
+   "start_offset_samples": 1248,
+   "similarity": 0.99965,
+   "rms_dBFS": [
+    -18.426,
+    -19.944
+   ]
+  },
+  {
+   "pts": 166,
+   "start_offset_samples": 1248,
+   "similarity": 0.99981,
+   "rms_dBFS": [
+    -40.466,
+    -40.973
+   ]
+  }
+ ],
+ "span_ms": 0.0,
+ "max_meter_step_s": 0.141
+}

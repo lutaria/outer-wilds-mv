@@ -1,0 +1,26 @@
+{
+  "frame_times_equal": true,
+  "count": [
+    510,
+    510
+  ],
+  "same_image": {
+    "000.jpg": true,
+    "010.jpg": true,
+    "020.jpg": true,
+    "030.jpg": true,
+    "040.jpg": true,
+    "050.jpg": true,
+    "060.jpg": true,
+    "070.jpg": true,
+    "080.jpg": true,
+    "090.jpg": true,
+    "100.jpg": true,
+    "110.jpg": true,
+    "120.jpg": true,
+    "130.jpg": true,
+    "140.jpg": true,
+    "150.jpg": true,
+    "160.jpg": true
+  }
+}

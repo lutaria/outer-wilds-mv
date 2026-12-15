@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Prisoner.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. From inside the confined cell in near darkness. The prisoner in <Picture 1> is alone, short antler on screen left, the same long neck, mantle and green lantern. Through a narrow slit in the plank door the last two guards lower themselves back to sleep at the green fire. Their light recedes. He touches the wood with his long fingers then lets his hand slide down the grain. He silently folds over his lantern as years of solitude settle on him. Track down his arm to the dying flame. Deep green rim light. Subtle fading footsteps and sigh only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. An intimate face portrait of <Picture 1>, one short broken antler on the left of the frame and one complete tall antler on the right, long owl neck and patterned wine-red mantle. His lantern is held very close. Start in slumped stillness, his eyes following a tiny reflected turquoise ripple from the left. He stops breathing, long fingers freeze on the handle, one brow feather lifts then the other. Slowly and tentatively he reaches toward a tiny gold speck in disbelief, stopping just short of it. Shallow focus, cell timbers, teal shadow. Creep toward his eyes. No smile. Subtle faint cloth and a catch of breath only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. The owl prisoner from <Picture 1> with a broken antler on screen left and long branched antler on screen right, maroon patterned cape. Seated by a pine forest campfire under stars, holding a cello-shaped dark carved wooden upright string instrument on his knees instead of the lantern. One hand stops the strings along the neck, his other arm smoothly draws a thin long bow across the vertical strings, reverses direction, then his bright eyes lift to a friend. Medium shot from across the fire, slide with the bow. Firelight and an emerald glint on his feathers. Subtle bow friction and crackling fire only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715502,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715502,
+      "file": "shot-01-v01-s715502.mp4",
+      "sheet": "shot-01-v01-s715502.jpg",
+      "request_s": 637.063,
+      "trim_s": 1.142,
+      "exact5_s": 638.205,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 70410.787093,
+        "dit_ms": 512595.046875,
+        "encode_ms": 10322.029004,
+        "io_ms": 1353.519366,
+        "wall_ms": 636976.481489
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 715503,
+      "file": "shot-02-v01-s715503.mp4",
+      "sheet": "shot-02-v01-s715503.jpg",
+      "request_s": 577.127,
+      "trim_s": 1.451,
+      "exact5_s": 578.578,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98805.329321,
+        "dit_ms": 376397.015625,
+        "encode_ms": 69451.904766,
+        "io_ms": 1489.217376,
+        "wall_ms": 577043.673565
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-asq1n3kx.host.csv",
+  "startup_s": 218.429
+}

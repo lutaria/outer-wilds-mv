@@ -1,0 +1,208 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Hatchling.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. One small blue bald amphibian exactly like <Picture 1>, FOUR visible round eyes in two pairs, pointed notched ears, patched ochre cotton shirt. In a timber observatory the young traveler is caught off guard by golden beads of memory passing into all four eyes. They turn to face us, eyes widen in surprise, shoulders recoil, hand grabs a rail, feet recover their balance, then they lean back toward the light, fascinated. Camera gives ground gently. Daylight from a round skylight, head and shoulders close, warm wood. No helmet. Subtle a sharp breath and wood only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Over the shoulder of the small blue four-eyed explorer from <Picture 1> with notched ears and patched shirt, standing in an abandoned sandstone room. They lift a handmade rectangular translator with wood and copper knobs, follow a single unfinished golden spiral curling clockwise with a branch like a bare tree down its left side carved in the sandstone wall with it and stop. A tiny luminous path of connected golden stars appears in the dark glass. They trace it with a fingertip and nod in understanding. Rack focus from the ancient spiral to the device. Soft amber dust motes. Subtle a soft scanning click only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. First person, seated by a campfire in a pine clearing under stars. Two blue amphibian travelers of the species of <Picture 1> with four small round eyes each, notched ears, different builds. A short drummer in red on the left taps alternating palms on a hide hand drum held between the knees. A large stout musician in sienna workwear on the right picks a wooden round-bodied five-string banjo, fretting with the other hand. They glance at one another and smile with their eyes. Medium shot, drift right from drumhead to plucking fingers. Orange firelight on cool blue faces, sparks rising. Subtle fire and pine wind only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. In a pine clearing at night, first-person seated eye line looking across orange firelight at three seated amphibian travelers of the four-eyed blue species of <Picture 1>, pointed ears, distinct rustic clothes. A tall relaxed player in dark blue blows a long transverse wooden flute, fingers shifting. Beside them a lean one in an ochre yellow jacket cups a small harmonica to the lips with both hands. The older one in a warm orange jacket closes four eyes and purses lips to whistle, nodding in rhythm. Gentle sideways camera, sparks in foreground, warm amber light and blue rim light. Subtle breath and fire crackle only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715600,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715600,
+      "file": "shot-01-v01-s715600.mp4",
+      "sheet": "shot-01-v01-s715600.jpg",
+      "request_s": 582.906,
+      "trim_s": 1.223,
+      "exact5_s": 584.129,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 69766.025264,
+        "dit_ms": 387431.6328125,
+        "encode_ms": 90362.149619,
+        "io_ms": 1137.182572,
+        "wall_ms": 582779.808285
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 715601,
+      "file": "shot-02-v01-s715601.mp4",
+      "sheet": "shot-02-v01-s715601.jpg",
+      "request_s": 579.196,
+      "trim_s": 1.239,
+      "exact5_s": 580.435,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99556.578854,
+        "dit_ms": 381124.3046875,
+        "encode_ms": 67992.328287,
+        "io_ms": 1207.972637,
+        "wall_ms": 579096.240439
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 3,
+      "seed": 715602,
+      "file": "shot-03-v01-s715602.mp4",
+      "sheet": "shot-03-v01-s715602.jpg",
+      "request_s": 589.804,
+      "trim_s": 1.602,
+      "exact5_s": 591.405,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 102054.206594,
+        "dit_ms": 379982.53125,
+        "encode_ms": 70117.846294,
+        "io_ms": 1604.548708,
+        "wall_ms": 589727.906124
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 4,
+      "seed": 715603,
+      "file": "shot-04-v01-s715603.mp4",
+      "sheet": "shot-04-v01-s715603.jpg",
+      "request_s": 587.814,
+      "trim_s": 1.532,
+      "exact5_s": 589.346,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99644.701841,
+        "dit_ms": 379228.2734375,
+        "encode_ms": 70569.859244,
+        "io_ms": 1597.005459,
+        "wall_ms": 587713.729818
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-l7to2m54.host.csv",
+  "startup_s": 219.271,
+  "total_s": 2568.005
+}

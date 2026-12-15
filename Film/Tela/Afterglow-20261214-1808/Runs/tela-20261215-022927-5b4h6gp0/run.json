@@ -1,0 +1,137 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Solanum.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. On a misty grey quantum moon, full two-shot. Screen right the tall three-lens masked Nomai from <Picture 1> keeps a staff planted firmly on the far right in the same hand. Screen left the short astronaut from <Picture 2> with a completely opaque golden visor offers a hexagonal stone tablet in two gloved hands. The Nomai inclines her mask and touches the tablet with her free hand, then turns that palm up in a question. Feet planted, trailing fabric shifts gently. Slow sideways dolly between floating dark stones, violet rim light. Subtle two stone taps only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Two explorers on a foggy moon, waist-up. The tall robed Nomai from <Picture 1> on the right keeps her staff in the hand at frame right. Her empty hand points skyward. The much shorter astronaut from <Picture 2> on the left raises the opaque gold visor to follow her gaze toward a vast indigo vortex in the clouds. The Nomai turns her three golden lenses back to the traveler and waits quietly for an answer. Low angle, gently tilt up following the gaze, drifting moon rocks and electric purple mist. Subtle dust wind only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715700,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715700,
+      "file": "shot-01-v01-s715700.mp4",
+      "sheet": "shot-01-v01-s715700.jpg",
+      "request_s": 595.75,
+      "trim_s": 1.166,
+      "exact5_s": 596.916,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 96902.247159,
+        "dit_ms": 371145.3359375,
+        "encode_ms": 89562.946982,
+        "io_ms": 1247.1552,
+        "wall_ms": 595641.026172
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 715701,
+      "file": "shot-02-v01-s715701.mp4",
+      "sheet": "shot-02-v01-s715701.jpg",
+      "request_s": 584.017,
+      "trim_s": 1.371,
+      "exact5_s": 585.388,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99327.606149,
+        "dit_ms": 376378.8359375,
+        "encode_ms": 70150.998993,
+        "io_ms": 1438.567442,
+        "wall_ms": 583929.107799
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-9omxu8at.host.csv",
+  "startup_s": 218.973,
+  "total_s": 1403.743
+}

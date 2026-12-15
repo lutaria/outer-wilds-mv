@@ -1,0 +1,402 @@
+{
+  "file": "Edit/Preview.mp4",
+  "sha256": "2d6bff8288a61d5b2e5c9f036331e2ed9cb15133038a6b3f612796dbbd86e709",
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 960,
+        "height": 540,
+        "coded_width": 960,
+        "coded_height": 540,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 41,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/30000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 5100000,
+        "duration": "170.000000",
+        "bit_rate": "3701267",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "5100",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc60.31.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 8160000,
+        "duration": "170.000000",
+        "bit_rate": "259812",
+        "nb_frames": "7970",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "Edit/Preview.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "170.000000",
+      "size": "84362180",
+      "bit_rate": "3969984",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "信号抵达之后",
+        "artist": "非官方同人作品 · MikoWorks / Andrew Prahlow",
+        "encoder": "Lavf60.16.100",
+        "comment": "Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial"
+      }
+    }
+  },
+  "video": {
+    "decoded": 5100,
+    "max_time_error_ms": 0.0003333333467026023,
+    "min_delta": 0.03333299999999895,
+    "max_delta": 0.033334000000024844,
+    "expected_repeat": 1011,
+    "unexpected_near": [
+      2042,
+      2043,
+      3148,
+      3151
+    ],
+    "unexpected_exact": [],
+    "black_frames": [],
+    "bright_area": [],
+    "fast_motion": [
+      1275,
+      4133,
+      4136,
+      4148,
+      4152
+    ],
+    "light_changes": [
+      1273,
+      1275,
+      5073
+    ],
+    "min_luma": 5.39,
+    "max_luma": 150.409
+  },
+  "audio": {
+    "samples": 8160256,
+    "channels": [
+      {
+        "peak_dBFS": -2.158,
+        "rms_dBFS": -20.103,
+        "dc": 8e-07,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -2.116,
+        "rms_dBFS": -19.861,
+        "dc": 1e-06,
+        "clips": 0
+      }
+    ],
+    "start_200ms": [
+      {
+        "peak_dBFS": -46.386,
+        "rms_dBFS": -60.673,
+        "dc": -6e-07,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -45.157,
+        "rms_dBFS": -60.557,
+        "dc": -2.3e-06,
+        "clips": 0
+      }
+    ],
+    "last_200ms": [
+      {
+        "peak_dBFS": -46.91,
+        "rms_dBFS": -58.99,
+        "dc": -9e-06,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -49.278,
+        "rms_dBFS": -64.277,
+        "dc": -9.6e-06,
+        "clips": 0
+      }
+    ],
+    "windows": {
+      "0-3": [
+        {
+          "peak_dBFS": -17.317,
+          "rms_dBFS": -29.106,
+          "dc": 5e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -14.909,
+          "rms_dBFS": -27.011,
+          "dc": 5.9e-06,
+          "clips": 0
+        }
+      ],
+      "26-29": [
+        {
+          "peak_dBFS": -9.353,
+          "rms_dBFS": -22.011,
+          "dc": -4.6e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -9.931,
+          "rms_dBFS": -22.212,
+          "dc": -3.2e-06,
+          "clips": 0
+        }
+      ],
+      "38-42": [
+        {
+          "peak_dBFS": -9.602,
+          "rms_dBFS": -22.107,
+          "dc": 9.5e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -9.051,
+          "rms_dBFS": -22.523,
+          "dc": -1.16e-05,
+          "clips": 0
+        }
+      ],
+      "65.9-68.4": [
+        {
+          "peak_dBFS": -20.47,
+          "rms_dBFS": -43.316,
+          "dc": -7.8e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -17.411,
+          "rms_dBFS": -40.628,
+          "dc": -9.5e-06,
+          "clips": 0
+        }
+      ],
+      "82-87": [
+        {
+          "peak_dBFS": -3.968,
+          "rms_dBFS": -18.982,
+          "dc": -4.32e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -3.875,
+          "rms_dBFS": -19.768,
+          "dc": -2.69e-05,
+          "clips": 0
+        }
+      ],
+      "107-114": [
+        {
+          "peak_dBFS": -2.158,
+          "rms_dBFS": -16.11,
+          "dc": 3.61e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -2.152,
+          "rms_dBFS": -15.157,
+          "dc": 1.88e-05,
+          "clips": 0
+        }
+      ],
+      "140.7-144.2": [
+        {
+          "peak_dBFS": -9.106,
+          "rms_dBFS": -25.054,
+          "dc": 2.58e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -8.564,
+          "rms_dBFS": -23.978,
+          "dc": 2.5e-06,
+          "clips": 0
+        }
+      ],
+      "153-160": [
+        {
+          "peak_dBFS": -2.173,
+          "rms_dBFS": -15.65,
+          "dc": -5.5e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -2.116,
+          "rms_dBFS": -16.192,
+          "dc": -1.56e-05,
+          "clips": 0
+        }
+      ],
+      "165-169": [
+        {
+          "peak_dBFS": -23.629,
+          "rms_dBFS": -38.115,
+          "dc": -8.3e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -22.333,
+          "rms_dBFS": -38.684,
+          "dc": -6.7e-06,
+          "clips": 0
+        }
+      ],
+      "169.97-170": [
+        {
+          "peak_dBFS": -87.905,
+          "rms_dBFS": -98.657,
+          "dc": 1e-07,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -92.849,
+          "rms_dBFS": -105.262,
+          "dc": 6e-07,
+          "clips": 0
+        }
+      ]
+    },
+    "ebu": {
+      "LUFS": -17.1,
+      "LU_range": 11.9,
+      "dBTP": -2.1
+    },
+    "offsets": [
+      {
+        "at": 1,
+        "offset_samples": 0,
+        "corr": 0.999988
+      },
+      {
+        "at": 43,
+        "offset_samples": 0,
+        "corr": 0.999996
+      },
+      {
+        "at": 85,
+        "offset_samples": 0,
+        "corr": 0.9999972
+      },
+      {
+        "at": 111,
+        "offset_samples": 0,
+        "corr": 0.9999959
+      },
+      {
+        "at": 156,
+        "offset_samples": 0,
+        "corr": 0.999781
+      },
+      {
+        "at": 166,
+        "offset_samples": 0,
+        "corr": 0.9999719
+      }
+    ]
+  },
+  "elapsed": 15.813293088009232
+}

@@ -1,0 +1,172 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. The small traveler from <Picture 1> in a tan suit and opaque gold bubble visor kneels on heavy dark planks beside a green campfire inside a circular timber lodge. Both gloves cradle a small metal lantern with a lens. The pilot lowers their helmet toward the flame and gradually slumps into sleep. A green flame dances into the lantern and a distant arched door materializes in the golden faceplate reflection. Creep toward the mirrored visor, teal mist and deep soft shadows. Subtle green fire crackle and breath only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. In a bronze tracking module underwater at the heart of a deep green storm planet, the tan-suited pilot of <Picture 1>, gold bubble visor still opaque, floats at the far left edge. A huge translucent jellyfish drifts outside the round porthole, blue arcs flicker in the water. A perfectly still wide blank nearly black glass panel with a narrow angular brass frame faces us squarely on the centre right. A dim amber glow wakes along the rim and lights the helmet. The traveler leans closer to read it and nods. Locked camera, front plane clear for compositing. Subtle underwater rumbling only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. A single tiny traveler from <Picture 1> with gold helmet and backpack steps across a gigantic natural black stone archway, a sheer drop into a violet storm beyond. Viewed from behind, boots leave wet rock and the explorer falls away toward the impossible horizon. No other people. Soar forward above the tiny figure and through the jagged stone arch, then pitch up to a colossal indigo whirlpool in the sky with black centre and branching electric violet lightning spanning the clouds. Uncanny vast scale, purple light rippling over the rock. Subtle wind and rolling thunder only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715900,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715900,
+      "file": "shot-01-v01-s715900.mp4",
+      "sheet": "shot-01-v01-s715900.jpg",
+      "request_s": 595.53,
+      "trim_s": 1.437,
+      "exact5_s": 596.967,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 76042.086497,
+        "dit_ms": 388347.9921875,
+        "encode_ms": 90481.282904,
+        "io_ms": 1761.433571,
+        "wall_ms": 595466.046409
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 715901,
+      "file": "shot-02-v01-s715901.mp4",
+      "sheet": "shot-02-v01-s715901.jpg",
+      "request_s": 589.679,
+      "trim_s": 1.222,
+      "exact5_s": 590.9,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98790.246234,
+        "dit_ms": 382124.71875,
+        "encode_ms": 70534.525925,
+        "io_ms": 1221.84643,
+        "wall_ms": 589544.92533
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 3,
+      "seed": 715902,
+      "file": "shot-03-v01-s715902.mp4",
+      "sheet": "shot-03-v01-s715902.jpg",
+      "request_s": 588.171,
+      "trim_s": 1.616,
+      "exact5_s": 589.787,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99645.717594,
+        "dit_ms": 377880.59375,
+        "encode_ms": 72287.338052,
+        "io_ms": 1731.592185,
+        "wall_ms": 587999.636039
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-abfg1chl.host.csv",
+  "startup_s": 219.916,
+  "total_s": 2000.637
+}

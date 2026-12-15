@@ -1,0 +1,14 @@
+# Local playback dependencies
+/Scripts/playback/
+
+# Reproducible review exports
+/Edit/*.mp4
+/Edit/Preview-build/
+/Edit/Sound-review/
+/QA/Checks/Recut.mp4
+/QA/Checks/*.pcm
+/QA/Logs/batch.lock
+/QA/P/
+/QA/P2/
+/QA/P3/
+/Runs/*/tela.log

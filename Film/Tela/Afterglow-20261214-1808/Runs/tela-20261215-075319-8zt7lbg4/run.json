@@ -1,0 +1,101 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Bridge.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png"
+  ],
+  "prompts": [
+    "Wide shot, stylized low-poly 3D. Maintain the exact bronze arch ribs and triangular window in <Picture 1>, central composition. One small astronaut in the tan jacket, brown boots, full space suit from <Picture 2> is seen STRICTLY FROM BEHIND, a bulky rectangular backpack with two silver oxygen tanks and two black breathing hoses fills his back. The back of his rounded WHITE helmet faces us for the entire shot. He is already at the helm, leans onto both handles and pushes them forward, bending at the waist. Beyond the window long stars stream past and subside, revealing a vast indigo cyclone ringed by purple lightning. The shoulders lift as he slowly straightens to look up, still facing away. Soft purple light runs over the metallic backpack, instruments glow steadily. Slow dolly along the central aisle, no cuts, no lettering, no dialogue or music, low gentle engine surge only.\n"
+  ],
+  "seed": 717400,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 717400,
+      "file": "shot-01-v01-s717400.mp4",
+      "sheet": "shot-01-v01-s717400.jpg",
+      "request_s": 548.447,
+      "trim_s": 1.166,
+      "exact5_s": 549.612,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 90348.808323,
+        "dit_ms": 369241.6328125,
+        "encode_ms": 82450.267951,
+        "io_ms": 1239.24525,
+        "wall_ms": 548337.192541
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-1bn2160i.host.csv",
+  "startup_s": 200.123,
+  "total_s": 751.344
+}

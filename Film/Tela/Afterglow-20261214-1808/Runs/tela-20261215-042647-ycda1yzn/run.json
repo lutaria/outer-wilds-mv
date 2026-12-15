@@ -1,0 +1,100 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Impact.png"
+  ],
+  "prompts": [
+    "Use the same stranded triple-pronged copper spacecraft among massive white thorns in <Picture 1>. Close on the middle of the port hull right beside its glowing blue engine. A huge white thorn physically punches THROUGH the bronze plating. The copper panels buckle inward, split open and peel back into sharp ragged flaps exposing a dark hole. Fragments scatter and orange sparks pour out, the blue engine light dies completely. Hold on the gaping permanent breach pierced by the thorn. Preserve the shattered silhouette, ship cannot move. One continuous close-up, small impact shake then steady, clear lateral action. Stylized low-poly 3D, dark fog, sharp copper edges, a little drifting dust. The sound of metal splitting then power loss only. No lettering, music, voices or cuts.\n"
+  ],
+  "seed": 716150,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716150,
+      "file": "shot-01-v01-s716150.mp4",
+      "sheet": "shot-01-v01-s716150.jpg",
+      "request_s": 599.052,
+      "trim_s": 1.22,
+      "exact5_s": 600.272,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 79906.867867,
+        "dit_ms": 389493.2109375,
+        "encode_ms": 89744.069352,
+        "io_ms": 1166.557383,
+        "wall_ms": 598938.146731
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-j1dynrf9.host.csv",
+  "startup_s": 218.691,
+  "total_s": 821.156
+}

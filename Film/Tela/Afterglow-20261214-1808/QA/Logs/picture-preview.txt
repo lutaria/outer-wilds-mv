@@ -1,0 +1,77 @@
+2026-12-15T07:42:04+08:00
+2026-12-15T07:53:20+08:00
+A1 114 1.18
+A2 102 2.12
+A3 102 3.07
+B1 84 3.98
+B2 69 4.66
+B3 78 5.46
+B4 63 6.16
+B5 81 6.94
+B6 99 7.84
+B7 81 8.59
+B8 57 9.11
+B9 32 9.4
+B9a 52 9.88
+B10 46 10.31
+B11a 40 10.69
+B11 55 11.2
+C1 62 11.78
+C2 110 12.74
+C3 58 13.27
+C3b 40 13.66
+C4 81 14.37
+D1 69 14.98
+D2 79 15.69
+D3 38 16.04
+D3b 42 16.45
+D4 66 17.05
+D5 78 17.78
+D6 27 18.04
+D6b 45 18.48
+D7 93 19.34
+E1 99 20.25
+E2 72 20.89
+E3 34 21.21
+E3t 86 22.01
+E4 69 22.62
+E5 78 23.29
+L1 99 25.33
+L2 96 26.17
+L3 84 26.94
+R1 78 27.63
+R2 102 28.51
+R3 99 29.39
+R4 96 30.43
+R5a 44 30.94
+R5b 37 31.38
+R5c 51 31.97
+R6 138 33.3
+R7 132 34.44
+V1 87 36.36
+V2 35 36.65
+V2a 61 37.2
+V3 81 37.9
+V3b 90 38.68
+V4 108 41.52
+V5 96 42.37
+V6 123 43.44
+F1 108 44.39
+F2 111 45.33
+F3 99 46.18
+F3b 123 47.25
+F4 141 48.47
+F5 150 49.76
+F6 150 51.22
+2026-12-15T07:54:11+08:00
+VIDEO preview {'decoded': 5100, 'max_time_error_ms': 0.0003333333467026023, 'min_delta': 0.03333299999999895, 'max_delta': 0.033334000000024844, 'expected_repeat': 1011, 'unexpected_near': [2042, 2043, 3148, 3151], 'unexpected_exact': [], 'black_frames': [], 'bright_area': [], 'fast_motion': [1275, 4133, 4136, 4148, 4152], 'light_changes': [1273, 1275, 5073], 'min_luma': 5.39, 'max_luma': 150.409}
+AUDIO preview 8160256 {'LUFS': -17.1, 'LU_range': 11.9, 'dBTP': -2.1} [{'peak_dBFS': -2.158, 'rms_dBFS': -20.103, 'dc': 8e-07, 'clips': 0}, {'peak_dBFS': -2.116, 'rms_dBFS': -19.861, 'dc': 1e-06, 'clips': 0}] [{'at': 1, 'offset_samples': 0, 'corr': 0.999988}, {'at': 43, 'offset_samples': 0, 'corr': 0.999996}, {'at': 85, 'offset_samples': 0, 'corr': 0.9999972}, {'at': 111, 'offset_samples': 0, 'corr': 0.9999959}, {'at': 156, 'offset_samples': 0, 'corr': 0.999781}, {'at': 166, 'offset_samples': 0, 'corr': 0.9999719}]
+2026-12-15T07:54:27+08:00
+0	audition	module-null-sink.c	s16le 2ch 48000Hz	IDLE
+156.0.8078.4 [['video/mp4; codecs="avc1.640028, mp4a.40.2"', 'probably'], ['audio/mp4; codecs="mp4a.40.2"', 'probably'], ['video/webm; codecs="vp9,opus"', 'probably'], ['audio/wav', 'maybe']]
+{'source': 'http://127.0.0.1:46081/After-the-Signal.mp4', 'duration': 170, 'trusted': True, 'ended': True, 'muted': False, 'volume': 0.76, 'currentTime': 170, 'rate': 1, 'sink': 'default', 'state': 'running', 'version': '156.0.8078.4', 'windows': [{'t': [0, 4], 'measurements': 42, 'peak_rms': [-18.21, -19.92]}, {'t': [82, 88], 'measurements': 48, 'peak_rms': [-15.44, -16.04]}, {'t': [151, 160], 'measurements': 72, 'peak_rms': [-13.57, -13.7]}, {'t': [165, 169.8], 'measurements': 39, 'peak_rms': [-35.01, -33.1]}]} [5100, 0]
+2026-12-15T07:57:21+08:00
+0	audition	module-null-sink.c	s16le 2ch 48000Hz	IDLE
+156.0.8078.4 [['video/mp4; codecs="avc1.640028, mp4a.40.2"', 'probably'], ['audio/mp4; codecs="mp4a.40.2"', 'probably'], ['video/webm; codecs="vp9,opus"', 'probably'], ['audio/wav', 'maybe']]
+{'source': 'http://127.0.0.1:46673/After-the-Signal.mp4', 'duration': 170, 'trusted': True, 'ended': True, 'muted': True, 'volume': 0.0001, 'currentTime': 170, 'rate': 1, 'sink': 'default', 'state': 'running', 'version': '156.0.8078.4', 'windows': [{'t': [0, 4], 'measurements': 32, 'peak_rms': [-120, -120]}, {'t': [82, 88], 'measurements': 48, 'peak_rms': [-120, -120]}, {'t': [151, 160], 'measurements': 72, 'peak_rms': [-120, -120]}, {'t': [165, 169.8], 'measurements': 39, 'peak_rms': [-120, -120]}]} [5100, 0]
+Scripts/listen.sh: line 27: n3: command not found

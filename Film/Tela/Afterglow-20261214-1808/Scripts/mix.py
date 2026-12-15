@@ -1,0 +1,135 @@
+"""Recreate effects, mix and soft-clip at 48kHz. All picture cues are in seconds."""
+from score import *
+def knock(s,pitch=72,db=-23,pan=0,metal=False):
+ tone('log',s,pitch-24,.5,db,pan)
+ tone('log',s+.016,pitch-5,.37,db-8,-pan)
+ fx(s,.16,db-11,170,3700,.001,.04,pan,26)
+ if metal:tone('chime',s+.026,pitch,.72,db-11,-pan)
+def jump(s,strength):
+ glide(s-1.13,1.18,44,486,strength-8,.97,.05)
+ glide(s-.78,.83,862,2301,strength-18,.52,.04,.33)
+ glide(s,1.46,145,34,strength,.008,1.24)
+ glide(s,.72,218,45,strength-6,.033,.4)
+ fx(s-.48,1.41,strength-12,50,2100,.51,.86)
+ fx(s+.04,1.82,strength-10,38,198,.024,1.75,-.14)
+def breath(s,d,db,pan):
+ fx(s,d,db,248,1690,.22*d,.82*d,pan)
+ fx(s+.03,d*.52,db-6,1500,3023,.18*d,d*.3,pan)
+def effects():
+ # Lake, forest, departing habitat, vision, shutters, dream.
+ for i in range(6):glide(.36+i*.24,.14,340+i*41,670+28*i,-47,.03,.11,-.45+.1*i)
+ glide(2.08,2.5,172,380,-38,.7,1.1,.28)
+ fx(4.07,1.99,-35,95,1900,.81,.9,-.41)
+ for s,p in [(4.32,65),(4.73,83),(4.77,58),(5.82,54),(6.01,61),(6.07,81)]:knock(s,p,-28,-.42)
+ glide(5.78,1.66,110,37,-23,.034,1.59)
+ fx(6.7,3.52,-36,45,170,2.1,1.33,.32)
+ glide(7.01,3.67,51,95,-30,1.13,1.99)
+ breath(11.84,.66,-40,-.36);glide(12.18,1.25,862,73,-32,.08,.68)
+ fx(12.02,1.5,-36,157,5410,.7,.46)
+ for i in range(4):knock(14.12+.27*i,70-i*4,-30,.4-.2*i,True)
+ glide(14.68,1.29,270,38,-24,.16,.64)
+ for s in [16.34,16.96,17.42,18.11]:fx(s,.85,-40,510,1770,.19,.67,.33)
+ breath(20.82,.76,-36,-.24);knock(22.18,68,-28,-.22)
+ breath(24.13,.81,-39,.23)
+ knock(25.66,71,-24,.23,True);knock(26.02,61,-22,.25,True)
+ glide(26.16,2.86,225,961,-35,.68,2.1,-.29)
+ for i in range(3):fx(26.2+i*.415,1.14,-40-i,690,3270,.16,.96,-.6+.47*i)
+ knock(29.96,73,-19,.5,True);glide(30.05,.87,184,34,-23,.02,.7)
+ for i,s in enumerate([31.16,31.5,31.94,32.23,32.57,32.98]):knock(s,57+i%3,-30+i%3,(-1)**i*.33)
+ fx(32.87,.93,-35,68,590,.59,.21)
+ for i,s in enumerate([34.23,34.62,34.97]):
+  knock(s,75-5*i,-18,i*.33-.33,True);glide(s,.52,114,38,-23,.013,.48)
+ breath(36.89,1.06,-43,.1)
+ # Nomai bridge, bramble, pods.
+ glide(38.4,1.18,1126,296,-35,.38,.7)
+ for i,s in enumerate([39.65,40.02,41.86,42.27]):knock(s,90-i*3,-31,.32,True)
+ jump(42.74,-18)
+ knock(43.51,58,-25,.25,True)
+ for i in range(8):
+  s=45.18+i*.134+rng.uniform(-.037,.04)
+  knock(s,int(51+rng.integers(26)),-25+rng.uniform(-3,4),rng.uniform(-.48,.48),True)
+ fx(45.11,1.88,-29,149,4901,.35,1.44)
+ glide(45.32,1.98,86,31,-20,.09,1.14)
+ glide(46.72,.98,571,61,-29,.07,.59,-.15)
+ knock(46.8,66,-19,.09,True)
+ fx(46.73,.84,-31,118,3171,.06,.66,.19)
+ for i,s in enumerate([47.56,47.97,48.21]):
+  fx(s,.88,-34,93,1245,.092,.77,-.5+i*.5)
+  glide(s,.62,308,66,-31,.014,.45,-.5+i*.5)
+ knock(49.14,59,-27,-.37,True)
+ glide(49.08,.84,138,45,-32,.11,.52,-.43)
+ for i,s in enumerate([50.3,50.84,51.42,51.93,52.94,53.66,54.18,55.72,56.8,57.43,58.45,59.08,59.68]):knock(s,64+i%6*3,-32+(i%2)*3,.19,True)
+ glide(56.69,1.22,132,392,-35,.095,.66)
+ glide(60.27,1.46,116,1231,-31,.53,.8)
+ glide(61.43,.46,444,88,-29,.023,.43,.26)
+ for j in range(7):knock(62.87+.12*j,int(84+rng.integers(14)),-36+j,(-1)**j*.51,True)
+ fx(63.63,1.46,-29,415,6210,.43,.87)
+ glide(63.95,1.83,127,29,-18,.06,1.52)
+ fx(64.29,1.74,-29,38,580,.45,1.21)
+ fx(65.04,.65,-37,1300,3100,.38,.17,.41)
+ knock(66.63,86,-26,.48);knock(66.81,82,-33,.55)
+ # Intentional silence into natural death of the star.
+ glide(68.38,3.2,37,79,-25,1.6,1.29)
+ fx(69.26,2.67,-32,42,720,1.35,1.21);glide(70.28,1.49,375,53,-30,.12,.95)
+ glide(71.21,2.57,59,580,-32,.86,.81,.07)
+ for i,s in enumerate([74.39,75.16,75.69,76.43]):
+  glide(s,.55,715,148,-31,.024,.49,(-1)**i*.42)
+  fx(s,.63,-39,110,2710,.03,.53,(-1)**i*.4)
+ fx(77.61,1.57,-38,188,1644,.55,.77);glide(78.51,1.39,95,282,-33,.26,.77)
+ breath(80.17,.52,-39,.09);knock(81.17,66,-28,-.05)
+ knock(83.07,84,-31,-.29);glide(83.27,1.08,308,424,-35,.11,.57)
+ knock(87.14,74,-29,.37);knock(88.3,79,-31,-.11,True)
+ fx(89.33,2.44,-40,79,1511,.79,.92)
+ # Memory room.
+ glide(93.42,1.19,235,74,-33,.18,.77)
+ for j,s in enumerate([95.89,96.07,96.37]):
+  glide(s-.26,.32,48,144,-29,.23,.046)
+  knock(s,65+j*5,-23,[0,.34,-.34][j],True)
+ fx(96.82,1.31,-34,72,411,.43,.74)
+ glide(98.88,2.53,132,373,-35,.64,.94)
+ breath(102.03,.72,-41,.3)
+ for i,s in enumerate([104.57,105.98,106.98]):fx(s-.28,.78,-39,920,2951,.31,.49,-.4+.4*i)
+ breath(109.76,.59,-36,.22)
+ glide(109.59,2.77,49,37,-27,.98,1.76)
+ breath(113.63,1.83,-38,.11);fx(115.12,.62,-46,510,3284,.13,.38,.45)
+ # Ocean, sockets, navigation and arrival.
+ for i in range(7):glide(118.19+i*.34,.28,174+i*24,527+i*18,-40,.048,.21,(-1)**i*.38)
+ knock(121.39,69,-26,-.31,True);knock(121.98,64,-22,.02,True)
+ glide(122.01,1.16,419,52,-29,.09,1.03)
+ fx(124.31,1.46,-39,196,2270,.23,1.26,-.33)
+ knock(127.64,73,-23,.14,True);knock(127.95,65,-23,.14,True)
+ glide(128.47,1.59,49,264,-30,.23,.83)
+ for j,s in enumerate([130.13,130.84,132.37]):knock(s,79+2*j,-29,.13+.14*j,True)
+ jump(134.78,-18)
+ fx(136.99,2.81,-32,41,520,.77,1.67)
+ fx(138.52,1.33,-35,198,2729,.064,1.13,.46)
+ for s in (144.1,145.16,146.05):breath(s,.43,-47,.2)
+ glide(160.23,2.83,189,974,-38,1.84,.89)
+ fx(161.73,3.66,-36,97,3801,1.32,2.18)
+ glide(162.92,3.28,98,33,-25,.09,3.12)
+ stem('Foley',.109,1.62)
+def master():
+ weights=dict(Music=0,Chert=0,Riebeck=0,Gabbro=0,Feldspar=0,Esker=0,Prisoner=0,Solanum=0,Signal=0,Ambience=-1,Foley=-1.5)
+ for name,db in weights.items():
+  x=read('Audio/'+name+'.wav')
+  assert x.shape==bus.shape
+  bus[:]+=x*amp(db)
+ del x
+ # First order subsonic trim, stereo-linked lookahead peak gain and gradual release.
+ import scipy.ndimage
+ for i in range(2):bus[:,i]=sig.sosfilt(sig.butter(2,25,'highpass',fs=SR,output='sos'),bus[:,i])
+ pk=np.abs(bus).max(axis=1)
+ linear=amp(4.15);ceil=amp(-2.15)
+ pk=scipy.ndimage.maximum_filter1d(pk,2401)
+ target=np.minimum(linear,ceil/np.maximum(pk,.001))
+ gain=scipy.ndimage.uniform_filter1d(target,1221)
+ gain=np.minimum(gain,sig.lfilter([.00052],[1,-.99948],gain,zi=[linear*(1-.00052)])[0])
+ bus[:]*=gain[:,None]
+ bus[:samples(.04)]*=np.linspace(0,1,samples(.04))[:,None]
+ bus[-samples(.08):]*=np.linspace(1,0,samples(.08))[:,None]
+ print('peak',abs(bus).max(),'limiting dB',20*np.log10(gain.min()/linear),'rms',10*np.log10(np.mean(bus**2,axis=0)))
+ write('Mix',bus)
+ json.dump(dict(stems_dB=weights,rate=SR,samples=len(bus),gain_dB=4.15,limit_dB=-2.15),open('Audio/Bus.json','w'),indent=2)
+if __name__=='__main__':
+ if '--master-only' not in sys.argv:effects()
+ master()

@@ -1,0 +1,137 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Core.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. The traveler from <Picture 1> in thick dark gloves, ochre jacket, hoses and gold helmet stands in the ancient ring chamber from <Picture 2>. Waist shot of both gloves grasping the bronze end caps of the glowing double-helix glass warp cylinder seated in the ring socket. With effort the traveler twists it a quarter turn then pulls it free, lowering the precious cylinder against their chest. The chamber lights extinguish behind them. Pull back slightly with the hands. Amber reflections die on the visor. Subtle a heavy magnetic release only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. Tight mechanical insert. The same gold-helmeted traveler in <Picture 1>, in a dark derelict bronze bridge, carefully holds the bright glass double helix cylinder from <Picture 2> by both bronze ends. The gloved hands push it firmly into an empty vertical socket, twist it until it clicks, then let go. Amber circuits run outward in both directions along the dead bronze floor and wake the cockpit. Rack focus from the locking ring to restored amber reflections in the visor. Cobalt deep shadows. Subtle metal contact and power rising only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 716900,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716900,
+      "file": "shot-01-v01-s716900.mp4",
+      "sheet": "shot-01-v01-s716900.jpg",
+      "request_s": 609.623,
+      "trim_s": 1.312,
+      "exact5_s": 610.935,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 97762.653295,
+        "dit_ms": 382786.484375,
+        "encode_ms": 89428.155491,
+        "io_ms": 1489.532935,
+        "wall_ms": 609542.672897
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 716901,
+      "file": "shot-02-v01-s716901.mp4",
+      "sheet": "shot-02-v01-s716901.jpg",
+      "request_s": 591.241,
+      "trim_s": 1.4,
+      "exact5_s": 592.64,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 99522.307991,
+        "dit_ms": 382973.03125,
+        "encode_ms": 70355.210918,
+        "io_ms": 1336.886128,
+        "wall_ms": 591155.288981
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-x4oocmir.host.csv",
+  "startup_s": 218.695,
+  "total_s": 1424.735
+}

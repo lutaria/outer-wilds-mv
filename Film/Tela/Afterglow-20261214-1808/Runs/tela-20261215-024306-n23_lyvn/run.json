@@ -1,0 +1,100 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Shot-References/Nomai-Statue.jpg"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. The same carved three-eyed stone bust and plaster museum of <Picture 1>, no people. In close symmetrical framing the three closed stone eyes slowly crack open, exactly one high forehead eye and two lower eyes. All three fill with honey-coloured light. Tiny spirals and bright beads of memory flow from the eyes toward the camera, gilding the stone cheeks. A slight push toward the awakening face, warm timber floor, blue reflected skylight. Subtle grinding stone only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 715800,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 715800,
+      "file": "shot-01-v01-s715800.mp4",
+      "sheet": "shot-01-v01-s715800.jpg",
+      "request_s": 591.605,
+      "trim_s": 1.367,
+      "exact5_s": 592.972,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 75795.493216,
+        "dit_ms": 385369.6015625,
+        "encode_ms": 90414.495077,
+        "io_ms": 1367.677319,
+        "wall_ms": 591528.566434
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-gy5vsij1.host.csv",
+  "startup_s": 217.758,
+  "total_s": 812.917
+}

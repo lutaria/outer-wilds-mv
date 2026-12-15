@@ -1,0 +1,53 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'Output/After-the-Signal.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 信号抵达之后
+    artist          : 非官方同人作品 · MikoWorks / Andrew Prahlow
+    encoder         : Lavf60.16.100
+    comment         : Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial
+  Duration: 00:02:50.00, start: 0.000000, bitrate: 16052 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 15783 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 260 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Input #1, matroska,webm, from 'Output/After-the-Signal.webm':
+  Metadata:
+    title           : 信号抵达之后
+    COMMENT         : Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial
+    ARTIST          : 非官方同人作品 · MikoWorks / Andrew Prahlow
+    ENCODER         : Lavf60.16.100
+  Duration: 00:02:50.01, start: -0.007000, bitrate: 9350 kb/s
+  Stream #1:0: Video: vp9 (Profile 0), yuv420p(tv, bt709, progressive), 1920x1080, SAR 1:1 DAR 16:9, 30 fps, 30 tbr, 1k tbn (default)
+    Metadata:
+      ENCODER         : Lavc60.31.102 libvpx-vp9
+      DURATION        : 00:02:50.000000000
+  Stream #1:1: Audio: opus, 48000 Hz, stereo, fltp (default)
+    Metadata:
+      ENCODER         : Lavc60.31.102 libopus
+      DURATION        : 00:02:50.008000000
+Stream mapping:
+  Stream #0:0 (h264) -> settb:default
+  Stream #1:0 (vp9) -> settb:default
+  ssim:default -> Stream #0:0 (wrapped_avframe)
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 信号抵达之后
+    artist          : 非官方同人作品 · MikoWorks / Andrew Prahlow
+    comment         : Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 wrapped_avframe
+[out#0/null @ 0x57cf0c590840] video:2391kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame= 5100 fps=376 q=-0.0 Lsize=N/A time=00:02:49.96 bitrate=N/A speed=12.5x
+[Parsed_ssim_4 @ 0x57cf0c496a00] SSIM Y:0.989575 (19.819353) U:0.992421 (21.203644) V:0.992299 (21.134670) All:0.990503 (20.224359)

@@ -1,0 +1,100 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Film/Tela/Afterglow-20261214-1808/Refs/Wreck.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. The broken bronze vessel wedged in foggy white thorns from <Picture 1> hangs still with the huge white thorn protruding from the dark torn engine hatch. Three small identical bronze escape pods with blue exhaust detach in quick succession. TWO speed through a luminous opening at upper right, diverging into space. The last pod is caught by a fork in the thorns below, exhaust flickering helplessly. Track backward just enough to see the two bright trails diverge and the single trapped pod lower left. Clear simple silhouettes. Subtle three thruster bursts only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 716500,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716500,
+      "file": "shot-01-v01-s716500.mp4",
+      "sheet": "shot-01-v01-s716500.jpg",
+      "request_s": 587.722,
+      "trim_s": 1.233,
+      "exact5_s": 588.954,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 76456.577846,
+        "dit_ms": 386155.1796875,
+        "encode_ms": 85347.073678,
+        "io_ms": 1399.302124,
+        "wall_ms": 587630.408159
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-nl9pykuk.host.csv",
+  "startup_s": 207.912,
+  "total_s": 799.162
+}

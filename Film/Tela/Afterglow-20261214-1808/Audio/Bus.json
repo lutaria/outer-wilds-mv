@@ -1,0 +1,19 @@
+{
+  "stems_dB": {
+    "Music": 0,
+    "Chert": 0,
+    "Riebeck": 0,
+    "Gabbro": 0,
+    "Feldspar": 0,
+    "Esker": 0,
+    "Prisoner": 0,
+    "Solanum": 0,
+    "Signal": 0,
+    "Ambience": -1,
+    "Foley": -1.5
+  },
+  "rate": 48000,
+  "samples": 8160000,
+  "gain_dB": 4.15,
+  "limit_dB": -2.15
+}

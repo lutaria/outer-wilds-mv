@@ -1,0 +1,100 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png"
+  ],
+  "prompts": [
+    "The small astronaut from <Picture 1> inside a derelict bronze starship, opaque gold bubble visor, ribbed hose, tan sleeve, charcoal glove. Low-poly cinematic 3D. Tight side view. Helmet at far left, a smooth wide nearly black rectangular glass display framed in tarnished brass fills the middle right, seen square on. A row of three small amber touch studs sits on its lower lip. The pilot looks down, extends a gloved index finger and deliberately clicks the studs in sequence from left to right. A soft golden backlight wakes under each touch and reflects up into the visor. The hand draws back below the display. Keep the main glass area blank dark and still for compositing. Locked camera, cobalt shadows, crisp silhouette, deep space visible through a crack. Tactile clicks and quiet hum only, no dialogue, no music, no letters or cuts.\n"
+  ],
+  "seed": 714510,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 714510,
+      "file": "shot-01-v01-s714510.mp4",
+      "sheet": "shot-01-v01-s714510.jpg",
+      "request_s": 584.589,
+      "trim_s": 1.069,
+      "exact5_s": 585.658,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 72191.307586,
+        "dit_ms": 386131.7578125,
+        "encode_ms": 88623.985752,
+        "io_ms": 1338.9632,
+        "wall_ms": 584530.006381
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-9y1ge07f.host.csv",
+  "startup_s": 217.693,
+  "total_s": 805.248
+}

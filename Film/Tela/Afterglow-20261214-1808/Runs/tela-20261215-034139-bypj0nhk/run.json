@@ -1,0 +1,137 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/Prisoner.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mmd/Reference/Tela/HatchlingSuit.png"
+  ],
+  "prompts": [
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. In a small dark timber vault the tall owl prisoner from <Picture 1>, left antler snapped, right antler tall, stands hunched at frame right, holding his green lantern. The much shorter astronaut from <Picture 2> in tan with gold visor stands at frame left. The astronaut carefully raises a small brass projection torch with both gloves, directing a cone of gold particles toward the prisoner's face. The prisoner leans into the light uncertainly. Profile two-shot, edge slowly closer along the shaft. Fingers, hardware and faces lit locally in teal and amber. Subtle flame and a rising glass tone only. No speech, music, lettering, interface, captions or cuts.\n",
+    "A single unbroken cinematic shot in stylized low-poly 3D, sculpted angular surfaces, rich shadows and restrained glow. In a narrow wooden vault, an intimate two-shot. The tall owl prisoner of <Picture 1> with short broken left antler holds his lantern low in one hand, bowed at frame right. The small astronaut of <Picture 2> with opaque gold visor stands facing him at frame left, a thick gloved palm offered quietly. The prisoner lets his long free fingers rest on the glove, slowly lifts his head to meet the visor, then gives one tiny grateful nod and holds the gaze as his shoulders settle. Gentle tilt from hands to faces, the last ember glow fading to teal. Subtle one slow exhale and soft fabric only. No speech, music, lettering, interface, captions or cuts.\n"
+  ],
+  "seed": 716000,
+  "count": 1,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 716000,
+      "file": "shot-01-v01-s716000.mp4",
+      "sheet": "shot-01-v01-s716000.jpg",
+      "request_s": 596.067,
+      "trim_s": 1.32,
+      "exact5_s": 597.386,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98646.996487,
+        "dit_ms": 369528.7734375,
+        "encode_ms": 90561.007311,
+        "io_ms": 1194.675188,
+        "wall_ms": 595952.947006
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 2,
+      "seed": 716001,
+      "file": "shot-02-v01-s716001.mp4",
+      "sheet": "shot-02-v01-s716001.jpg",
+      "request_s": 588.898,
+      "trim_s": 1.183,
+      "exact5_s": 590.081,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 100499.217413,
+        "dit_ms": 379638.578125,
+        "encode_ms": 70687.615467,
+        "io_ms": 1237.441859,
+        "wall_ms": 588850.89793
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-vfuynwiu.host.csv",
+  "startup_s": 219.35,
+  "total_s": 1409.173
+}

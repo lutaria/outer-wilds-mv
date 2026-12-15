@@ -1,0 +1,15 @@
+{
+  "compared": [
+    "QA/Logs/FirstPrint-edit.json",
+    "QA/Logs/After-the-Signal-edit.json"
+  ],
+  "compared_fields": [
+    "id",
+    "source",
+    "frames",
+    "hash_bgr"
+  ],
+  "same_picture": true,
+  "clips": 63,
+  "frames": 5100
+}
