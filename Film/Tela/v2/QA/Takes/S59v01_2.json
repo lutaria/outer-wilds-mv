@@ -1,0 +1,20 @@
+{
+  "id": "S59v01_2",
+  "shot": "S59",
+  "seed": 93239551,
+  "raw": "Runs/tela-20261215-192944-yde6y_af/shot-01-v02-s93239551.mp4",
+  "six": "Runs/tela-20261215-192944-yde6y_af/shot-01-v02-s93239551.jpg",
+  "run": "Runs/tela-20261215-192944-yde6y_af/run.json",
+  "request": 504.877,
+  "startup": 215.035,
+  "trim": 0.994,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 0.877,
+  "max_change": 2.368,
+  "frame_min": 29.93,
+  "pan95": 0.69
+}

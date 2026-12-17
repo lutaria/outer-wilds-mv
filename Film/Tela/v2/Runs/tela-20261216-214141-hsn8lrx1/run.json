@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K056.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K057.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.7500 s and second at 4.2500 s of this five-second shot. Exact same view of the double hooped gold launcher against green cyclone planet, fixed stars at the right, distant claw shaped nebula. Hairline light streaks left by a previous launch. Start: barrel aimed upper right, slender blue probe just leaving, cloud banks curling slowly. Move in depth to: new probe high to the left of its previous trail, barrel pivoted, fine blue ballistic filaments fanning in the same sky. New launch direction, accelerate the probe quickly with one clean recoil. Keep previous faint traces and fixed horizon. Camera and light: almost locked to planet horizon, quick recoil, emerald light from below. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Maintain speed through the second pose and continue until the end. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93209550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93209550,
+      "file": "shot-01-v01-s93209550.mp4",
+      "sheet": "shot-01-v01-s93209550.jpg",
+      "request_s": 596.63,
+      "trim_s": 1.184,
+      "exact5_s": 597.814,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 93130.442847,
+        "dit_ms": 381730.5859375,
+        "encode_ms": 83551.222635,
+        "io_ms": 1250.196906,
+        "wall_ms": 596579.977019
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93209551,
+      "file": "shot-01-v02-s93209551.mp4",
+      "sheet": "shot-01-v02-s93209551.jpg",
+      "request_s": 499.738,
+      "trim_s": 1.215,
+      "exact5_s": 500.953,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 97040.814692,
+        "dit_ms": 379025.8515625,
+        "encode_ms": 14.028966,
+        "io_ms": 1213.972673,
+        "wall_ms": 499586.395447
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-dz5nqlt_.host.csv",
+  "startup_s": 209.904,
+  "total_s": 1311.325
+}

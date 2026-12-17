@@ -1,0 +1,7 @@
+2026-12-15 12:26:50 13. Echoes of the Eye.mp3 31 14 WSLg Pulse, 1x, monitor gain -24 dB
+exit 0 wall 13.99
+2026-12-15 12:27:03 13. Echoes of the Eye.mp3 77 17 WSLg Pulse, 1x, monitor gain -24 dB
+exit 0 wall 16.58
+2026-12-15 12:27:20 13. Echoes of the Eye.mp3 99 33 WSLg Pulse, 1x, monitor gain -24 dB
+2026-12-15 12:28:20 Score.wav 0 280 WSLg Pulse, 1x, monitor gain -24 dB
+Pulse 33s sample blocked > 4m, stopped our own stuck preview only. Score Pulse exited 143. Chromium Web Audio pass recorded separately.

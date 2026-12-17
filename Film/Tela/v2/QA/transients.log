@@ -1,0 +1,5 @@
+Audio/Score.wav start [0.0, 0.0] last [0.0, 0.0] max delta 0.07160592079162598 at 234.035 outlier windows [] 0
+Audio/Mix.wav start [0.0, 0.0] last [0.0, 0.0] max delta 0.39447009563446045 at 223.64702083333333 outlier windows [] 0
+Output/After-the-Signal.mp4 start [-8.245620364277784e-08, -6.037313227125196e-08] last [-2.526450657569512e-07, -1.7843616717527766e-07] max delta 0.34936222434043884 at 223.75922916666667 outlier windows [] 0
+Output/After-the-Signal-PCM.mov start [0.0, 0.0] last [0.0, 0.0] max delta 0.39447021484375 at 223.64702083333333 outlier windows [] 0
+Output/After-the-Signal.mp3 start [2.1277770656524808e-08, -8.584353849983017e-08] last [9.508151599391113e-09, 3.071372134400008e-08] max delta 0.37665122747421265 at 223.64702083333333 outlier windows [] 0

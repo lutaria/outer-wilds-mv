@@ -1,0 +1,13 @@
+{
+  "batches": 89,
+  "selected": 80,
+  "takes": 174,
+  "shots": 80,
+  "bootstrap_s": 18876.885,
+  "generation_s": 95026.643,
+  "trim_s": 222.466,
+  "cached": 85,
+  "first_mean_s": 592.0413707865168,
+  "cached_mean_s": 498.05836470588235,
+  "warnings": []
+}

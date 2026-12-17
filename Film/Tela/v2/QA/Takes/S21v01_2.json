@@ -1,0 +1,20 @@
+{
+  "id": "S21v01_2",
+  "shot": "S21",
+  "seed": 93201551,
+  "raw": "Runs/tela-20261216-083140-lj864reu/shot-01-v02-s93201551.mp4",
+  "six": "Runs/tela-20261216-083140-lj864reu/shot-01-v02-s93201551.jpg",
+  "run": "Runs/tela-20261216-083140-lj864reu/run.json",
+  "request": 507.67,
+  "startup": 216.854,
+  "trim": 1.411,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.033,
+  "max_change": 3.121,
+  "frame_min": 42.111,
+  "pan95": 1.19
+}

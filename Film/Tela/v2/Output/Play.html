@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>信号抵达之后 · Tela v2 · Outer Wilds</title>
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 50% 26%,#102422,transparent 58%),#080d10;color:#f3e6ce;margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94vw, max(72vw,950px), 1500px);margin:0 auto;padding:clamp(16px,3vw,44px) 0}
+header,nav,footer,.credits{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header{justify-content:space-between;margin:0 0 1rem;gap:4px}
+h1{font:500 clamp(21px,3.2vw,36px)/1.5 serif;letter-spacing:.18em;margin:0}
+header small {color:#d3b18b}
+small,footer{font-size:13px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#030609;box-shadow:0 14px 55px #0007}
+nav{padding:18px 0;gap:1.3rem;border-bottom:1px solid #263738}
+button,a{color:#99d9cb;font:inherit;text-decoration-thickness:1px;text-underline-offset:.35em}
+button{border:0;padding:.56em 1.4em;cursor:pointer;border-radius:40px;background:#bce4d4;color:#081911;font-weight:600}
+button:hover{background:#e1f5da}a:hover{color:#faf1db}
+:focus-visible{outline:3px solid #efb575;outline-offset:.35rem}
+time{font:14px ui-monospace,monospace;color:#c3c9c4;margin-right:auto;font-variant-numeric:tabular-nums}
+footer{justify-content:space-between;color:#a4b2b2;margin-top:14px;gap:8px}
+footer a{color:inherit}
+#message{color:#edbd90}
+@media(max-width:680px){nav{gap:.85em;font-size:14px}time{flex-basis:48%;margin-right:auto}.credits{gap:.65rem}main{width:94vw}}
+</style>
+<main>
+<header><h1>信号抵达之后</h1><small>非官方同人动画　含《星际拓荒》本篇与 DLC 剧透</small></header>
+<video id="film" controls playsinline preload="metadata" poster="Stills/Home.png" aria-label="信号抵达之后，有声完整版" src="out-wilds-mv-v2.mp4"></video>
+<nav aria-label="影片和音轨">
+<button id="play" type="button">播放影片</button><time id="clock">0:00 / 4:40</time>
+<a href="out-wilds-mv-v2.mp4">主片 MP4</a>
+<a href="out-wilds-mv-v2-PCM.mov">兼容版 MOV · PCM</a>
+<a href="out-wilds-mv-v2.mp3">独立音频 MP3</a>
+<a href="../Audio/Mix.wav">无损混音 WAV</a>
+</nav>
+<div id="message" role="status"></div>
+<footer>
+<div class="credits"><span>原作　Mobius Digital</span><span>作曲　Andrew Prahlow</span><span>翻奏　<a href="https://www.youtube.com/@miko-works" target="_blank" rel="noopener">MikoWorks</a></span></div>
+<div>仅供免费欣赏　<a href="../Credits.md">素材与署名</a></div>
+</footer>
+</main>
+<script>
+const film=document.getElementById('film'),toggle=document.getElementById('play'),
+clock=document.getElementById('clock'),message=document.getElementById('message')
+function stamp(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+function refresh(){
+  toggle.textContent=film.ended?'重播影片':film.paused?'播放影片':'暂停播放'
+  clock.textContent=stamp(film.currentTime)+' / '+stamp(film.duration||280)
+}
+for(const event of ['play','pause','timeupdate','ended','loadedmetadata'])film.addEventListener(event,refresh)
+film.addEventListener('error',()=>{message.textContent='浏览器未能载入主片。可将 MOV 兼容版保存到本机后用桌面播放器打开。'})
+toggle.addEventListener('click',async()=>{
+ if(!film.paused){film.pause();return}
+ if(film.ended)film.currentTime=0
+ if(film.currentTime===0){film.muted=false;if(!film.volume)film.volume=.6}
+ try{await film.play();message.textContent=''}catch(e){message.textContent='启播失败，请尝试直接打开主片或 MOV 兼容版。'}
+})
+</script>
+</html>

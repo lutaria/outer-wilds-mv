@@ -1,0 +1,32 @@
+69 unrendered
+2026-12-15T22:54:02+08:00 S08 Waiting for headroom {'ram': 13.521, 'commit': 8.8859, 'volume': 9.5452, 'blender': 0.0, 'tela': 0, 'e_free': 293.89}
+2026-12-15T22:55:00+08:00 S08 Waiting for headroom {'ram': 14.0578, 'commit': 9.4456, 'volume': 9.5452, 'blender': 0.0, 'tela': 0, 'e_free': 293.89}
+2026-12-15T22:55:56+08:00 S08 Waiting for headroom {'ram': 14.0643, 'commit': 9.4545, 'volume': 9.5452, 'blender': 0.0, 'tela': 0, 'e_free': 293.89}
+START S08-v01 2026-12-15T22:56:51.986610+08:00
+WSL job tv-ty2b4buo. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-ty2b4buo.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.8476, 10.3803, 9.5451]
+Launched tela-bench-tv-ty2b4buo.service at 2026-12-15T14:56:57.2160431Z
+sfumato tela 0.5.20 (abi v5), ready in 215.877 s
+Rendering shot-01-v01-s93188550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93188550.mp4 in 604.09 s, cache_hit=False
+Rendering shot-01-v02-s93188551.mp4
+Verified shot-01-v02-s93188551.mp4 in 509.32 s, cache_hit=True
+Minimum host free GiB [10.7361, 4.341, 9.5449]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-231734-4dipetco
+2026-12-15T23:17:34+08:00 S08 verified batch complete
+2026-12-15T23:17:39+08:00 S09 Waiting for headroom {'ram': 11.658, 'commit': 6.9787, 'volume': 9.5539, 'blender': 0.0, 'tela': 0, 'e_free': 293.88}
+START S09-v01 2026-12-15T23:18:38.422389+08:00
+WSL job tv-bnnkvay2. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-bnnkvay2.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.3847, 9.6045, 9.5538]
+Launched tela-bench-tv-bnnkvay2.service at 2026-12-15T15:18:45.7503197Z
+sfumato tela 0.5.20 (abi v5), ready in 206.709 s
+Rendering shot-01-v01-s93189550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93189550.mp4 in 605.07 s, cache_hit=False
+Rendering shot-01-v02-s93189551.mp4
+STOP host floor reached 2026-12-15T15:35:57.7810267Z, available 9.8907, commit free 2.4987, C free 9.559
+Minimum host free GiB [9.8907, 2.4987, 9.5536]
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-233556-w_c7kcxp
+stopped by renderer, inspect /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/QA/Batches/S09-v01.txt

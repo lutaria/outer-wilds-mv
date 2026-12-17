@@ -1,0 +1,18 @@
+2026-12-16T05:27:45.728955+08:00 ["python3", "/home/kurisu/.codex/skills/tela-video/scripts/render.py", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K030.png", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K031.png", "--prompt-file", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K030-K031.txt", "--out", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs", "--count", "2", "--seed", "93196550"]
+WSL job tv-6lyfq9u0. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-6lyfq9u0.host.csv
+Preflight minimum available RAM, commit, C: GiB [13.978, 9.495, 9.3731]
+STOP headroom too low to start
+Minimum host free GiB [13.978, 9.495, 9.3731]
+2026-12-16T05:29:14.933313+08:00 ["python3", "/home/kurisu/.codex/skills/tela-video/scripts/render.py", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K030.png", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K031.png", "--prompt-file", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K030-K031.txt", "--out", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs", "--count", "2", "--seed", "93196550"]
+WSL job tv-w055rt3i. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-w055rt3i.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.6308, 10.29, 9.3729]
+Launched tela-bench-tv-w055rt3i.service at 2026-12-15T21:29:21.4675484Z
+sfumato tela 0.5.20 (abi v5), ready in 216.961 s
+Rendering shot-01-v01-s93196550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93196550.mp4 in 609.26 s, cache_hit=False
+Rendering shot-01-v02-s93196551.mp4
+Verified shot-01-v02-s93196551.mp4 in 509.78 s, cache_hit=True
+Minimum host free GiB [10.6137, 4.3286, 9.3709]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261216-054958-veiucbk7

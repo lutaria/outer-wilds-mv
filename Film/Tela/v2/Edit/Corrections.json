@@ -1,0 +1,34 @@
+[
+  {
+    "shot": "S17",
+    "revision": 2
+  },
+  {
+    "shot": "S18",
+    "revision": 2
+  },
+  {
+    "shot": "S30",
+    "revision": 2,
+    "count": 2,
+    "ref_start": "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K057-S29-f115.png"
+  },
+  {
+    "shot": "S75",
+    "revision": 2,
+    "count": 2,
+    "ref_start": "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K145-S74-f111.png"
+  },
+  {
+    "shot": "S80",
+    "revision": 2,
+    "count": 2,
+    "ref_start": "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K154-S79-f111.png"
+  },
+  {
+    "shot": "S80",
+    "revision": 3,
+    "count": 2,
+    "ref_start": "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K154-S79-f111.png"
+  }
+]

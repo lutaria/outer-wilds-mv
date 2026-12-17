@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K089.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K090.png"
+  ],
+  "prompts": [
+    "One unbroken five-second restrained emotional performance. STATIC CAMERA bolted down; no zoom, no dolly, no reframing. <Picture 1> and <Picture 2> are the same seated feathered long-neck prisoner, at 0.5s and 4.5s in that order. Keep both complete antlers and the whole glowing lantern inside the composition at all times. The short snapped antler stays at screen left. Keep the blurry golden visor on far left, triangle on wall immobile, dim green light. Breathe shallowly with bowed head, tense fingers around the handle. A tiny gold reflection in the eyes. Look up toward the viewer's left BEFORE lifting head by a few degrees, brows begin lifting with disbelief. Ease grip just a fraction while both hands still make contact. At the end, gaze still slowly ascending, shoulders beginning a breath. No full straightening yet. Keep eyes pale, controlled fine feathers and red embroidered shawl. Cinematic low polygon 3D, exactly the composition in both references. No dialogue, captions, music or cuts.\n"
+  ],
+  "seed": 93226560,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93226560,
+      "file": "shot-01-v01-s93226560.mp4",
+      "sheet": "shot-01-v01-s93226560.jpg",
+      "request_s": 601.326,
+      "trim_s": 1.025,
+      "exact5_s": 602.352,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 95625.17551,
+        "dit_ms": 382789.2421875,
+        "encode_ms": 88189.418411,
+        "io_ms": 1122.446858,
+        "wall_ms": 601200.556108
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93226561,
+      "file": "shot-01-v02-s93226561.mp4",
+      "sheet": "shot-01-v02-s93226561.jpg",
+      "request_s": 507.154,
+      "trim_s": 1.113,
+      "exact5_s": 508.267,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 100515.431932,
+        "dit_ms": 377274.0390625,
+        "encode_ms": 16.09386,
+        "io_ms": 1094.870199,
+        "wall_ms": 507081.859612
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-wzy_8cl3.host.csv",
+  "startup_s": 213.913,
+  "total_s": 1326.684
+}

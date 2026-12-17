@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K154-S79-f111.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K155.png"
+  ],
+  "prompts": [
+    "Start on exactly <Picture 1> at frame zero and continue a single dawn shot. Wide landscape. Match the bright round sun above the right ridge, star cloud and planet in the same position, trees and rocks on both sides, camera still drifting forward extremely slowly along the lake. Keep the sun at this altitude; keep its warm golden exposure. Subtle morning haze moves between the hills. The one tiny red glint hovers over its reflection, kisses the surface once and sends three concentric gold ripples outwards. By 3.5 seconds ease to the delicate expanding rings shown in <Picture 2> while keeping the same bright sunrise as the first image. Continue water motion gently into the last handle. Crisp low-poly cinematic 3D, subtle reflected light. No flash, flying beam, new objects, camera reversal, title, cuts, music, or fade.\n"
+  ],
+  "seed": 93260560,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93260560,
+      "file": "shot-01-v01-s93260560.mp4",
+      "sheet": "shot-01-v01-s93260560.jpg",
+      "request_s": 610.816,
+      "trim_s": 1.42,
+      "exact5_s": 612.235,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98072.218233,
+        "dit_ms": 381544.6015625,
+        "encode_ms": 89687.215389,
+        "io_ms": 1420.999445,
+        "wall_ms": 610695.991905
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93260561,
+      "file": "shot-01-v02-s93260561.mp4",
+      "sheet": "shot-01-v02-s93260561.jpg",
+      "request_s": 507.444,
+      "trim_s": 1.353,
+      "exact5_s": 508.797,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98722.652409,
+        "dit_ms": 372996.4140625,
+        "encode_ms": 10.443641,
+        "io_ms": 1228.372919,
+        "wall_ms": 507306.781843
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-cjx3h47r.host.csv",
+  "startup_s": 218.706,
+  "total_s": 1342.432
+}

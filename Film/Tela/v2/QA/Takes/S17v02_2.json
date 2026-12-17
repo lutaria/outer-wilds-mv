@@ -1,0 +1,20 @@
+{
+  "id": "S17v02_2",
+  "shot": "S17",
+  "seed": 93197561,
+  "raw": "Runs/tela-20261216-072420-hotuo37q/shot-01-v02-s93197561.mp4",
+  "six": "Runs/tela-20261216-072420-hotuo37q/shot-01-v02-s93197561.jpg",
+  "run": "Runs/tela-20261216-072420-hotuo37q/run.json",
+  "request": 509.773,
+  "startup": 216.241,
+  "trim": 1.17,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 0.636,
+  "max_change": 1.365,
+  "frame_min": 44.015,
+  "pan95": 1.03
+}

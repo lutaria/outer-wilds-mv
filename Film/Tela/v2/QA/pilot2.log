@@ -1,0 +1,14 @@
+START S47-v01 2026-12-15T18:15:00.666707+08:00
+WSL job tv-l_a1h0vd. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-l_a1h0vd.host.csv
+Preflight minimum available RAM, commit, C: GiB [15.1456, 10.6213, 10.0607]
+Launched tela-bench-tv-l_a1h0vd.service at 2026-12-15T10:15:05.8615204Z
+sfumato tela 0.5.20 (abi v5), ready in 214.789 s
+Rendering shot-01-v01-s93227550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93227550.mp4 in 600.02 s, cache_hit=False
+Rendering shot-01-v02-s93227551.mp4
+Verified shot-01-v02-s93227551.mp4 in 504.71 s, cache_hit=True
+Minimum host free GiB [11.0349, 4.4374, 9.0421]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-183543-1bjpc2ki
+2026-12-15T18:35:44+08:00 S47 verified batch complete

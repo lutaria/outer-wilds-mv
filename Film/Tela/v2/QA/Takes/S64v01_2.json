@@ -1,0 +1,20 @@
+{
+  "id": "S64v01_2",
+  "shot": "S64",
+  "seed": 93244551,
+  "raw": "Runs/tela-20261217-091838-_ug8recv/shot-01-v02-s93244551.mp4",
+  "six": "Runs/tela-20261217-091838-_ug8recv/shot-01-v02-s93244551.jpg",
+  "run": "Runs/tela-20261217-091838-_ug8recv/run.json",
+  "request": 491.757,
+  "startup": 208.527,
+  "trim": 1.265,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.839,
+  "max_change": 3.169,
+  "frame_min": 25.945,
+  "pan95": 2.84
+}

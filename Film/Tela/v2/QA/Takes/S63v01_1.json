@@ -1,0 +1,23 @@
+{
+  "id": "S63v01_1",
+  "shot": "S63",
+  "seed": 93243550,
+  "raw": "Runs/tela-20261217-085757-2giw_pxt/shot-01-v01-s93243550.mp4",
+  "six": "Runs/tela-20261217-085757-2giw_pxt/shot-01-v01-s93243550.jpg",
+  "run": "Runs/tela-20261217-085757-2giw_pxt/run.json",
+  "request": 586.809,
+  "startup": 208.682,
+  "trim": 1.417,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [
+    8,
+    24
+  ],
+  "cuts": [],
+  "median_change": 9.941,
+  "max_change": 25.111,
+  "frame_min": 26.015,
+  "pan95": 4.06
+}

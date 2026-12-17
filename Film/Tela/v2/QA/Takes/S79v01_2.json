@@ -1,0 +1,20 @@
+{
+  "id": "S79v01_2",
+  "shot": "S79",
+  "seed": 93259551,
+  "raw": "Runs/tela-20261217-143459-ky85uze9/shot-01-v02-s93259551.mp4",
+  "six": "Runs/tela-20261217-143459-ky85uze9/shot-01-v02-s93259551.jpg",
+  "run": "Runs/tela-20261217-143459-ky85uze9/run.json",
+  "request": 505.864,
+  "startup": 216.776,
+  "trim": 1.343,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.486,
+  "max_change": 2.3,
+  "frame_min": 39.022,
+  "pan95": 0.24
+}

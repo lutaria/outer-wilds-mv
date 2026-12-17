@@ -1,0 +1,21 @@
+{
+  "source": "Output/out-wilds-mv-v2.mp4",
+  "samples": 13440000,
+  "duration": 280.0,
+  "rate": 48000,
+  "rms": [
+    -22.933000564575195,
+    -22.812999725341797
+  ],
+  "peak": [
+    -1.531000018119812,
+    -2.4119999408721924
+  ],
+  "clip": 0,
+  "quiet_60": [],
+  "ends": [
+    -29.31599998474121,
+    -47.316001892089844
+  ],
+  "r128": "\n\n  Integrated loudness:\n    I:         -20.2 LUFS\n    Threshold: -30.7 LUFS\n\n  Loudness range:\n    LRA:        14.9 LU\n    Threshold: -40.7 LUFS\n    LRA low:   -30.0 LUFS\n    LRA high:  -15.1 LUFS\n\n  True peak:\n    Peak:       -1.5 dBFS\n"
+}

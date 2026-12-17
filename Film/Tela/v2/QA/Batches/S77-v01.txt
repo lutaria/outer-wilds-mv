@@ -1,0 +1,13 @@
+2026-12-17T13:30:58.406261+08:00 ["python3", "/home/kurisu/.codex/skills/tela-video/scripts/render.py", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K149.png", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K150.png", "--prompt-file", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K149-K150.txt", "--out", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs", "--count", "2", "--seed", "93257550"]
+WSL job tv-09ic5d8s. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-09ic5d8s.host.csv
+Preflight minimum available RAM, commit, C: GiB [12.9228, 10.2498, 8.7422]
+Launched tela-bench-tv-09ic5d8s.service at 2026-12-17T05:31:03.7749737Z
+sfumato tela 0.5.20 (abi v5), ready in 215.043 s
+Rendering shot-01-v01-s93257550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93257550.mp4 in 607.18 s, cache_hit=False
+Rendering shot-01-v02-s93257551.mp4
+Verified shot-01-v02-s93257551.mp4 in 515.56 s, cache_hit=True
+Minimum host free GiB [9.1732, 5.1525, 8.7331]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261217-135144-tfnqfa_n

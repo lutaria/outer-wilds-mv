@@ -1,0 +1,28 @@
+START S80-v02 2026-12-17T15:02:29.654862+08:00
+WSL job tv-cjx3h47r. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-cjx3h47r.host.csv
+Preflight minimum available RAM, commit, C: GiB [16.8317, 14.8135, 8.7335]
+Launched tela-bench-tv-cjx3h47r.service at 2026-12-17T07:02:34.9496978Z
+sfumato tela 0.5.20 (abi v5), ready in 218.706 s
+Rendering shot-01-v01-s93260560.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93260560.mp4 in 612.24 s, cache_hit=False
+Rendering shot-01-v02-s93260561.mp4
+Verified shot-01-v02-s93260561.mp4 in 508.80 s, cache_hit=True
+Minimum host free GiB [12.2251, 8.4878, 8.7334]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261217-152308-9o892mc_
+2026-12-17T15:23:09+08:00 S80 verified batch complete
+START S80-v03 2026-12-17T15:34:16.329212+08:00
+WSL job tv-aackevuh. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-aackevuh.host.csv
+Preflight minimum available RAM, commit, C: GiB [16.5684, 14.3728, 8.7396]
+Launched tela-bench-tv-aackevuh.service at 2026-12-17T07:34:21.5692592Z
+sfumato tela 0.5.20 (abi v5), ready in 218.498 s
+Rendering shot-01-v01-s93260570.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93260570.mp4 in 616.74 s, cache_hit=False
+Rendering shot-01-v02-s93260571.mp4
+Verified shot-01-v02-s93260571.mp4 in 513.36 s, cache_hit=True
+Minimum host free GiB [12.1603, 7.9794, 8.0306]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261217-155458-jt2dltaj
+2026-12-17T15:54:58+08:00 S80 verified batch complete

@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (bridge), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — Nomai proportions and costume only, gold halo-shaped mask with three diamond lenses, shoulder hose, backpack and green robe. Setting: Same immaculate Vessel bridge with Y window and horseshoe desk, operator forward at left, colleague behind bracing. A black circular gravity well forms exactly beyond window. Depict this precise instant: operator's palm closing on an amber orb in the desk groove, other hand braces. Cinematography: drive directly toward Y at increasing speed, blue reflections from front.",
+  "referenced_image_paths": [
+    "Keyframes/K027.png",
+    "../../../Reference/Tela/Nomai.png"
+  ],
+  "transparent_background": false
+}

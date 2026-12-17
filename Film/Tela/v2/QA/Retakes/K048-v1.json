@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (workshop), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — Nomai proportions and costume only, gold halo-shaped mask with three diamond lenses, shoulder hose, backpack and green robe. Setting: Ochre Nomai city in same workshop, giant open stone window. Foreground Nomai writing a spiral of blue geometric strokes on stone at right, other robed figures on terrace. Depict this precise instant: fingers suspending stylus against unfinished end of curl as green crystal wave approaches through town. Cinematography: track falling stylus down right then hold on missing stroke, violent green from window.",
+  "referenced_image_paths": [
+    "Keyframes/K039.png",
+    "../../../Reference/Tela/Nomai.png"
+  ],
+  "transparent_background": false
+}

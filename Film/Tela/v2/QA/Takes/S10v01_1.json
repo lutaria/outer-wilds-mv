@@ -1,0 +1,20 @@
+{
+  "id": "S10v01_1",
+  "shot": "S10",
+  "seed": 93190550,
+  "raw": "Runs/tela-S10-recovered-tv-lbt387i7/shot-01-v01-s93190550.mp4",
+  "six": "Runs/tela-S10-recovered-tv-lbt387i7/shot-01-v01-s93190550.jpg",
+  "run": "Runs/tela-S10-recovered-tv-lbt387i7/run.json",
+  "request": 608.147,
+  "startup": 214.651,
+  "trim": 1.098,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.019,
+  "max_change": 1.748,
+  "frame_min": 20.203,
+  "pan95": 3.22
+}

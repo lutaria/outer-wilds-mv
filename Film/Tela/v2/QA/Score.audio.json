@@ -1,0 +1,26 @@
+{
+  "source": "Audio/Score.wav",
+  "samples": 13440000,
+  "duration": 280.0,
+  "rate": 48000,
+  "rms": [
+    -22.631000518798828,
+    -22.490999221801758
+  ],
+  "peak": [
+    -1.0709999799728394,
+    -1.9259999990463257
+  ],
+  "clip": 0,
+  "quiet_60": [
+    [
+      277.57,
+      280.0
+    ]
+  ],
+  "ends": [
+    -28.961999893188477,
+    -74.37699890136719
+  ],
+  "r128": "\n\n  Integrated loudness:\n    I:         -19.6 LUFS\n    Threshold: -30.4 LUFS\n\n  Loudness range:\n    LRA:        15.7 LU\n    Threshold: -40.3 LUFS\n    LRA low:   -30.3 LUFS\n    LRA high:  -14.6 LUFS\n\n  True peak:\n    Peak:       -1.1 dBFS\n"
+}

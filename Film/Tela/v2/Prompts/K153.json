@@ -1,0 +1,9 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (galaxy), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — star distribution and orientation only. Setting: A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits. Depict this precise instant: distant first sun just touches serrated horizon, faint ripples on water. Cinematography: very slow approach to water at original lake angle, bright from right. Recall the lake composition of reference 3, no original people or telescope remain. All new planets, pale sunrise, twin moons. Keep lower left soft dark for credits.",
+  "referenced_image_paths": [
+    "Keyframes/K152.png",
+    "../../../Preview/sky.jpg",
+    "Keyframes/K000.png"
+  ],
+  "transparent_background": false
+}

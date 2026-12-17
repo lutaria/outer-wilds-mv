@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K057-S29-f115.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K058.png"
+  ],
+  "prompts": [
+    "<Picture 1> is the actual incoming frame of a continuous outer space shot at 0.00 seconds. Match it precisely. <Picture 2> shows the same world 3.5 seconds later. Maintain the ringed observatory at left and the whorl on the sea far below. No camera jump. Motion is already in progress: faint previous trails fanning across sky at left, green glow drifting past the bent vanes. A gentle corrective yaw redirects the axis. A pinpoint spacecraft exits along one fresh line arcing DOWN toward the lower right horizon, then passes the edge of the cloud. Old traces fade into shadow. No second new point. The emerald sky turns softly, gold rim light. Continuous low-poly 3D render, no cuts, labels, speech, music or transitions.\n"
+  ],
+  "seed": 93210560,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93210560,
+      "file": "shot-01-v01-s93210560.mp4",
+      "sheet": "shot-01-v01-s93210560.jpg",
+      "request_s": 605.507,
+      "trim_s": 1.149,
+      "exact5_s": 606.656,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 96622.276058,
+        "dit_ms": 381224.3828125,
+        "encode_ms": 89199.663885,
+        "io_ms": 987.024228,
+        "wall_ms": 605390.10318
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93210561,
+      "file": "shot-01-v02-s93210561.mp4",
+      "sheet": "shot-01-v02-s93210561.jpg",
+      "request_s": 506.594,
+      "trim_s": 1.162,
+      "exact5_s": 507.756,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98001.438237,
+        "dit_ms": 375261.140625,
+        "encode_ms": 11.035182,
+        "io_ms": 1086.740529,
+        "wall_ms": 506504.182323
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-lc50c_l5.host.csv",
+  "startup_s": 214.692,
+  "total_s": 1331.632
+}

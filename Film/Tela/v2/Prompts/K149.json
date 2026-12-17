@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: precise-object-edit. Smash cut to extreme macro of the little golden pearl at the center of the reference. We are now INSIDE the heart of this spiral. Entire frame is a dark navy-black VOID scattered with individual glowing tiny golden shards like hot cinders and specks of mint green, rushing inward toward ONE small sparkling molten gold sphere, isolated at center, crackles on shell. Zero landscape, NO horizon, no Milky Way band, no spiral over mountains visible anymore. Almost dark, one small pearl at center, intimate scale. Shine on nearby embers.",
+  "referenced_image_paths": [
+    "QA/Retakes/K149-v1.png"
+  ],
+  "transparent_background": false
+}

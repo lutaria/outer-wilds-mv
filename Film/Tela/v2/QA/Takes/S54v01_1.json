@@ -1,0 +1,20 @@
+{
+  "id": "S54v01_1",
+  "shot": "S54",
+  "seed": 93234550,
+  "raw": "Runs/tela-20261217-060747-mvahm23d/shot-01-v01-s93234550.mp4",
+  "six": "Runs/tela-20261217-060747-mvahm23d/shot-01-v01-s93234550.jpg",
+  "run": "Runs/tela-20261217-060747-mvahm23d/run.json",
+  "request": 575.335,
+  "startup": 203.985,
+  "trim": 1.091,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 0.994,
+  "max_change": 6.662,
+  "frame_min": 39.371,
+  "pan95": 2.09
+}

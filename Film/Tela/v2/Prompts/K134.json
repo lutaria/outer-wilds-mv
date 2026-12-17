@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: identity-preserve. Edit this picture to pull camera back 20 percent to give the intricate crown of the character 12 percent air above the highest point, show the fingers on keys and same propped staff. Preserve pose of same ornate three eyepiece mask, use negative space of starlight at top and pine trunks. Bright fire offscreen to right; solitary musician.",
+  "referenced_image_paths": [
+    "QA/Retakes/K134-v1.png"
+  ],
+  "transparent_background": false
+}

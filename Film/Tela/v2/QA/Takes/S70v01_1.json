@@ -1,0 +1,20 @@
+{
+  "id": "S70v01_1",
+  "shot": "S70",
+  "seed": 93250550,
+  "raw": "Runs/tela-20261217-112237-hb30ewxk/shot-01-v01-s93250550.mp4",
+  "six": "Runs/tela-20261217-112237-hb30ewxk/shot-01-v01-s93250550.jpg",
+  "run": "Runs/tela-20261217-112237-hb30ewxk/run.json",
+  "request": 593.394,
+  "startup": 212.335,
+  "trim": 1.395,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.004,
+  "max_change": 2.883,
+  "frame_min": 21.539,
+  "pan95": 2.27
+}

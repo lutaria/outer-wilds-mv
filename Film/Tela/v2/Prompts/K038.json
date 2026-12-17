@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — Nomai proportions and costume only, gold halo-shaped mask with three diamond lenses, shoulder hose, backpack and green robe. Reference 2 — use as anatomy reference for a carved stone head with three eyes in a triangle, no interface. Setting: Ochre canyon settlement with landed striped pod and circular masonry windows. Inside the sunlit workshop an aged Nomai and smaller Nomai work on a carved warm stone three-eyed goat head on a wood pedestal. Depict this precise instant: elder holds an engraving tool to the forehead eye, apprentice cups the chin. Cinematography: slowly approach dead center on head through window, amber left.",
+  "referenced_image_paths": [
+    "../../../Reference/Tela/Nomai.png",
+    "../../../Reference/Shot-References/Nomai-Statue.jpg"
+  ],
+  "transparent_background": false
+}

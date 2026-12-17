@@ -1,0 +1,34 @@
+﻿[Script Info]
+Title: 信号抵达之后
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Noto Sans SC,38,&H00E7F6FF,&H00E7F6FF,&HA0160E08,&H750D0D07,0,0,0,0,100,100,1.3,0,1,1.25,1.8,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:03.85,Main,,0,0,0,,{\pos(99,820)\fs41\fad(260,330)\blur0.38}信 号 抵 达 之 后
+Dialogue: 0,0:00:00.62,0:00:03.85,Main,,0,0,0,,{\pos(102,896)\fs24\fad(260,330)\blur0.38}非官方同人动画　含《星际拓荒》本篇与 DLC 剧透
+Dialogue: 0,0:00:22.66,0:00:24.94,Main,,0,0,0,,{\pos(109,879)\fs35\fad(260,330)\blur0.38}梦境
+Dialogue: 0,0:01:13.80,0:01:16.40,Main,,0,0,0,,{\pos(109,869)\fs34\fad(260,330)\blur0.38}太阳站　点火失败
+Dialogue: 0,0:01:16.88,0:01:19.75,Main,,0,0,0,,{\pos(109,869)\fs34\fad(260,330)\blur0.38}闯入者　冰核内部
+Dialogue: 0,0:01:20.56,0:01:23.65,Main,,0,0,0,,{\pos(109,869)\fs34\fad(260,330)\blur0.38}幽灵物质
+Dialogue: 0,0:01:24.10,0:01:26.72,Main,,0,0,0,,{\pos(109,869)\fs39\fad(260,330)\blur0.38}约二十八万年后
+Dialogue: 0,0:01:26.92,0:01:29.57,Main,,0,0,0,,{\pos(109,869)\fs34\fad(260,330)\blur0.38}太阳走到生命尽头
+Dialogue: 0,0:01:33.46,0:01:35.63,Main,,0,0,0,,{\pos(109,870)\fs31\fad(260,330)\blur0.38}第 9,318,052 次探测
+Dialogue: 0,0:01:36.72,0:01:38.92,Main,,0,0,0,,{\pos(109,870)\fs31\fad(260,330)\blur0.38}第 9,318,053 次探测
+Dialogue: 0,0:01:40.29,0:01:43.15,Main,,0,0,0,,{\pos(109,869)\fs36\fad(260,330)\blur0.38}第 9,318,054 次探测　发现目标
+Dialogue: 0,0:02:01.85,0:02:05.10,Main,,0,0,0,,{\pos(109,870)\fs37\fad(260,330)\blur0.38}若有人看见它呢？
+Dialogue: 0,0:02:10.02,0:02:12.82,Main,,0,0,0,,{\pos(109,870)\fs34\fad(260,330)\blur0.38}梦境
+Dialogue: 0,0:02:58.34,0:03:01.75,Main,,0,0,0,,{\pos(109,870)\fs34\fad(260,330)\blur0.38}深巨星　探测追踪模块
+Dialogue: 0,0:03:05.90,0:03:08.37,Main,,0,0,0,,{\pos(109,870)\fs34\fad(260,330)\blur0.38}灰烬双星　跃迁核心
+Dialogue: 0,0:03:40.15,0:03:42.64,Main,,0,0,0,,{\pos(109,870)\fs34\fad(260,330)\blur0.38}记忆里
+Dialogue: 0,0:04:28.79,0:04:32.34,Main,,0,0,0,,{\pos(120,747)\fs46\fad(260,330)\blur0.38}信号抵达之后
+Dialogue: 0,0:04:29.08,0:04:32.34,Main,,0,0,0,,{\pos(122,832)\fs27\fad(260,330)\blur0.38}Outer Wilds   /   Echoes of the Eye
+Dialogue: 0,0:04:32.65,0:04:36.31,Main,,0,0,0,,{\pos(119,692)\fs29\fad(260,330)\blur0.38}原作　 Mobius Digital
+Dialogue: 0,0:04:32.65,0:04:36.31,Main,,0,0,0,,{\pos(119,748)\fs29\fad(260,330)\blur0.38}音乐　 Andrew Prahlow
+Dialogue: 0,0:04:32.65,0:04:36.31,Main,,0,0,0,,{\pos(119,804)\fs29\fad(260,330)\blur0.38}翻奏　 MikoWorks   ·   youtube.com/@miko-works
+Dialogue: 0,0:04:36.63,0:04:39.55,Main,,0,0,0,,{\pos(119,743)\fs28\fad(260,330)\blur0.38}献给每一个向星空发出信号的人

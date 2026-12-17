@@ -1,0 +1,20 @@
+{
+  "id": "S17v01_1",
+  "shot": "S17",
+  "seed": 93197550,
+  "raw": "Runs/tela-20261216-061131-fl6sgyb5/shot-01-v01-s93197550.mp4",
+  "six": "Runs/tela-20261216-061131-fl6sgyb5/shot-01-v01-s93197550.jpg",
+  "run": "Runs/tela-20261216-061131-fl6sgyb5/run.json",
+  "request": 603.186,
+  "startup": 214.777,
+  "trim": 1.188,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 0.846,
+  "max_change": 2.041,
+  "frame_min": 45.595,
+  "pan95": 0.66
+}

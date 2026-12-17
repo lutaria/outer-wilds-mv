@@ -1,0 +1,20 @@
+{
+  "id": "S35v01_1",
+  "shot": "S35",
+  "seed": 93215550,
+  "raw": "Runs/tela-20261217-000633-luo2su62/shot-01-v01-s93215550.mp4",
+  "six": "Runs/tela-20261217-000633-luo2su62/shot-01-v01-s93215550.jpg",
+  "run": "Runs/tela-20261217-000633-luo2su62/run.json",
+  "request": 600.92,
+  "startup": 216.263,
+  "trim": 1.019,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.117,
+  "max_change": 3.013,
+  "frame_min": 39.793,
+  "pan95": 1.14
+}

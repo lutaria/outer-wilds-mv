@@ -1,0 +1,20 @@
+{
+  "id": "S80v01_1",
+  "shot": "S80",
+  "seed": 93260550,
+  "raw": "Runs/tela-20261217-145639-z6yd62d_/shot-01-v01-s93260550.mp4",
+  "six": "Runs/tela-20261217-145639-z6yd62d_/shot-01-v01-s93260550.jpg",
+  "run": "Runs/tela-20261217-145639-z6yd62d_/run.json",
+  "request": 606.069,
+  "startup": 216.903,
+  "trim": 1.381,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 6.218,
+  "max_change": 10.473,
+  "frame_min": 46.273,
+  "pan95": 1.48
+}

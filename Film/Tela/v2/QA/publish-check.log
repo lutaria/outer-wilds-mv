@@ -1,0 +1,55 @@
+2026-12-17T16:30:39,146720905+08:00
+{'batches': 89, 'selected': 80, 'takes': 174, 'shots': 80, 'bootstrap_s': 18876.885, 'generation_s': 95026.643, 'trim_s': 222.466, 'cached': 85, 'first_mean_s': 592.0413707865168, 'cached_mean_s': 498.05836470588235, 'warnings': []}
+2026-12-17T16:34:38,047191190+08:00
+identical decoded 24p reel S46 b6d00d44fe0d4aceca7c4d7039fa288de27ef16fb04ae93cb11153a5cb9a5c4d
+identical decoded 24p reel S59 d5b13f5a053fc218708ed69900d1e0944862cfaa69aa0a1bbd84923ea0a7f087
+identical decoded 24p reel S80 4ad1cdcfcca2287855c15b4cf2dbf662a4423bbb377154252ae72df7c5a25cb0
+After-the-Signal.mp4 delta range 0.0 frames 8400 dark [] dup 0 dup out of cadence [] flash [] abrupt [] 5 medians {'0': 1.8923, '1': 1.8812, '2': 0.0194, '3': 1.7754, '4': 1.8623}
+After-the-Signal-PCM.mov delta range 0.0 frames 8400 dark [] dup 0 dup out of cadence [] flash [] abrupt [] 5 medians {'0': 1.8923, '1': 1.8812, '2': 0.0194, '3': 1.7754, '4': 1.8623}
+decoded Output/After-the-Signal.mp4 13440000 13440000
+maximum absolute sample error 0 minimum correlation 0.9994871616363525
+decoded Output/After-the-Signal-PCM.mov 13440000 13440000
+maximum absolute sample error 0 minimum correlation 0.9999982118606567
+decoded Output/After-the-Signal.mp3 13440000 13440000
+maximum absolute sample error 0 minimum correlation 0.9999229907989502
+/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/QA/Frames-After-the-Signal 320 62
+2026-12-17T16:37:01,942343516+08:00
+Traceback (most recent call last):
+  File "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Scripts/playercheck.py", line 32, in <module>
+    if source.suffix=='.html' and pos in [0,158,237,271]:page.screenshot(path=str(W/'QA'/('local-player-%03d.png'%pos)),full_page=True)
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kurisu/miniconda3/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 20272, in screenshot
+    self._sync(
+  File "/home/kurisu/miniconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/home/kurisu/miniconda3/lib/python3.12/site-packages/playwright/_impl/page.py", line 1074, in screenshot
+    await _write_file(path, binary)
+  File "/home/kurisu/miniconda3/lib/python3.12/site-packages/playwright/_impl/page.py", line 1934, in _write_file
+    await asyncio.get_running_loop().run_in_executor(None, write)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kurisu/miniconda3/lib/python3.12/asyncio/base_events.py", line 858, in run_in_executor
+    executor = concurrent.futures.ThreadPoolExecutor(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kurisu/miniconda3/lib/python3.12/concurrent/futures/thread.py", line 153, in __init__
+    self._work_queue = queue.SimpleQueue()
+                       ^^^^^^^^^^^^^^^^^
+AttributeError: module 'queue' has no attribute 'SimpleQueue'
+2026-12-17T16:37:43,095635905+08:00
+played index.html spots wall 14.4
+played index.html full wall 280.1
+2026-12-17T16:42:14,983222119+08:00
+played After-the-Signal.mp3 full wall 280.3
+played After-the-Signal.mp4 full wall 280.1
+2026-12-17T16:46:30,289166596+08:00
+candidate playback logs 174
+{'file': 'Score-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 591, 'frames': 0, 'dropped': 0, 'first': 0, 'last': 280, 'wall': 280.379, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00821517, '85': 0.00091734, '158': 0.03726566, '237': 0.02524008, '257': 0.0327849, '271': 0.0168469, '277': 0.00026977}
+{'file': 'Mix-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 591, 'frames': 0, 'dropped': 0, 'first': 0, 'last': 280, 'wall': 280.44, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00684597, '85': 0.0014687, '158': 0.03555219, '237': 0.02183207, '257': 0.0264241, '271': 0.01329444, '277': 0.00133523}
+{'file': 'Motion-review-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 589, 'frames': 6720, 'dropped': 0, 'first': 0.006237, 'last': 280, 'wall': 280.368, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00746697, '85': 0.00252748, '158': 0.03075564, '237': 0.02241597, '257': 0.03415013, '271': 0.01488563, '277': 0.00127141}
+{'file': 'Motion-review-silent-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 588, 'frames': 6720, 'dropped': 0, 'first': 0.004142, 'last': 280, 'wall': 280.362, 'ended': True, 'gain': 0.22, 'muted': True, '0': 0, '85': 0, '158': 0, '237': 0, '257': 0, '271': 0, '277': 0}
+{'file': 'After-the-Signal-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 587, 'frames': 8400, 'dropped': 0, 'first': 0, 'last': 280, 'wall': 280.143, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00785004, '85': 0.0015368, '158': 0.03652833, '237': 0.02023301, '257': 0.03055124, '271': 0.00874114, '277': 0.00116186}
+{'file': 'index-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 592, 'frames': 8400, 'dropped': 0, 'first': 0, 'last': 280, 'wall': 280.13, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00585542, '85': 0.00146356, '158': 0.02959472, '237': 0.01908879, '257': 0.02925879, '271': 0.00857043, '277': 0.00111937}
+{'file': 'index-spots-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 56, 'frames': 774, 'dropped': 0, 'first': 0.2, 'last': 278.4, 'wall': 14.363, 'ended': False, 'gain': 0.22, 'muted': False, '0': 0.00792713, '85': 0.00160247, '158': 0.03835805, '237': 0.02151451, '257': 0.03346571, '271': 0.01137466, '277': 0.00135069}
+{'file': 'After-the-Signal.mp3-full-play.jsonl', 'device': 'local', 'version': '156.0.8078.4', 'samples': 589, 'frames': 0, 'dropped': 0, 'first': 0, 'last': 280, 'wall': 280.334, 'ended': True, 'gain': 0.22, 'muted': False, '0': 0.00696589, '85': 0.00138761, '158': 0.0318636, '237': 0.0275865, '257': 0.02294782, '271': 0.00678856, '277': 0.00134368}
+identical video SHA256=7e199775b23a2a76034b449d5423d25df60d65d00c3e0246187948c0d6fbcf80
+2026-12-17T16:46:33,370962044+08:00

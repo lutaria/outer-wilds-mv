@@ -1,0 +1,20 @@
+{
+  "id": "S30v02_2",
+  "shot": "S30",
+  "seed": 93210561,
+  "raw": "Runs/tela-20261216-224349-76nhpnro/shot-01-v02-s93210561.mp4",
+  "six": "Runs/tela-20261216-224349-76nhpnro/shot-01-v02-s93210561.jpg",
+  "run": "Runs/tela-20261216-224349-76nhpnro/run.json",
+  "request": 506.594,
+  "startup": 214.692,
+  "trim": 1.162,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.181,
+  "max_change": 1.848,
+  "frame_min": 32.354,
+  "pan95": 0.63
+}

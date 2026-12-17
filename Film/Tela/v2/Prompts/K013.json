@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: identity-preserve. Edit image 1 to show the next distinct moment of one continuous shot. Preserve camera side, sets, wardrobe, identities, and count. Replace the previous pose and motion state as specified, do not return the unchanged image. Reference 1 — exact edit target, advance this existing shot. Reference 2 — full twin-antler resident identity and mantle only, long feathered owl neck and digitigrade legs, both antlers intact. Setting: An unreal luminous emerald echo of the original lake with the untouched trees and familiar ringed planet, sylvan cabins and thin mint haze, two antlered silhouettes each carrying a green lamp. Depict this precise instant: the nearer figure lets one hand fall, cloak swinging as both walk toward a distant raft, shore rippling. Cinematography: follow over lamps at walking speed, cool halo from upper right.",
+  "referenced_image_paths": [
+    "Keyframes/K012.png",
+    "../../../Reference/Tela/Resident.png"
+  ],
+  "transparent_background": false
+}

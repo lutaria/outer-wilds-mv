@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K030.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K031.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.7500 s and second at 4.2500 s of this five-second shot. Huge ancient Nomai Vessel exterior, ivory triangular hull, swept golden ribs, split fork nose with amber Y bridge window, large circular port engine. Dense dimensional white fog and immense thorny black roots. Start: Vessel emerges bow first rightward, engine alive, a huge forked thorn touches underside of left hull below the Y window. Move in depth to: thorn wedged through deep V shaped wound below window on port side, dust and torn brass strips flying, engine lights go dark. Camera and light: track hull to right, abrupt inertia at impact, blue rim from above. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Follow through into a natural settling breath in the handle, with subtle movement to the last frame. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93196550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93196550,
+      "file": "shot-01-v01-s93196550.mp4",
+      "sheet": "shot-01-v01-s93196550.jpg",
+      "request_s": 607.884,
+      "trim_s": 1.374,
+      "exact5_s": 609.258,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98992.010229,
+        "dit_ms": 380884.6796875,
+        "encode_ms": 88671.15466,
+        "io_ms": 1559.78657,
+        "wall_ms": 607791.406069
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93196551,
+      "file": "shot-01-v02-s93196551.mp4",
+      "sheet": "shot-01-v02-s93196551.jpg",
+      "request_s": 508.38,
+      "trim_s": 1.398,
+      "exact5_s": 509.778,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 99478.035723,
+        "dit_ms": 375130.2890625,
+        "encode_ms": 13.518582,
+        "io_ms": 1498.963442,
+        "wall_ms": 508304.793462
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-w055rt3i.host.csv",
+  "startup_s": 216.961,
+  "total_s": 1338.439
+}

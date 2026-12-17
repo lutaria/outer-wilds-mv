@@ -1,0 +1,20 @@
+{
+  "id": "S60v01_1",
+  "shot": "S60",
+  "seed": 93240550,
+  "raw": "Runs/tela-20261217-075551-58rsasge/shot-01-v01-s93240550.mp4",
+  "six": "Runs/tela-20261217-075551-58rsasge/shot-01-v01-s93240550.jpg",
+  "run": "Runs/tela-20261217-075551-58rsasge/run.json",
+  "request": 577.072,
+  "startup": 207.107,
+  "trim": 1.155,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.956,
+  "max_change": 12.749,
+  "frame_min": 32.195,
+  "pan95": 3.4
+}

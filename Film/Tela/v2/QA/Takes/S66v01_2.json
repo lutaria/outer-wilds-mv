@@ -1,0 +1,20 @@
+{
+  "id": "S66v01_2",
+  "shot": "S66",
+  "seed": 93246551,
+  "raw": "Runs/tela-20261217-095954-0nyfdinb/shot-01-v02-s93246551.mp4",
+  "six": "Runs/tela-20261217-095954-0nyfdinb/shot-01-v02-s93246551.jpg",
+  "run": "Runs/tela-20261217-095954-0nyfdinb/run.json",
+  "request": 493.694,
+  "startup": 209.116,
+  "trim": 1.374,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 6.052,
+  "max_change": 8.073,
+  "frame_min": 26.991,
+  "pan95": 2.07
+}

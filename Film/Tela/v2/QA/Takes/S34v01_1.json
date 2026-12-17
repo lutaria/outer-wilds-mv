@@ -1,0 +1,20 @@
+{
+  "id": "S34v01_1",
+  "shot": "S34",
+  "seed": 93214550,
+  "raw": "Runs/tela-20261216-234554-mfmovlz_/shot-01-v01-s93214550.mp4",
+  "six": "Runs/tela-20261216-234554-mfmovlz_/shot-01-v01-s93214550.jpg",
+  "run": "Runs/tela-20261216-234554-mfmovlz_/run.json",
+  "request": 601.716,
+  "startup": 217.468,
+  "trim": 1.452,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 6.677,
+  "max_change": 12.06,
+  "frame_min": 39.778,
+  "pan95": 5.27
+}

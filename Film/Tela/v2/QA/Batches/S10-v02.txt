@@ -1,0 +1,19 @@
+2026-12-16T03:22:48.040404+08:00 ["python3", "/home/kurisu/.codex/skills/tela-video/scripts/render.py", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K018.png", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K019.png", "--prompt-file", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K018-K019.txt", "--out", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs", "--count", "1", "--seed", "93190560"]
+WSL job tv-qv14rme9. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-qv14rme9.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.0797, 9.5426, 9.391]
+Launched tela-bench-tv-qv14rme9.service at 2026-12-15T19:22:55.6124612Z
+sfumato tela 0.5.20 (abi v5), ready in 216.352 s
+Rendering shot-01-v01-s93190560.mp4
+Paused benchmark for headroom before DiT 2026-12-15T19:26:56.9617804Z
+Resumed benchmark 2026-12-15T19:26:59.2215392Z total pause seconds 2.26
+Paused benchmark for headroom before DiT 2026-12-15T19:26:59.7833406Z
+Resumed benchmark 2026-12-15T19:27:15.1258040Z total pause seconds 17.602
+Paused benchmark for headroom before DiT 2026-12-15T19:27:15.6854016Z
+Resumed benchmark 2026-12-15T19:27:16.2474242Z total pause seconds 18.164
+Paused benchmark for headroom before DiT 2026-12-15T19:27:16.8390466Z
+Resumed benchmark 2026-12-15T19:27:59.4551081Z total pause seconds 60.78
+Decoder memory allowance enabled
+Verified shot-01-v01-s93190560.mp4 in 558.18 s, cache_hit=False
+Minimum host free GiB [9.9333, 3.6922, 9.3894]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261216-033452-lzvzaed9

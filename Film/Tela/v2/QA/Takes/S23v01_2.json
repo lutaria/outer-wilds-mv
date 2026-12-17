@@ -1,0 +1,20 @@
+{
+  "id": "S23v01_2",
+  "shot": "S23",
+  "seed": 93203551,
+  "raw": "Runs/tela-20261216-091637-xzn7alzu/shot-01-v02-s93203551.mp4",
+  "six": "Runs/tela-20261216-091637-xzn7alzu/shot-01-v02-s93203551.jpg",
+  "run": "Runs/tela-20261216-091637-xzn7alzu/run.json",
+  "request": 511.657,
+  "startup": 217.853,
+  "trim": 1.302,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 0.729,
+  "max_change": 1.158,
+  "frame_min": 29.364,
+  "pan95": 0.31
+}

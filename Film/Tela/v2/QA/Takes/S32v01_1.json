@@ -1,0 +1,20 @@
+{
+  "id": "S32v01_1",
+  "shot": "S32",
+  "seed": 93212550,
+  "raw": "Runs/tela-20261216-230438-dnp6dwtb/shot-01-v01-s93212550.mp4",
+  "six": "Runs/tela-20261216-230438-dnp6dwtb/shot-01-v01-s93212550.jpg",
+  "run": "Runs/tela-20261216-230438-dnp6dwtb/run.json",
+  "request": 604.577,
+  "startup": 215.372,
+  "trim": 1.328,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.967,
+  "max_change": 4.085,
+  "frame_min": 49.295,
+  "pan95": 1.06
+}

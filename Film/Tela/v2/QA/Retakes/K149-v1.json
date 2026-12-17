@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (ember), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — star distribution and orientation only. Setting: Cosmic scale empty midnight sky strewn with warm scattering grains, single pearl centered at confluence of mint, purple and amber tendrils. Depict this precise instant: point glows and contracts a delicate filament shell, tiny last embers falling in. Cinematography: back away as the newborn wave expands, radiant center. No musicians, no trees at this scale. One golden point and tiny grains of gold, green and indigo streaming into a bead of light, sky filling frame.",
+  "referenced_image_paths": [
+    "Keyframes/K148.png",
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

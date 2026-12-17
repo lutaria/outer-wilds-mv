@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (sleep), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — Hatchling in patched ochre space suit, thick cream and black gloves, reflective opaque convex gold visor, two black ribbed hoses, no face visible. If camp musicians use suit materials only, individual variations as specified. Setting: Warm visor of suited visitor in the same lodge of green flame with deserted seats. Reflected in the green haze is the pointed triangular arch deep below. Depict this precise instant: white mitten settles on a dark artifact bearing a tiny green flame, shoulders forward kneeling at fire. Cinematography: push close along sightline into flame, turquoise from below.",
+  "referenced_image_paths": [
+    "Keyframes/K011.png",
+    "../../../Reference/Tela/HatchlingSuit.png"
+  ],
+  "transparent_background": false
+}

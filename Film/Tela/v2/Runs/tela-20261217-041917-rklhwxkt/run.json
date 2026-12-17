@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K094.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K095.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.7500 s and second at 4.2500 s of this five-second shot. The prisoner alone has a short broken antler on viewer left when frontal, full antler screen right, pale eyes, delicate brow plumes, red mantle. Return to the very same broken-antler face in tight vault, lantern securely supported by lap and one hand. Luminous watery eyes, subtle small feather beak. Shadow of tiny projection stars. Start: breath caught, free hand reaching to chest, neck high in astonishment and eyes bright, shoulders taut. Move in depth to: shoulders collapse with a shuddering exhale, head bows to lantern, eyes squeezed closed, brow feathers fold and long free fingers press over heart, mantle falls after body. Long exhalation, breath breaks into a tiny tremor then resolves. Feathers trail the movement. Camera and light: give room by slight dolly back, saturated gold falling to cool teal. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Follow through into a natural settling breath in the handle, with subtle movement to the last frame. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93229550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93229550,
+      "file": "shot-01-v01-s93229550.mp4",
+      "sheet": "shot-01-v01-s93229550.jpg",
+      "request_s": 562.694,
+      "trim_s": 1.057,
+      "exact5_s": 563.751,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 89076.739389,
+        "dit_ms": 384094.953125,
+        "encode_ms": 81617.208485,
+        "io_ms": 1034.014155,
+        "wall_ms": 562627.52119
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93229551,
+      "file": "shot-01-v02-s93229551.mp4",
+      "sheet": "shot-01-v02-s93229551.jpg",
+      "request_s": 469.218,
+      "trim_s": 1.036,
+      "exact5_s": 470.255,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 91597.59848,
+        "dit_ms": 374167.34375,
+        "encode_ms": 12.662577,
+        "io_ms": 1035.351227,
+        "wall_ms": 469085.760861
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-71a33te0.host.csv",
+  "startup_s": 199.833,
+  "total_s": 1235.72
+}

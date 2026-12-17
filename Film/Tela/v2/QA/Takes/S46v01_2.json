@@ -1,0 +1,20 @@
+{
+  "id": "S46v01_2",
+  "shot": "S46",
+  "seed": 93226551,
+  "raw": "Runs/tela-20261215-181025-02ppu6j6/shot-01-v02-s93226551.mp4",
+  "six": "Runs/tela-20261215-181025-02ppu6j6/shot-01-v02-s93226551.jpg",
+  "run": "Runs/tela-20261215-181025-02ppu6j6/run.json",
+  "request": 503.062,
+  "startup": 213.776,
+  "trim": 1.304,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.672,
+  "max_change": 3.182,
+  "frame_min": 20.439,
+  "pan95": 1.18
+}

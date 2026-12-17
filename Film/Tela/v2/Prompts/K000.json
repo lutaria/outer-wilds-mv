@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Reference Image 1 gives ONLY the proportions, full twin antlers, narrow feathered owl head on an extraordinarily long neck and embroidered triangular red mantle of the standing alien. Image 2 is a sky orientation reference. Wide establishing shot. On a moon, misty spruce valley and still lake under a vast apricot ringed planet reflected in water. On left third a tall twin-antler resident at a wooden telescope facing right, above right tree line a tiny violet branching iris with three trailing mint beads. One long-fingered hand balances the telescope, head bent, first glint in the glass, calm mirror water. Low at water level looking across dark foreground needles, turquoise rim light from sky right.",
+  "referenced_image_paths": [
+    "../../../Reference/Tela/Resident.png",
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

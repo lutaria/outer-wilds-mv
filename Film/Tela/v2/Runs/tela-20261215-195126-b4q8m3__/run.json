@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K138.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K139.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.5000 s and second at 4.5000 s of this five-second shot. The prisoner alone has a short broken antler on viewer left when frontal, full antler screen right, pale eyes, delicate brow plumes, red mantle. First-person wide view across fire in memory. Exactly seven separate seated players in one open horseshoe around small orange flames. Left to right red-helmet drummer, big yellow-helmet banjo, blue green-suited flute, blue orange-suited harmonica, old blue whistler, gold-mask Solanum playing stone keys, one broken-antler Prisoner bowing upright strings at right. Space between players. Midnight pine clearing, teal lantern, warm fire, stars. Start: all seven already playing, the bow moving inward, drum hand high, seated silhouettes well separated. Move in depth to: bow goes outward, hand meets drum, heads glance toward each other, sparks start to spiral between seated musicians. Play in time at 85.52 BPM. Attacks within this take at 0.85s, 1.55s, 2.25s, 2.95s, 3.65s, 4.35s. Hands contact their own instruments. Independent phrasing, relaxed fingers and breathing, brush strings on each bow reversal. Camera and light: very slow backward drift from center of circle at human eye height. Warm firelight bounces off every instrument. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Follow through into a natural settling breath in the handle, with subtle movement to the last frame. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93251550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93251550,
+      "file": "shot-01-v01-s93251550.mp4",
+      "sheet": "shot-01-v01-s93251550.jpg",
+      "request_s": 600.697,
+      "trim_s": 1.411,
+      "exact5_s": 602.107,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 96570.803842,
+        "dit_ms": 379234.8828125,
+        "encode_ms": 88595.56556,
+        "io_ms": 1345.285999,
+        "wall_ms": 600575.585275
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93251551,
+      "file": "shot-01-v02-s93251551.mp4",
+      "sheet": "shot-01-v02-s93251551.jpg",
+      "request_s": 503.228,
+      "trim_s": 1.363,
+      "exact5_s": 504.591,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 99979.408196,
+        "dit_ms": 372599.5234375,
+        "encode_ms": 12.956792,
+        "io_ms": 1243.4374,
+        "wall_ms": 503131.893556
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-4bi8o_ca.host.csv",
+  "startup_s": 214.975,
+  "total_s": 1324.25
+}

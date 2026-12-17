@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K145-S74-f111.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K146.png"
+  ],
+  "prompts": [
+    "One uninterrupted wide landscape retreat through a forest in a handcrafted low-poly 3D animated film. Start EXACTLY as wide as <Picture 1> at 0.00 s, already moving gently backwards. Remain distant. Fire fixed on the lower center axis. In the first frame both framing trees and all seven tiny seated players already fit entirely on screen. Pull away further, rising smoothly through the hanging pine boughs. Keep the entire row of seven seated musicians playing softly at 85.52 bpm, same scale relative to the fire and no changes to their silhouettes. Orange sparks spiral far upwards, join blue stars in the diagonal sky. By 4.25 seconds they are distant specks below the enormous sky matching <Picture 2>. Keep retreating through 5 seconds. No forward movement, no portraits or individual close-ups, no second scene, no words, music or dialogue.\n"
+  ],
+  "seed": 93255560,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93255560,
+      "file": "shot-01-v01-s93255560.mp4",
+      "sheet": "shot-01-v01-s93255560.jpg",
+      "request_s": 601.525,
+      "trim_s": 1.36,
+      "exact5_s": 602.884,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 96738.829025,
+        "dit_ms": 379408.6328125,
+        "encode_ms": 88186.577089,
+        "io_ms": 1377.731232,
+        "wall_ms": 601411.091641
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93255561,
+      "file": "shot-01-v02-s93255561.mp4",
+      "sheet": "shot-01-v02-s93255561.jpg",
+      "request_s": 506.894,
+      "trim_s": 1.37,
+      "exact5_s": 508.265,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 97926.303579,
+        "dit_ms": 376882.3359375,
+        "encode_ms": 7.820686,
+        "io_ms": 1299.357851,
+        "wall_ms": 506818.264755
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-26ds8ri4.host.csv",
+  "startup_s": 215.994,
+  "total_s": 1329.595
+}

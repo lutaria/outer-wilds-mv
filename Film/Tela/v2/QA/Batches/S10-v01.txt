@@ -1,0 +1,6 @@
+2026-12-16T03:00:49.465004+08:00 ["python3", "/home/kurisu/.codex/skills/tela-video/scripts/render.py", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K018.png", "--ref", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K019.png", "--prompt-file", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K018-K019.txt", "--out", "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs", "--count", "2", "--seed", "93190550"]
+WSL job tv-lbt387i7. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-lbt387i7.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.399, 10.0396, 9.3937]
+Launched tela-bench-tv-lbt387i7.service at 2026-12-15T19:00:57.3927170Z
+sfumato tela 0.5.20 (abi v5), ready in 214.651 s
+Rendering shot-01-v01-s93190550.mp4

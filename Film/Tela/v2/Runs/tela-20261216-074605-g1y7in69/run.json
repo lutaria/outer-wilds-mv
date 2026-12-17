@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K034.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K035.png"
+  ],
+  "prompts": [
+    "One continuous wide low-poly 3D shot. <Picture 1> is the first instant at 0.875 s. <Picture 2> is the later moment during reentry at 4.125 s. Fixed camera, two planets stationary. Two tiny capsules already diverging steadily. On the LEFT the silver cone falls diagonally DOWN LEFT into the bright blue fissure of the enormous foreground fractured world trailing ice blue smoke. On the RIGHT the other cone falls DOWN RIGHT into the distant amber planet's canyon, a tiny flare on arrival. Maintain the increasing distance. The two contrails form an upside down V between worlds, thinning and dissolving from the top as each capsule disappears into its own atmosphere. Keep the sun fixed at upper left. No passing, crossing, reversal, additional craft, captions, edits, music or transition.\n"
+  ],
+  "seed": 93198560,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93198560,
+      "file": "shot-01-v01-s93198560.mp4",
+      "sheet": "shot-01-v01-s93198560.jpg",
+      "request_s": 606.035,
+      "trim_s": 1.158,
+      "exact5_s": 607.194,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 97347.360348,
+        "dit_ms": 381029.6796875,
+        "encode_ms": 89535.368697,
+        "io_ms": 953.639475,
+        "wall_ms": 605917.540808
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93198561,
+      "file": "shot-01-v02-s93198561.mp4",
+      "sheet": "shot-01-v02-s93198561.jpg",
+      "request_s": 509.927,
+      "trim_s": 1.064,
+      "exact5_s": 510.991,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98871.000618,
+        "dit_ms": 377465.6171875,
+        "encode_ms": 12.080031,
+        "io_ms": 1094.505389,
+        "wall_ms": 509815.177158
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-49cje487.host.csv",
+  "startup_s": 217.512,
+  "total_s": 1337.893
+}

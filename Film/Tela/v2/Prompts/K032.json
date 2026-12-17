@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Surgical correction of reference 1 to depict the departure of THREE escape pods. Erase the two smaller white cones flying over the ship on the LEFT and their trails. Keep only the two largest striped white cones with blue jets leaving the ship on upper right. Keep ONE cone in the lower near hatch just below the upper deck. Final total TWO in the sky and ONE below. Keep the same ship and background with the same framing, damage, dark engine, amber Y lamp, thorn and colors. No other flying objects.",
+  "referenced_image_paths": [
+    "QA/Retakes/K032-v1.png"
+  ],
+  "transparent_background": false
+}

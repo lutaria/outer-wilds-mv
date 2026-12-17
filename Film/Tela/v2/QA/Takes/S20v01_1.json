@@ -1,0 +1,20 @@
+{
+  "id": "S20v01_1",
+  "shot": "S20",
+  "seed": 93200550,
+  "raw": "Runs/tela-20261216-080757-y5aear0r/shot-01-v01-s93200550.mp4",
+  "six": "Runs/tela-20261216-080757-y5aear0r/shot-01-v01-s93200550.jpg",
+  "run": "Runs/tela-20261216-080757-y5aear0r/run.json",
+  "request": 611.611,
+  "startup": 217.771,
+  "trim": 1.391,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.43,
+  "max_change": 3.425,
+  "frame_min": 64.047,
+  "pan95": 0.51
+}

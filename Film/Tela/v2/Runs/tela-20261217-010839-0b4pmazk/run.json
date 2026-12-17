@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K073.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K074.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.3750 s and second at 4.6250 s of this five-second shot. Staff planted screen right in her own left hand; three diamond eyepieces. Visitor keeps opaque gold visor. Low wide view of the two on the ash moon beneath a huge silent violet vortex behind pillars. Keep Solanum right and visitor left, same staff. Start: Hatchling has drawn tablet against padded chest with both hands and begins to look up as Solanum finishes the open palm gesture. Move in depth to: palm relaxes, both gazes high, robe and air hose drift in breeze, a quiet beat of waiting. Camera and light: rise above a foreground rock and ease to rest toward sky, cold rim above. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Follow through into a natural settling breath in the handle, with subtle movement to the last frame. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93218550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93218550,
+      "file": "shot-01-v01-s93218550.mp4",
+      "sheet": "shot-01-v01-s93218550.jpg",
+      "request_s": 604.787,
+      "trim_s": 1.225,
+      "exact5_s": 606.012,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 97210.332556,
+        "dit_ms": 380740.7734375,
+        "encode_ms": 87807.568383,
+        "io_ms": 1201.846332,
+        "wall_ms": 604694.589742
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93218551,
+      "file": "shot-01-v02-s93218551.mp4",
+      "sheet": "shot-01-v02-s93218551.jpg",
+      "request_s": 508.648,
+      "trim_s": 1.288,
+      "exact5_s": 509.935,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98150.785399,
+        "dit_ms": 376770.7734375,
+        "encode_ms": 14.544079,
+        "io_ms": 1178.423326,
+        "wall_ms": 508514.937859
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-uwbpq3ax.host.csv",
+  "startup_s": 215.761,
+  "total_s": 1334.081
+}

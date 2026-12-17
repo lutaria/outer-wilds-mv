@@ -1,0 +1,401 @@
+{
+  "file": "Output/out-wilds-mv-v1.mp4",
+  "sha256": "03cc0ed69074115210d323b0d44e337d8f267093c52cfa6d056bd930ea6be3da",
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 41,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/30000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 5100000,
+        "duration": "170.000000",
+        "bit_rate": "15783989",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "5100",
+        "extradata_size": 51,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc60.31.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 8160000,
+        "duration": "170.000000",
+        "bit_rate": "260111",
+        "nb_frames": "7970",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "Output/out-wilds-mv-v1.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "170.000000",
+      "size": "341126124",
+      "bit_rate": "16052994",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "信号抵达之后",
+        "artist": "非官方同人作品 · MikoWorks / Andrew Prahlow",
+        "encoder": "Lavf60.16.100",
+        "comment": "Outer Wilds and Echoes of the Eye by Mobius Digital | Spoilers | Covers by youtube.com/@miko-works | Non-commercial"
+      }
+    }
+  },
+  "video": {
+    "decoded": 5100,
+    "max_time_error_ms": 0.0003333333467026023,
+    "min_delta": 0.03333299999999895,
+    "max_delta": 0.033334000000024844,
+    "expected_repeat": 1010,
+    "unexpected_near": [
+      2041,
+      2042,
+      3151
+    ],
+    "unexpected_exact": [],
+    "black_frames": [],
+    "bright_area": [],
+    "fast_motion": [
+      1275,
+      4145,
+      4147,
+      4160,
+      4163
+    ],
+    "light_changes": [
+      1273,
+      1275,
+      5073
+    ],
+    "min_luma": 5.328,
+    "max_luma": 145.824
+  },
+  "audio": {
+    "samples": 8160256,
+    "channels": [
+      {
+        "peak_dBFS": -2.156,
+        "rms_dBFS": -20.348,
+        "dc": -3e-07,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -2.142,
+        "rms_dBFS": -20.087,
+        "dc": 8e-07,
+        "clips": 0
+      }
+    ],
+    "start_200ms": [
+      {
+        "peak_dBFS": -44.825,
+        "rms_dBFS": -60.229,
+        "dc": -5.1e-06,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -46.566,
+        "rms_dBFS": -60.433,
+        "dc": -1.8e-06,
+        "clips": 0
+      }
+    ],
+    "last_200ms": [
+      {
+        "peak_dBFS": -46.938,
+        "rms_dBFS": -58.991,
+        "dc": -9e-06,
+        "clips": 0
+      },
+      {
+        "peak_dBFS": -49.28,
+        "rms_dBFS": -64.281,
+        "dc": -9.7e-06,
+        "clips": 0
+      }
+    ],
+    "windows": {
+      "0-3": [
+        {
+          "peak_dBFS": -17.283,
+          "rms_dBFS": -29.108,
+          "dc": 6.3e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -15.227,
+          "rms_dBFS": -27.004,
+          "dc": 4.1e-06,
+          "clips": 0
+        }
+      ],
+      "26-29": [
+        {
+          "peak_dBFS": -9.038,
+          "rms_dBFS": -21.996,
+          "dc": 7.7e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -9.635,
+          "rms_dBFS": -22.242,
+          "dc": 4.5e-06,
+          "clips": 0
+        }
+      ],
+      "38-42": [
+        {
+          "peak_dBFS": -9.38,
+          "rms_dBFS": -22.124,
+          "dc": 8.8e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -9.184,
+          "rms_dBFS": -22.521,
+          "dc": -1.76e-05,
+          "clips": 0
+        }
+      ],
+      "65.9-68.4": [
+        {
+          "peak_dBFS": -19.805,
+          "rms_dBFS": -43.682,
+          "dc": 2.7e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -15.305,
+          "rms_dBFS": -40.819,
+          "dc": 2.6e-06,
+          "clips": 0
+        }
+      ],
+      "82-87": [
+        {
+          "peak_dBFS": -4.132,
+          "rms_dBFS": -18.987,
+          "dc": -4.38e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -3.612,
+          "rms_dBFS": -19.765,
+          "dc": -2.22e-05,
+          "clips": 0
+        }
+      ],
+      "107-114": [
+        {
+          "peak_dBFS": -2.156,
+          "rms_dBFS": -16.103,
+          "dc": 2.09e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -2.149,
+          "rms_dBFS": -15.148,
+          "dc": 1.75e-05,
+          "clips": 0
+        }
+      ],
+      "140.7-144.2": [
+        {
+          "peak_dBFS": -10.224,
+          "rms_dBFS": -24.924,
+          "dc": -6.5e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -8.561,
+          "rms_dBFS": -23.957,
+          "dc": -3.27e-05,
+          "clips": 0
+        }
+      ],
+      "153-160": [
+        {
+          "peak_dBFS": -2.213,
+          "rms_dBFS": -15.831,
+          "dc": -1.91e-05,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -2.142,
+          "rms_dBFS": -16.156,
+          "dc": -2.16e-05,
+          "clips": 0
+        }
+      ],
+      "165-169": [
+        {
+          "peak_dBFS": -23.731,
+          "rms_dBFS": -38.108,
+          "dc": -8.7e-06,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -22.48,
+          "rms_dBFS": -38.638,
+          "dc": -6.5e-06,
+          "clips": 0
+        }
+      ],
+      "169.97-170": [
+        {
+          "peak_dBFS": -87.718,
+          "rms_dBFS": -98.653,
+          "dc": 1e-07,
+          "clips": 0
+        },
+        {
+          "peak_dBFS": -92.858,
+          "rms_dBFS": -105.227,
+          "dc": 6e-07,
+          "clips": 0
+        }
+      ]
+    },
+    "ebu": {
+      "LUFS": -17.4,
+      "LU_range": 11.7,
+      "dBTP": -2.1
+    },
+    "offsets": [
+      {
+        "at": 1,
+        "offset_samples": 0,
+        "corr": 0.9999876
+      },
+      {
+        "at": 43,
+        "offset_samples": 0,
+        "corr": 0.9999958
+      },
+      {
+        "at": 85,
+        "offset_samples": 0,
+        "corr": 0.999997
+      },
+      {
+        "at": 111,
+        "offset_samples": 0,
+        "corr": 0.9999969
+      },
+      {
+        "at": 156,
+        "offset_samples": 0,
+        "corr": 0.9997338
+      },
+      {
+        "at": 166,
+        "offset_samples": 0,
+        "corr": 0.9999706
+      }
+    ]
+  },
+  "elapsed": 43.586133760007215
+}

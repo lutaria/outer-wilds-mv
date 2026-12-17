@@ -1,0 +1,29 @@
+START S59-v01 2026-12-15T19:09:06.264799+08:00
+WSL job tv-q2wso3h_. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-q2wso3h_.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.4581, 9.8815, 9.5349]
+Launched tela-bench-tv-q2wso3h_.service at 2026-12-15T11:09:11.5911712Z
+sfumato tela 0.5.20 (abi v5), ready in 215.035 s
+Rendering shot-01-v01-s93239550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93239550.mp4 in 600.99 s, cache_hit=False
+Rendering shot-01-v02-s93239551.mp4
+Verified shot-01-v02-s93239551.mp4 in 505.87 s, cache_hit=True
+Minimum host free GiB [10.7973, 4.3852, 9.5333]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-192944-yde6y_af
+2026-12-15T19:29:45+08:00 S59 verified batch complete
+2026-12-15T19:29:50+08:00 S71 Waiting for headroom {'ram': 11.9685, 'commit': 7.1729, 'volume': 9.5335, 'blender': 0.0, 'tela': 0, 'e_free': 293.97}
+START S71-v01 2026-12-15T19:30:46.619940+08:00
+WSL job tv-4bi8o_ca. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-4bi8o_ca.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.6104, 9.9234, 9.5335]
+Launched tela-bench-tv-4bi8o_ca.service at 2026-12-15T11:30:52.9035786Z
+sfumato tela 0.5.20 (abi v5), ready in 214.975 s
+Rendering shot-01-v01-s93251550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93251550.mp4 in 602.11 s, cache_hit=False
+Rendering shot-01-v02-s93251551.mp4
+Verified shot-01-v02-s93251551.mp4 in 504.59 s, cache_hit=True
+Minimum host free GiB [10.6581, 4.3592, 9.5319]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-195126-b4q8m3__
+2026-12-15T19:51:27+08:00 S71 verified batch complete

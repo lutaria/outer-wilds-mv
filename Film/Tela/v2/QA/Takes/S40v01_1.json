@@ -1,0 +1,20 @@
+{
+  "id": "S40v01_1",
+  "shot": "S40",
+  "seed": 93220550,
+  "raw": "Runs/tela-20261217-014955-vpfiyvg8/shot-01-v01-s93220550.mp4",
+  "six": "Runs/tela-20261217-014955-vpfiyvg8/shot-01-v01-s93220550.jpg",
+  "run": "Runs/tela-20261217-014955-vpfiyvg8/run.json",
+  "request": 591.997,
+  "startup": 215.663,
+  "trim": 1.157,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.135,
+  "max_change": 2.583,
+  "frame_min": 22.772,
+  "pan95": 1.42
+}

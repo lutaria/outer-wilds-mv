@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K054.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K055.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.8750 s and second at 4.1250 s of this five-second shot. Same black spherical chamber now ancient and empty with twin-planet orrery. Brass handles of hourglass core locked on axis, peripheral masks and gold rails. Start: dust shakes as blue light pours down through ancient stone louvers. Move in depth to: rings spin up, pairs of mask eyes ignite gold toward the lens, spiraling light flows backward through glass hourglass. Camera and light: move forward on old workshop axis, violet from core. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Follow through into a natural settling breath in the handle, with subtle movement to the last frame. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93208550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93208550,
+      "file": "shot-01-v01-s93208550.mp4",
+      "sheet": "shot-01-v01-s93208550.jpg",
+      "request_s": 608.522,
+      "trim_s": 1.289,
+      "exact5_s": 609.812,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 98086.254664,
+        "dit_ms": 381381.734375,
+        "encode_ms": 89924.084648,
+        "io_ms": 1399.652755,
+        "wall_ms": 608440.315752
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93208551,
+      "file": "shot-01-v02-s93208551.mp4",
+      "sheet": "shot-01-v02-s93208551.jpg",
+      "request_s": 509.233,
+      "trim_s": 1.401,
+      "exact5_s": 510.634,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98544.560264,
+        "dit_ms": 376877.5,
+        "encode_ms": 14.570346,
+        "io_ms": 1314.8908,
+        "wall_ms": 509102.218042
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-20ljbto2.host.csv",
+  "startup_s": 217.369,
+  "total_s": 1340.194
+}

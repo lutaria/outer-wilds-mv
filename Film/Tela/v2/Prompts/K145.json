@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: identity-preserve. Same seven musicians in a single wide shot with campfire beneath them in the foreground, preserve ALL seven positions, faces, hands, proportions, outfits, universe and instruments. Show a new moment in this same musical performance. Only subtle natural motions: the bowing arm has extended, the drum hand goes down, the banjo player's head bobs, the flutist lifts the flute a tiny bit, the whistler turns and the piano player's arms lean right. Every figure is still seated and engaged with their instrument. Fire sends up a new stream of sparks. Retreat slightly from the ensemble revealing more shadow of pines either side, sky and stars above.",
+  "referenced_image_paths": [
+    "Keyframes/K144.png"
+  ],
+  "transparent_background": false
+}

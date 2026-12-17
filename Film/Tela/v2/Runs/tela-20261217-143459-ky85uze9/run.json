@@ -1,0 +1,136 @@
+{
+  "version": "sfumato tela 0.5.20 (abi v5)",
+  "backend": "wsl-linux",
+  "executable": "/mnt/e/H3-Local/Tela-WSL/bin/tela",
+  "flags": [
+    "--checkpoint",
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors",
+    "--quant",
+    "dit=int8",
+    "--quant",
+    "text=w4a8",
+    "--quant",
+    "vae-video-enc=int8",
+    "--quant",
+    "vae-video-dec=int8",
+    "--lora",
+    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors:1.0:fold",
+    "--sampler",
+    "res_multistep",
+    "--steps",
+    "4",
+    "--shift",
+    "12/3",
+    "--audio",
+    "generate",
+    "--step-cache",
+    "off",
+    "--ref-cache",
+    "off",
+    "--ram-budget",
+    "3gb",
+    "--crf",
+    "16",
+    "--pix-fmt",
+    "yuv420p",
+    "--vram-budget",
+    "3gb",
+    "--cuda-graph",
+    "off",
+    "--encode-cache",
+    "on",
+    "--spark",
+    "on"
+  ],
+  "inputs": [
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K153.png",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K154.png"
+  ],
+  "prompts": [
+    "<Picture 1> and <Picture 2> are successive states of one continuous low-poly cinematic 3D performance. Pass the first pose at 0.5000 s and second at 4.5000 s of this five-second shot. A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits. Start: distant first sun just touches serrated horizon, faint ripples on water. Move in depth to: gold rays reach shore and run across pine tops, one crimson firefly drifts into view and settles above the lake. Camera and light: very slow approach to water at original lake angle, bright from right. Maintain coherent geometry and count. Gaze leads motion, shift weight before contact, fabric follows, light reflects physically. Maintain speed through the second pose and continue until the end. No cuts, morph, montage, text, new figures, dialogue or music.\n"
+  ],
+  "seed": 93259550,
+  "count": 2,
+  "join": false,
+  "size": "832x480",
+  "frames": 124,
+  "cfg": 1,
+  "service": "batch",
+  "clips": [
+    {
+      "shot": 1,
+      "seed": 93259550,
+      "file": "shot-01-v01-s93259550.mp4",
+      "sheet": "shot-01-v01-s93259550.jpg",
+      "request_s": 605.322,
+      "trim_s": 1.464,
+      "exact5_s": 606.786,
+      "metrics": {
+        "cache_hit": false,
+        "decode_ms": 97279.374832,
+        "dit_ms": 379540.546875,
+        "encode_ms": 89516.038806,
+        "io_ms": 1147.464553,
+        "wall_ms": 605233.390216
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 93259551,
+      "file": "shot-01-v02-s93259551.mp4",
+      "sheet": "shot-01-v02-s93259551.jpg",
+      "request_s": 505.864,
+      "trim_s": 1.343,
+      "exact5_s": 507.207,
+      "metrics": {
+        "cache_hit": true,
+        "decode_ms": 98992.124922,
+        "dit_ms": 372829.875,
+        "encode_ms": 12.808859,
+        "io_ms": 1258.194817,
+        "wall_ms": 505732.043884
+      },
+      "streams": {
+        "video": {
+          "codec_type": "video",
+          "width": 832,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "5.000000",
+          "nb_read_frames": "120"
+        },
+        "audio": {
+          "codec_type": "audio",
+          "sample_rate": "32000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "5.000000",
+          "nb_read_frames": "157"
+        }
+      }
+    }
+  ],
+  "guard_log": "/mnt/e/H3-Local/Tela-WSL/logs/tv-06d38xmr.host.csv",
+  "startup_s": 216.776,
+  "total_s": 1333.073
+}

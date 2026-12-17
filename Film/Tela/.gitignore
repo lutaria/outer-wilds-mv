@@ -1,0 +1,26 @@
+# Local Python packages and temporary editing caches
+/v2/Scripts/deps/
+/v2/Edit/Reels/
+/v2/Edit/Master24.mkv
+/v2/Edit/sequence.ffconcat
+/v2/Edit/*.ffgraph
+/v2/Edit/S??-coord?.png
+
+# Review files can be rebuilt from the timeline and audio stems.
+/v2/QA/*.lock
+/v2/QA/audition*.html
+/v2/QA/Timing*.mp4
+/v2/QA/Timing.ffconcat
+/v2/QA/Motion-review.mp4
+/v2/QA/Frames-Motion-review/*.jpg
+/v2/QA/Frames-out-wilds-mv-v2/???.??.jpg
+/v2/QA/Takes/*.html
+/v2/QA/Takes/*.mp4
+/v2/QA/Takes/*.jpg
+/v2/QA/Seams/*.mp4
+/v2/QA/reload-*.mkv
+/v2/QA/reload-*.sha256
+/v2/Runs/*/tela.log
+
+# Keep small production logs referenced by the report.
+!/v2/QA/*.log

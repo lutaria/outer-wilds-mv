@@ -1,0 +1,3576 @@
+{
+  "frame": [
+    {
+      "id": 0,
+      "key": "K000",
+      "name": "lake",
+      "shot": "S01",
+      "time": 0,
+      "pose": "one long-fingered hand balances the telescope, head bent, first glint in the glass, calm mirror water",
+      "camera": "slow track right at water level, turquoise rim from sky right",
+      "title": "星下的第一声",
+      "set": "On a moon, misty spruce valley and still lake under a vast apricot ringed planet reflected in water. On left third a tall twin-antler resident at a wooden telescope facing right, above right tree line a tiny violet branching iris with three trailing mint beads",
+      "refs": [
+        "R",
+        "Y"
+      ]
+    },
+    {
+      "id": 1,
+      "key": "K001",
+      "name": "lake",
+      "shot": "S01",
+      "time": 4,
+      "pose": "head rises following three clear pulses to upper right, fingers grip the rim, a concentric ripple crosses the reflected rings",
+      "camera": "slow track right at water level, turquoise rim from sky right",
+      "title": "星下的第一声",
+      "set": "On a moon, misty spruce valley and still lake under a vast apricot ringed planet reflected in water. On left third a tall twin-antler resident at a wooden telescope facing right, above right tree line a tiny violet branching iris with three trailing mint beads",
+      "refs": [
+        0,
+        "R",
+        "Y"
+      ]
+    },
+    {
+      "id": 2,
+      "key": "K002",
+      "name": "forest",
+      "shot": "S02",
+      "time": 4,
+      "pose": "the last pine has begun falling to the right and the worker pulls a hoist rope",
+      "camera": "tilt up from sap rings toward ship, raking amber light right",
+      "title": "耗尽的森林",
+      "set": "Same moon, low stump in foreground, hundreds of newly cut stumps leading up to construction gantries and the towering wooden and black metal ring habitat, copper sail vanes within a circular outer rim. One antlered worker handles the final log on a cable",
+      "refs": [
+        1,
+        "R"
+      ]
+    },
+    {
+      "id": 3,
+      "key": "K003",
+      "name": "forest",
+      "shot": "S02",
+      "time": 7.5,
+      "pose": "the log swings clear to the right on the taut cable, revealing the barren valley and completed ring, worker leans back",
+      "camera": "tilt up from sap rings toward ship, raking amber light right",
+      "title": "耗尽的森林",
+      "set": "Same moon, low stump in foreground, hundreds of newly cut stumps leading up to construction gantries and the towering wooden and black metal ring habitat, copper sail vanes within a circular outer rim. One antlered worker handles the final log on a cable",
+      "refs": [
+        2,
+        "R"
+      ]
+    },
+    {
+      "id": 4,
+      "key": "K004",
+      "name": "stranger",
+      "shot": "S03",
+      "time": 7.5,
+      "pose": "vanes edge-on and closed, habitat rising just above the moon",
+      "camera": "follow laterally past falling ice parallax, backlit right",
+      "title": "漂走的家园",
+      "set": "Orbital wide vista of that colossal black ring ship, inner forest band and square copper sun sails. Tiny skeletal structures and the deforested moon below, soft ringed giant far behind",
+      "refs": [
+        3,
+        "Y"
+      ]
+    },
+    {
+      "id": 5,
+      "key": "K005",
+      "name": "stranger",
+      "shot": "S03",
+      "time": 11.5,
+      "pose": "vanes flare open catching green light, ship drifts right on a diagonal toward a thin streak of light, moon recedes",
+      "camera": "follow laterally past falling ice parallax, backlit right",
+      "title": "漂走的家园",
+      "set": "Orbital wide vista of that colossal black ring ship, inner forest band and square copper sun sails. Tiny skeletal structures and the deforested moon below, soft ringed giant far behind",
+      "refs": [
+        4,
+        "Y"
+      ]
+    },
+    {
+      "id": 6,
+      "key": "K006",
+      "name": "vision",
+      "shot": "S04",
+      "time": 11.5,
+      "pose": "first resident reaches long fingers into image of small living worlds, second watches",
+      "camera": "creep toward their profiles then rack focus to ash, light from lens below right",
+      "title": "看见了尽头",
+      "set": "Dark circular timber observatory inside ring ship. Two tall owl residents with intact antlers lean in from left over a slanted green projection lens. A luminous miniature solar system hangs in its cone of light, a violet branching iris beyond",
+      "refs": [
+        "R"
+      ]
+    },
+    {
+      "id": 7,
+      "key": "K007",
+      "name": "vision",
+      "shot": "S04",
+      "time": 15.5,
+      "pose": "little projected stars burn away into cold ash in the lens, first recoils, second covers face and ducks, room dims",
+      "camera": "creep toward their profiles then rack focus to ash, light from lens below right",
+      "title": "看见了尽头",
+      "set": "Dark circular timber observatory inside ring ship. Two tall owl residents with intact antlers lean in from left over a slanted green projection lens. A luminous miniature solar system hangs in its cone of light, a violet branching iris beyond",
+      "refs": [
+        6,
+        "R"
+      ]
+    },
+    {
+      "id": 8,
+      "key": "K008",
+      "name": "screen",
+      "shot": "S05",
+      "time": 15.5,
+      "pose": "wide gap in wooden crescent shutters shows the iris transmitting ripples",
+      "camera": "close past foreground rim leftward, cold green edge from right",
+      "title": "蒙住信号",
+      "set": "Deep indigo space, a tiny violet branching iris high on right, a dark segmented circular signal blocking satellite between it and camera. Three mint beads traveling diagonally left across the field are the signal",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 9,
+      "key": "K009",
+      "name": "screen",
+      "shot": "S05",
+      "time": 18.5,
+      "pose": "the last three beads fade completely out as the shutter closes to a thin emerald edge, absolute signal silence",
+      "camera": "close past foreground rim leftward, cold green edge from right",
+      "title": "蒙住信号",
+      "set": "Deep indigo space, a tiny violet branching iris high on right, a dark segmented circular signal blocking satellite between it and camera. Three mint beads traveling diagonally left across the field are the signal",
+      "refs": [
+        8,
+        "Y"
+      ]
+    },
+    {
+      "id": 10,
+      "key": "K010",
+      "name": "sleep",
+      "shot": "S06",
+      "time": 18.5,
+      "pose": "twin-antler figures facing the fire bring lanterns in against their chests, eyes still open",
+      "camera": "drift clockwise from low right to left, center fire uplight",
+      "title": "借火入梦",
+      "set": "A subterranean circular lodge with a green campfire, reclining carved wood chairs. Tall long-neck owl residents at varying angles holding peculiar dark metal lanterns. At left the broken-antler Prisoner is in his chair",
+      "refs": [
+        "R",
+        "P"
+      ]
+    },
+    {
+      "id": 11,
+      "key": "K011",
+      "name": "sleep",
+      "shot": "S06",
+      "time": 22.5,
+      "pose": "torsos sink into chairs at slightly different times, eyes close, emerald tongues connect their lanterns to fire and distant wooded river becomes visible through the light",
+      "camera": "drift clockwise from low right to left, center fire uplight",
+      "title": "借火入梦",
+      "set": "A subterranean circular lodge with a green campfire, reclining carved wood chairs. Tall long-neck owl residents at varying angles holding peculiar dark metal lanterns. At left the broken-antler Prisoner is in his chair",
+      "refs": [
+        10,
+        "R",
+        "P"
+      ]
+    },
+    {
+      "id": 12,
+      "key": "K012",
+      "name": "dream",
+      "shot": "S07",
+      "time": 22.5,
+      "pose": "two residents step from a dark shore into the remembered landscape, foreground hands cradle green light",
+      "camera": "follow over lamps at walking speed, cool halo from upper right",
+      "title": "失去的故乡",
+      "set": "An unreal luminous emerald echo of the original lake with the untouched trees and familiar ringed planet, sylvan cabins and thin mint haze, two antlered silhouettes each carrying a green lamp",
+      "refs": [
+        1,
+        "R"
+      ]
+    },
+    {
+      "id": 13,
+      "key": "K013",
+      "name": "dream",
+      "shot": "S07",
+      "time": 25,
+      "pose": "the nearer figure lets one hand fall, cloak swinging as both walk toward a distant raft, shore rippling",
+      "camera": "follow over lamps at walking speed, cool halo from upper right",
+      "title": "失去的故乡",
+      "set": "An unreal luminous emerald echo of the original lake with the untouched trees and familiar ringed planet, sylvan cabins and thin mint haze, two antlered silhouettes each carrying a green lamp",
+      "refs": [
+        12,
+        "R"
+      ]
+    },
+    {
+      "id": 14,
+      "key": "K014",
+      "name": "wake",
+      "shot": "S08",
+      "time": 25,
+      "pose": "eyes nearly shut, shoulders heavy, tips of long fingers slack over lantern handle",
+      "camera": "advance slowly through sleeping silhouettes, cool fire from lower right",
+      "title": "独醒",
+      "set": "Inside the same dark fire lodge, medium frontal view of the only broken-antler resident in his chair amid twin-antler sleepers. Same lantern and red patterned mantle",
+      "refs": [
+        11,
+        "P"
+      ]
+    },
+    {
+      "id": 15,
+      "key": "K015",
+      "name": "wake",
+      "shot": "S08",
+      "time": 28.5,
+      "pose": "two pale eyes open, brow feathers lift, neck straightens, chest and lantern move away from chair, looking down right at switch",
+      "camera": "advance slowly through sleeping silhouettes, cool fire from lower right",
+      "title": "独醒",
+      "set": "Inside the same dark fire lodge, medium frontal view of the only broken-antler resident in his chair amid twin-antler sleepers. Same lantern and red patterned mantle",
+      "refs": [
+        14,
+        "P"
+      ]
+    },
+    {
+      "id": 16,
+      "key": "K016",
+      "name": "lever",
+      "shot": "S09",
+      "time": 28.5,
+      "pose": "eyes lowered, fingertips hover two inches from upright switch, bent neck, braced wrist",
+      "camera": "push gently right keeping face and switch sharp, green bounce from below",
+      "title": "那只迟疑的手",
+      "set": "Same broken-antler owl in frontal three quarter, lantern in anatomical right hand at screen left, other long fingers extend down toward an ivory switch in a black crescent housing on screen right. Dormant green lamps in distance",
+      "refs": [
+        15,
+        "P"
+      ]
+    },
+    {
+      "id": 17,
+      "key": "K017",
+      "name": "lever",
+      "shot": "S09",
+      "time": 32,
+      "pose": "shoulder shifts forward, fingers curl against switch and press it down to the stop, eyes lift a fraction at the green glint",
+      "camera": "push gently right keeping face and switch sharp, green bounce from below",
+      "title": "那只迟疑的手",
+      "set": "Same broken-antler owl in frontal three quarter, lantern in anatomical right hand at screen left, other long fingers extend down toward an ivory switch in a black crescent housing on screen right. Dormant green lamps in distance",
+      "refs": [
+        16,
+        "P"
+      ]
+    },
+    {
+      "id": 18,
+      "key": "K018",
+      "name": "escape",
+      "shot": "S10",
+      "time": 32,
+      "pose": "only a hairline of violet between leaves. Empty black sky at left, no beads yet",
+      "camera": "camera follows the escaping pulse left, iris on right, violet backlight",
+      "title": "短暂的缺口",
+      "set": "Return to the identical black eclipse satellite, violet branching iris behind its partition, the same orbital scale",
+      "refs": [
+        9,
+        "Y"
+      ]
+    },
+    {
+      "id": 19,
+      "key": "K019",
+      "name": "escape",
+      "shot": "S10",
+      "time": 35,
+      "pose": "a narrow open sector releases one separated packet of three bright mint beads in a spreading circular ripple to the left, gleam on vanes",
+      "camera": "camera follows the escaping pulse left, iris on right, violet backlight",
+      "title": "短暂的缺口",
+      "set": "Return to the identical black eclipse satellite, violet branching iris behind its partition, the same orbital scale",
+      "refs": [
+        18,
+        "Y"
+      ]
+    },
+    {
+      "id": 20,
+      "key": "K020",
+      "name": "recall",
+      "shot": "S11",
+      "time": 35,
+      "pose": "one guard seizes lowered lever, head whips around, other braces against post, glow in window",
+      "camera": "fast close toward wrist, mint reflected light extinguished from right",
+      "title": "掐断",
+      "set": "Same control stand and crescent switch, two twin-antler guards in red cloaks. The window directly behind the lever frames the circular satellite suspended before violet glow",
+      "refs": [
+        17,
+        "R"
+      ]
+    },
+    {
+      "id": 21,
+      "key": "K021",
+      "name": "recall",
+      "shot": "S11",
+      "time": 37.5,
+      "pose": "guard snaps lever upright and green-edged shutter closes over the bright source in the window, other guard pulls back",
+      "camera": "fast close toward wrist, mint reflected light extinguished from right",
+      "title": "掐断",
+      "set": "Same control stand and crescent switch, two twin-antler guards in red cloaks. The window directly behind the lever frames the circular satellite suspended before violet glow",
+      "refs": [
+        20,
+        "R"
+      ]
+    },
+    {
+      "id": 22,
+      "key": "K022",
+      "name": "door",
+      "shot": "S12",
+      "time": 37.5,
+      "pose": "in the doorway the broken antler prisoner holds a glowing lantern, two guards push each leaf toward center. All three clasps still unlatched",
+      "camera": "advance down axis, turquoise edge from behind the door, no camera roll",
+      "title": "三把锁",
+      "set": "Front on, oppressive corridor. ONE coffin-shaped tall dark wooden prison door in an ochre pointed stone arch, bronze triangular lintel. Three thick horizontal metal clasps stacked vertically with aligned round turquoise medallions down the center seam. Two intact-antler guards flank the door",
+      "refs": [
+        "P",
+        "R"
+      ]
+    },
+    {
+      "id": 23,
+      "key": "K023",
+      "name": "door",
+      "shot": "S12",
+      "time": 40.5,
+      "pose": "door shut on him, three clasp bars now spanning seam top to bottom, exactly three round mint seals glowing in a vertical column, hands releasing",
+      "camera": "advance down axis, turquoise edge from behind the door, no camera roll",
+      "title": "三把锁",
+      "set": "Front on, oppressive corridor. ONE coffin-shaped tall dark wooden prison door in an ochre pointed stone arch, bronze triangular lintel. Three thick horizontal metal clasps stacked vertically with aligned round turquoise medallions down the center seam. Two intact-antler guards flank the door",
+      "refs": [
+        22,
+        "P",
+        "R"
+      ]
+    },
+    {
+      "id": 24,
+      "key": "K024",
+      "name": "retreat",
+      "shot": "S13",
+      "time": 40.5,
+      "pose": "last two guards lower themselves into carved chairs, heads bowed, lanterns aloft",
+      "camera": "slide left from empty chair, firelight flickers from bottom center",
+      "title": "又归于梦",
+      "set": "Same fire lodge seen from the empty seat, green flames and twin-antler residents facing camera across fire",
+      "refs": [
+        11,
+        "R"
+      ]
+    },
+    {
+      "id": 25,
+      "key": "K025",
+      "name": "retreat",
+      "shot": "S13",
+      "time": 43.375,
+      "pose": "they fold long fingers around lanterns and close their eyes in turn, the empty chair stays prominent",
+      "camera": "slide left from empty chair, firelight flickers from bottom center",
+      "title": "又归于梦",
+      "set": "Same fire lodge seen from the empty seat, green flames and twin-antler residents facing camera across fire",
+      "refs": [
+        24,
+        "R"
+      ]
+    },
+    {
+      "id": 26,
+      "key": "K026",
+      "name": "bridge",
+      "shot": "S14",
+      "time": 43.375,
+      "pose": "operator stooped over a dim receiver, three small mint beads arrive in the window from right",
+      "camera": "slow forward move over left shoulder to window, gold underlight violet rim",
+      "title": "接收",
+      "set": "The Vessel command bridge looking forward, tall hexagonal window with a prominent brass Y mullion, split horseshoe instrument desk and a single suspended diamond inlay on left. Three-lens gold masked Nomai crew in teal, one operator at left of desk facing stars",
+      "refs": [
+        "N",
+        "Y"
+      ]
+    },
+    {
+      "id": 27,
+      "key": "K027",
+      "name": "bridge",
+      "shot": "S14",
+      "time": 47.5,
+      "pose": "three identical mint beads in circular echo blazing now above desk, operator whips head up and reaches across, colleague turns late",
+      "camera": "slow forward move over left shoulder to window, gold underlight violet rim",
+      "title": "接收",
+      "set": "The Vessel command bridge looking forward, tall hexagonal window with a prominent brass Y mullion, split horseshoe instrument desk and a single suspended diamond inlay on left. Three-lens gold masked Nomai crew in teal, one operator at left of desk facing stars",
+      "refs": [
+        26,
+        "N",
+        "Y"
+      ]
+    },
+    {
+      "id": 28,
+      "key": "K028",
+      "name": "jump",
+      "shot": "S15",
+      "time": 47.5,
+      "pose": "hands lower toward amber orb while both operators look ahead. Sudden movement of the lead palm drives the orb forward",
+      "camera": "drive directly toward Y at increasing speed, blue reflections from front",
+      "title": "仓促跃迁",
+      "set": "Same immaculate Vessel bridge with Y window and horseshoe desk, operator forward at left, colleague behind bracing. A black circular gravity well forms exactly beyond window",
+      "refs": [
+        27,
+        "N"
+      ]
+    },
+    {
+      "id": 29,
+      "key": "K029",
+      "name": "jump",
+      "shot": "S15",
+      "time": 51,
+      "pose": "orb driven forward, gravity well expands into a brilliant violet rim filling Y window, crew lean back under acceleration",
+      "camera": "drive directly toward Y at increasing speed, blue reflections from front",
+      "title": "仓促跃迁",
+      "set": "Same immaculate Vessel bridge with Y window and horseshoe desk, operator forward at left, colleague behind bracing. A black circular gravity well forms exactly beyond window",
+      "refs": [
+        28,
+        "N"
+      ]
+    },
+    {
+      "id": 30,
+      "key": "K030",
+      "name": "wreck",
+      "shot": "S16",
+      "time": 51,
+      "pose": "Vessel emerges bow first rightward, engine alive, a huge forked thorn touches underside of left hull below the Y window",
+      "camera": "track hull to right, abrupt inertia at impact, blue rim from above",
+      "title": "黑棘撕裂",
+      "set": "Huge ancient Nomai Vessel exterior, ivory triangular hull, swept golden ribs, split fork nose with amber Y bridge window, large circular port engine. Dense dimensional white fog and immense thorny black roots",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 31,
+      "key": "K031",
+      "name": "wreck",
+      "shot": "S16",
+      "time": 54.5,
+      "pose": "thorn wedged through deep V shaped wound below window on port side, dust and torn brass strips flying, engine lights go dark",
+      "camera": "track hull to right, abrupt inertia at impact, blue rim from above",
+      "title": "黑棘撕裂",
+      "set": "Huge ancient Nomai Vessel exterior, ivory triangular hull, swept golden ribs, split fork nose with amber Y bridge window, large circular port engine. Dense dimensional white fog and immense thorny black roots",
+      "refs": [
+        30,
+        "Y"
+      ]
+    },
+    {
+      "id": 32,
+      "key": "K032",
+      "name": "pods",
+      "shot": "S17",
+      "time": 54.5,
+      "pose": "two pods climbing upper right, single remaining one departing the lower hatch",
+      "camera": "stable wide shot, cold light in opening, keep the lower hatch and stranded third pod",
+      "title": "三次弹射",
+      "set": "Dense thorn fog around same ruined forked Vessel and V breach. Exactly three white bronze striped conical escape pods with round blue engine faces",
+      "refs": [
+        31
+      ]
+    },
+    {
+      "id": 33,
+      "key": "K033",
+      "name": "pods",
+      "shot": "S17",
+      "time": 57.75,
+      "pose": "two pods with ion trails climb together through luminous opening top right, third pod low left snags in forked dark roots and goes dim",
+      "camera": "stable wide shot, cold light in opening, keep the lower hatch and stranded third pod",
+      "title": "三次弹射",
+      "set": "Dense thorn fog around same ruined forked Vessel and V breach. Exactly three white bronze striped conical escape pods with round blue engine faces",
+      "refs": [
+        32
+      ]
+    },
+    {
+      "id": 34,
+      "key": "K034",
+      "name": "homes",
+      "shot": "S18",
+      "time": 57.75,
+      "pose": "two white pods diverging from sky center in opposite directions, one toward each world",
+      "camera": "steady wide framing, sunset glint upper left, two diverging diagonals",
+      "title": "两束光",
+      "set": "Clear space beyond white thorn knot. A fractured violet crust world with a deep blue interior occupies left, a small ochre canyon world on right, both in one perspective. Two striped escape pods only",
+      "refs": [
+        33,
+        "Y"
+      ]
+    },
+    {
+      "id": 35,
+      "key": "K035",
+      "name": "homes",
+      "shot": "S18",
+      "time": 60.75,
+      "pose": "paths divide, one pod entering each atmosphere, two distinct bright trails, mist left behind",
+      "camera": "steady wide framing, sunset glint upper left, two diverging diagonals",
+      "title": "两束光",
+      "set": "Clear space beyond white thorn knot. A fractured violet crust world with a deep blue interior occupies left, a small ochre canyon world on right, both in one perspective. Two striped escape pods only",
+      "refs": [
+        34,
+        "Y"
+      ]
+    },
+    {
+      "id": 36,
+      "key": "K036",
+      "name": "hanging",
+      "shot": "S19",
+      "time": 60.75,
+      "pose": "a shorter apprentice raises a guide pole toward a swinging bridge while elder plants feet",
+      "camera": "slide beneath span at slow walking speed, blue below and gold lamps left",
+      "title": "倒悬城",
+      "set": "Beneath the fractured violet planet crust, inverted stone terraces and hanging bridges, the embedded escape pod high on a ledge. Two different generations of robed Nomai hauling a brass span",
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": 37,
+      "key": "K037",
+      "name": "hanging",
+      "shot": "S19",
+      "time": 64,
+      "pose": "bridge settles in supports, elder takes the pole and points across new illuminated homes to the apprentice",
+      "camera": "slide beneath span at slow walking speed, blue below and gold lamps left",
+      "title": "倒悬城",
+      "set": "Beneath the fractured violet planet crust, inverted stone terraces and hanging bridges, the embedded escape pod high on a ledge. Two different generations of robed Nomai hauling a brass span",
+      "refs": [
+        36,
+        "N"
+      ]
+    },
+    {
+      "id": 38,
+      "key": "K038",
+      "name": "workshop",
+      "shot": "S20",
+      "time": 64,
+      "pose": "elder holds an engraving tool to the forehead eye, apprentice cups the chin",
+      "camera": "slowly approach dead center on head through window, amber left",
+      "title": "沙城工坊",
+      "set": "Ochre canyon settlement with landed striped pod and circular masonry windows. Inside the sunlit workshop an aged Nomai and smaller Nomai work on a carved warm stone three-eyed goat head on a wood pedestal",
+      "refs": [
+        "N",
+        "S"
+      ]
+    },
+    {
+      "id": 39,
+      "key": "K039",
+      "name": "workshop",
+      "shot": "S20",
+      "time": 67.5,
+      "pose": "apprentice takes the tool as elder hand withdraws, exactly three eyes carved but unlit, delicate round gold diagram above head",
+      "camera": "slowly approach dead center on head through window, amber left",
+      "title": "沙城工坊",
+      "set": "Ochre canyon settlement with landed striped pod and circular masonry windows. Inside the sunlit workshop an aged Nomai and smaller Nomai work on a carved warm stone three-eyed goat head on a wood pedestal",
+      "refs": [
+        38,
+        "N",
+        "S"
+      ]
+    },
+    {
+      "id": 40,
+      "key": "K040",
+      "name": "core",
+      "shot": "S21",
+      "time": 67.5,
+      "pose": "a Nomai engineer braces the hourglass vertically just outside twin circular clamps",
+      "camera": "move inward down axis to contact, gold from floor and cool violet from core",
+      "title": "灰烬双星计划",
+      "set": "Circular black rock chamber ringed with bronze rails and precisely aligned pairs of hanging gold memory masks. Twin sand planets visible as a small moving orrery. Center socket with a metallic hourglass warp core with opposed black and white orbs under glass and two brass handles",
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": 41,
+      "key": "K041",
+      "name": "core",
+      "shot": "S21",
+      "time": 70.5,
+      "pose": "clamps cradle core socket as engineer withdraws fingers, fine gold circuit threads spread to masks",
+      "camera": "move inward down axis to contact, gold from floor and cool violet from core",
+      "title": "灰烬双星计划",
+      "set": "Circular black rock chamber ringed with bronze rails and precisely aligned pairs of hanging gold memory masks. Twin sand planets visible as a small moving orrery. Center socket with a metallic hourglass warp core with opposed black and white orbs under glass and two brass handles",
+      "refs": [
+        40,
+        "N"
+      ]
+    },
+    {
+      "id": 42,
+      "key": "K042",
+      "name": "cannon",
+      "shot": "S22",
+      "time": 70.5,
+      "pose": "final ring section being aligned by two small construction lights",
+      "camera": "lateral drift to reveal bore, green underlight",
+      "title": "轨道探测炮",
+      "set": "Emerald ocean planet wreathed in cyclone clouds and thin satellites, in orbit a long hollow gold lattice probe launcher with twin rotating hoops and three petal fins",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 43,
+      "key": "K043",
+      "name": "cannon",
+      "shot": "S22",
+      "time": 73.5,
+      "pose": "locking collar rotates, aperture opens showing a blue probe at rest ready to fire, distant sun unchanged",
+      "camera": "lateral drift to reveal bore, green underlight",
+      "title": "轨道探测炮",
+      "set": "Emerald ocean planet wreathed in cyclone clouds and thin satellites, in orbit a long hollow gold lattice probe launcher with twin rotating hoops and three petal fins",
+      "refs": [
+        42,
+        "Y"
+      ]
+    },
+    {
+      "id": 44,
+      "key": "K044",
+      "name": "station",
+      "shot": "S23",
+      "time": 73.5,
+      "pose": "a concentrated blue ray from the right tower meets the surface and flickers",
+      "camera": "slow retreat along shadowed tower, warm lower rim",
+      "title": "太阳站没有点燃太阳",
+      "set": "Long gold sun station of two squat brass towers joined by a thin bridge suspended above calm orange photosphere, distinct from the cannon",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 45,
+      "key": "K045",
+      "name": "station",
+      "shot": "S23",
+      "time": 76.5,
+      "pose": "beam dwindles to nothing, tower lights fade but the sun remains identical in size and steady glow, spent mechanism retracting",
+      "camera": "slow retreat along shadowed tower, warm lower rim",
+      "title": "太阳站没有点燃太阳",
+      "set": "Long gold sun station of two squat brass towers joined by a thin bridge suspended above calm orange photosphere, distinct from the cannon",
+      "refs": [
+        44,
+        "Y"
+      ]
+    },
+    {
+      "id": 46,
+      "key": "K046",
+      "name": "comet",
+      "shot": "S24",
+      "time": 76.5,
+      "pose": "hard frosted shell vibrates with thin frozen cracks, no station in view",
+      "camera": "rapid withdrawal as pressurized vapor surges toward camera, cyan interior",
+      "title": "闯入者",
+      "set": "Far on a separate frozen comet, an ice cavern inside a white-blue tumbling nucleus with a turquoise crystal sphere imprisoned at center. Distant small sun visible through fissure, starlit comet tail",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 47,
+      "key": "K047",
+      "name": "comet",
+      "shot": "S24",
+      "time": 80,
+      "pose": "cracks burst outward from within the core spewing a fan of brilliant green crystalline vapor and ice fragments into the starfield",
+      "camera": "rapid withdrawal as pressurized vapor surges toward camera, cyan interior",
+      "title": "闯入者",
+      "set": "Far on a separate frozen comet, an ice cavern inside a white-blue tumbling nucleus with a turquoise crystal sphere imprisoned at center. Distant small sun visible through fissure, starlit comet tail",
+      "refs": [
+        46,
+        "Y"
+      ]
+    },
+    {
+      "id": 48,
+      "key": "K048",
+      "name": "writing",
+      "shot": "S25",
+      "time": 80,
+      "pose": "fingers suspending stylus against unfinished end of curl as green crystal wave approaches through town",
+      "camera": "track falling stylus down right then hold on missing stroke, violent green from window",
+      "title": "没写完的那一行",
+      "set": "Ochre Nomai city in same workshop, giant open stone window. Foreground Nomai writing a spiral of blue geometric strokes on stone at right, other robed figures on terrace",
+      "refs": [
+        39,
+        "N"
+      ]
+    },
+    {
+      "id": 49,
+      "key": "K049",
+      "name": "writing",
+      "shot": "S25",
+      "time": 83.875,
+      "pose": "a green wave overruns the room. Write one last blue stroke, release the stylus abruptly, torso slumps out of frame as the teal and gold mask and robes collapse against the base of the wall. No gore",
+      "camera": "track falling stylus down right then hold on missing stroke, violent green from window",
+      "title": "没写完的那一行",
+      "set": "Ochre Nomai city in same workshop, giant open stone window. Foreground Nomai writing a spiral of blue geometric strokes on stone at right, other robed figures on terrace",
+      "refs": [
+        48,
+        "N"
+      ]
+    },
+    {
+      "id": 50,
+      "key": "K050",
+      "name": "dust",
+      "shot": "S26",
+      "time": 83.875,
+      "pose": "a thread of green vapor vanishes, sand reaching abandoned brass nib",
+      "camera": "continue direction down right, slowly settling, ochre shaft from left",
+      "title": "二十八万年",
+      "set": "The very same empty room with same broken blue spiral and dropped stylus, cracked masonry and sun-bleached dry Nomai robes full of dust",
+      "refs": [
+        49
+      ]
+    },
+    {
+      "id": 51,
+      "key": "K051",
+      "name": "dust",
+      "shot": "S26",
+      "time": 86.75,
+      "pose": "sand pours past crumbling sill and covers nib, sunlight cuts through empty ruins onto last intact curve",
+      "camera": "continue direction down right, slowly settling, ochre shaft from left",
+      "title": "二十八万年",
+      "set": "The very same empty room with same broken blue spiral and dropped stylus, cracked masonry and sun-bleached dry Nomai robes full of dust",
+      "refs": [
+        50
+      ]
+    },
+    {
+      "id": 52,
+      "key": "K052",
+      "name": "sun",
+      "shot": "S27",
+      "time": 86.75,
+      "pose": "old star swollen and deep red, convection streams falling inward",
+      "camera": "pull out slightly, blue dawn comes from right",
+      "title": "自然终老",
+      "set": "Vast old red giant fills half the frame. A distant pair of tiny sand planets hangs at lower left. Clear sky without technology, white granular surface rising",
+      "refs": [
+        "Y"
+      ]
+    },
+    {
+      "id": 53,
+      "key": "K053",
+      "name": "sun",
+      "shot": "S27",
+      "time": 89.75,
+      "pose": "star collapses to a white blue core and a huge curved luminous shell expands toward twin planets",
+      "camera": "pull out slightly, blue dawn comes from right",
+      "title": "自然终老",
+      "set": "Vast old red giant fills half the frame. A distant pair of tiny sand planets hangs at lower left. Clear sky without technology, white granular surface rising",
+      "refs": [
+        52,
+        "Y"
+      ]
+    },
+    {
+      "id": 54,
+      "key": "K054",
+      "name": "masks",
+      "shot": "S28",
+      "time": 89.75,
+      "pose": "dust shakes as blue light pours down through ancient stone louvers",
+      "camera": "move forward on old workshop axis, violet from core",
+      "title": "沉睡的计划",
+      "set": "Same black spherical chamber now ancient and empty with twin-planet orrery. Brass handles of hourglass core locked on axis, peripheral masks and gold rails",
+      "refs": [
+        41
+      ]
+    },
+    {
+      "id": 55,
+      "key": "K055",
+      "name": "masks",
+      "shot": "S28",
+      "time": 93,
+      "pose": "rings spin up, pairs of mask eyes ignite gold toward the lens, spiraling light flows backward through glass hourglass",
+      "camera": "move forward on old workshop axis, violet from core",
+      "title": "沉睡的计划",
+      "set": "Same black spherical chamber now ancient and empty with twin-planet orrery. Brass handles of hourglass core locked on axis, peripheral masks and gold rails",
+      "refs": [
+        54
+      ]
+    },
+    {
+      "id": 56,
+      "key": "K056",
+      "name": "loop",
+      "shot": "S29",
+      "time": 93,
+      "pose": "barrel aimed upper right, slender blue probe just leaving, cloud banks curling slowly",
+      "camera": "almost locked to planet horizon, quick recoil, emerald light from below",
+      "title": "重过同一片天",
+      "set": "Exact same view of the double hooped gold launcher against green cyclone planet, fixed stars at the right, distant claw shaped nebula. Hairline light streaks left by a previous launch",
+      "refs": [
+        43,
+        "Y"
+      ]
+    },
+    {
+      "id": 57,
+      "key": "K057",
+      "name": "loop",
+      "shot": "S29",
+      "time": 96.5,
+      "pose": "new probe high to the left of its previous trail, barrel pivoted, fine blue ballistic filaments fanning in the same sky",
+      "camera": "almost locked to planet horizon, quick recoil, emerald light from below",
+      "title": "重过同一片天",
+      "set": "Exact same view of the double hooped gold launcher against green cyclone planet, fixed stars at the right, distant claw shaped nebula. Hairline light streaks left by a previous launch",
+      "refs": [
+        56,
+        "Y"
+      ]
+    },
+    {
+      "id": 58,
+      "key": "K058",
+      "name": "loop",
+      "shot": "S30",
+      "time": 100,
+      "pose": "a new trajectory extends down right past the cloud limb, the other thin blue trails recede",
+      "camera": "track the rightward trajectory with slight yaw, emerald light below",
+      "title": "另一个方向",
+      "set": "Same sky and same horizon. Thin earlier trails visible on either side, only one probe moving at once",
+      "refs": [
+        57
+      ]
+    },
+    {
+      "id": 59,
+      "key": "K059",
+      "name": "target",
+      "shot": "S31",
+      "time": 100,
+      "pose": "probe bright pinpoint drawing a fine true blue line, right side target dormant",
+      "camera": "follow the pinpoint to right, blue light skims lens",
+      "title": "第九百三十一万八千零五十四次",
+      "set": "Distant indigo void, blue probe curves from lower left toward a small dark branching violet cosmic iris high right. Several faint paths dissipate past it",
+      "refs": [
+        58,
+        "Y"
+      ]
+    },
+    {
+      "id": 60,
+      "key": "K060",
+      "name": "target",
+      "shot": "S31",
+      "time": 103.25,
+      "pose": "single distinct blue line locks and gold triangular markers surround far iris, halo rippling once",
+      "camera": "follow the pinpoint to right, blue light skims lens",
+      "title": "第九百三十一万八千零五十四次",
+      "set": "Distant indigo void, blue probe curves from lower left toward a small dark branching violet cosmic iris high right. Several faint paths dissipate past it",
+      "refs": [
+        59,
+        "Y"
+      ]
+    },
+    {
+      "id": 61,
+      "key": "K061",
+      "name": "statue",
+      "shot": "S32",
+      "time": 103.25,
+      "pose": "all three lids down in carved warm stone, faint glint in forehead",
+      "camera": "push forward on head matching workshop, gold from left",
+      "title": "三只眼睛",
+      "set": "Three-eyed stone face of the memory sculpture on timber pedestal, centered, warm observatory. Three eyes only; one in forehead",
+      "refs": [
+        39,
+        "S"
+      ]
+    },
+    {
+      "id": 62,
+      "key": "K062",
+      "name": "statue",
+      "shot": "S32",
+      "time": 106.5,
+      "pose": "head tips up and turns a little, exactly three eyes open and glow warm, delicate gold memory dots drifting past",
+      "camera": "push forward on head matching workshop, gold from left",
+      "title": "三只眼睛",
+      "set": "Three-eyed stone face of the memory sculpture on timber pedestal, centered, warm observatory. Three eyes only; one in forehead",
+      "refs": [
+        61,
+        "S"
+      ]
+    },
+    {
+      "id": 63,
+      "key": "K063",
+      "name": "face",
+      "shot": "S33",
+      "time": 106.5,
+      "pose": "four eyes half blinking down screen left in awe, blue fingertips resting against shirt",
+      "camera": "slow push toward eyes with warm bounce from left",
+      "title": "四只眼睛",
+      "set": "Reverse close shot of unhelmeted Hearthian inside timber observatory, dusty orange afternoon through round window, blue freckled skin, two pairs of eyes and notched ears, coarse brown shirt with three cross fasteners",
+      "refs": [
+        "H",
+        "F"
+      ]
+    },
+    {
+      "id": 64,
+      "key": "K064",
+      "name": "face",
+      "shot": "S33",
+      "time": 110,
+      "pose": "all four eyes widen together and catch golden dots of light, shoulders lift, hand reaches toward lens",
+      "camera": "slow push toward eyes with warm bounce from left",
+      "title": "四只眼睛",
+      "set": "Reverse close shot of unhelmeted Hearthian inside timber observatory, dusty orange afternoon through round window, blue freckled skin, two pairs of eyes and notched ears, coarse brown shirt with three cross fasteners",
+      "refs": [
+        63,
+        "H",
+        "F"
+      ]
+    },
+    {
+      "id": 65,
+      "key": "K065",
+      "name": "read",
+      "shot": "S34",
+      "time": 110,
+      "pose": "gloved hand brings scanner to first stroke, visor turned to wall",
+      "camera": "slow track right along writing, daylight sliver on visor",
+      "title": "没有收笔的螺旋",
+      "set": "Same ruined empty ochre city and broken writing spiral, now weathered. Gold-visored suited Hatchling at left examines it with a handheld timber translator with brass ring lens",
+      "refs": [
+        49,
+        "A"
+      ]
+    },
+    {
+      "id": 66,
+      "key": "K066",
+      "name": "read",
+      "shot": "S34",
+      "time": 114,
+      "pose": "lens follows blue curl to its abrupt cutoff, gold connection lights map to a tiny three-eyed mask and orbit diagram, head tilts",
+      "camera": "slow track right along writing, daylight sliver on visor",
+      "title": "没有收笔的螺旋",
+      "set": "Same ruined empty ochre city and broken writing spiral, now weathered. Gold-visored suited Hatchling at left examines it with a handheld timber translator with brass ring lens",
+      "refs": [
+        65,
+        "A"
+      ]
+    },
+    {
+      "id": 67,
+      "key": "K067",
+      "name": "chart",
+      "shot": "S35",
+      "time": 114,
+      "pose": "glove touches small round stud at base of empty glass, visor inclined",
+      "camera": "look over wrist, square to glass, held still for legibility, gold light left",
+      "title": "坐标留下来",
+      "set": "Inside ruin. The suited traveler is left in profile holding the wooden reader before three round nozzles, tiny hologram of probe and distant violet iris high right. Broad blank dark reading glass centered in front for optical insert",
+      "refs": [
+        66,
+        "A"
+      ]
+    },
+    {
+      "id": 68,
+      "key": "K068",
+      "name": "chart",
+      "shot": "S35",
+      "time": 117.5,
+      "pose": "hologram probe reaches iris, gold light traces the edge of empty glass, glove transfers result onto a slate and draws it back",
+      "camera": "look over wrist, square to glass, held still for legibility, gold light left",
+      "title": "坐标留下来",
+      "set": "Inside ruin. The suited traveler is left in profile holding the wooden reader before three round nozzles, tiny hologram of probe and distant violet iris high right. Broad blank dark reading glass centered in front for optical insert",
+      "refs": [
+        67,
+        "A"
+      ]
+    },
+    {
+      "id": 69,
+      "key": "K069",
+      "name": "moon",
+      "shot": "S36",
+      "time": 117.5,
+      "pose": "visitor bends slightly and extends a carved slate with two open gloved hands. Solanum looks down",
+      "camera": "track right slowly at belt height, pale violet light from above",
+      "title": "量子卫星",
+      "set": "Quantum moon, wind rippling a gray violet dust plain with tall onyx formations, smoke-veiled vortex above. Suited Hatchling on left lower than Solanum standing on right facing us, staff vertical planted at screen right in her own left hand. Stone tablet at chest height between them",
+      "refs": [
+        "L",
+        "N",
+        "A"
+      ]
+    },
+    {
+      "id": 70,
+      "key": "K070",
+      "name": "moon",
+      "shot": "S36",
+      "time": 121.5,
+      "pose": "Solanum's free hand reaches to the slate corner, supporting it, staff stays planted",
+      "camera": "track right slowly at belt height, pale violet light from above",
+      "title": "量子卫星",
+      "set": "Quantum moon, wind rippling a gray violet dust plain with tall onyx formations, smoke-veiled vortex above. Suited Hatchling on left lower than Solanum standing on right facing us, staff vertical planted at screen right in her own left hand. Stone tablet at chest height between them",
+      "refs": [
+        69,
+        "L",
+        "N",
+        "A"
+      ]
+    },
+    {
+      "id": 71,
+      "key": "K071",
+      "name": "question",
+      "shot": "S37",
+      "time": 121.5,
+      "pose": "free forefinger indicates observer carving on tablet held by gloved hands",
+      "camera": "tilt up from slate to her mask, backlit silver from upper right",
+      "title": "谁在看",
+      "set": "Tighter on the same encounter, three diamond lenses and gold ring of Solanum mask. Same vertical staff screen right in her left, stone tablet below with a simple eye and tiny figure carved. Hatchling at left",
+      "refs": [
+        70,
+        "L",
+        "A"
+      ]
+    },
+    {
+      "id": 72,
+      "key": "K072",
+      "name": "question",
+      "shot": "S37",
+      "time": 125.25,
+      "pose": "free palm turns upward toward distant vortex, face starts to follow, visitor lifts visor",
+      "camera": "tilt up from slate to her mask, backlit silver from upper right",
+      "title": "谁在看",
+      "set": "Tighter on the same encounter, three diamond lenses and gold ring of Solanum mask. Same vertical staff screen right in her left, stone tablet below with a simple eye and tiny figure carved. Hatchling at left",
+      "refs": [
+        71,
+        "L",
+        "A"
+      ]
+    },
+    {
+      "id": 73,
+      "key": "K073",
+      "name": "look",
+      "shot": "S38",
+      "time": 125.25,
+      "pose": "Hatchling has drawn tablet against padded chest with both hands and begins to look up as Solanum finishes the open palm gesture",
+      "camera": "rise above a foreground rock and ease to rest toward sky, cold rim above",
+      "title": "等待回答",
+      "set": "Low wide view of the two on the ash moon beneath a huge silent violet vortex behind pillars. Keep Solanum right and visitor left, same staff",
+      "refs": [
+        70,
+        "L",
+        "A"
+      ]
+    },
+    {
+      "id": 74,
+      "key": "K074",
+      "name": "look",
+      "shot": "S38",
+      "time": 129.5,
+      "pose": "palm relaxes, both gazes high, robe and air hose drift in breeze, a quiet beat of waiting",
+      "camera": "rise above a foreground rock and ease to rest toward sky, cold rim above",
+      "title": "等待回答",
+      "set": "Low wide view of the two on the ash moon beneath a huge silent violet vortex behind pillars. Keep Solanum right and visitor left, same staff",
+      "refs": [
+        73,
+        "L",
+        "A"
+      ]
+    },
+    {
+      "id": 75,
+      "key": "K075",
+      "name": "enter",
+      "shot": "S39",
+      "time": 129.5,
+      "pose": "white mitten settles on a dark artifact bearing a tiny green flame, shoulders forward kneeling at fire",
+      "camera": "push close along sightline into flame, turquoise from below",
+      "title": "提灯入梦",
+      "set": "Warm visor of suited visitor in the same lodge of green flame with deserted seats. Reflected in the green haze is the pointed triangular arch deep below",
+      "refs": [
+        11,
+        "A"
+      ]
+    },
+    {
+      "id": 76,
+      "key": "K076",
+      "name": "enter",
+      "shot": "S39",
+      "time": 133,
+      "pose": "helmet lowers, green flame swells to envelop visor and materializes distant bronze lintel in green mist",
+      "camera": "push close along sightline into flame, turquoise from below",
+      "title": "提灯入梦",
+      "set": "Warm visor of suited visitor in the same lodge of green flame with deserted seats. Reflected in the green haze is the pointed triangular arch deep below",
+      "refs": [
+        75,
+        "A"
+      ]
+    },
+    {
+      "id": 77,
+      "key": "K077",
+      "name": "unseal",
+      "shot": "S40",
+      "time": 133,
+      "pose": "three clasps engaged as the gloved visitor raises the green flame to their level",
+      "camera": "advance slowly down the old axis, narrow turquoise lower left light",
+      "title": "回到三锁门前",
+      "set": "Identical pointed vault door and three stacked round turquoise seals in the same exact frontal framing, worn by centuries. Suited visitor lower left holds green lantern",
+      "refs": [
+        23,
+        "A"
+      ]
+    },
+    {
+      "id": 78,
+      "key": "K078",
+      "name": "unseal",
+      "shot": "S40",
+      "time": 137,
+      "pose": "all three seals are now dark and swung free one after the next, door leaf cracked open, amber rim on glove",
+      "camera": "advance slowly down the old axis, narrow turquoise lower left light",
+      "title": "回到三锁门前",
+      "set": "Identical pointed vault door and three stacked round turquoise seals in the same exact frontal framing, worn by centuries. Suited visitor lower left holds green lantern",
+      "refs": [
+        77,
+        "A"
+      ]
+    },
+    {
+      "id": 79,
+      "key": "K079",
+      "name": "vault",
+      "shot": "S41",
+      "time": 137,
+      "pose": "tall figure hunched in shadow looks warily down at arrival, visitor knees slightly bent in doorway",
+      "camera": "slow dolly through foreground jamb into the cramped room, mint light from below",
+      "title": "门里的漫长岁月",
+      "set": "Narrow aged timber vault under pointed arch with bronze triangle, low bench and tiny faded lake carving. One broken-antler Prisoner in red patterned shawl grips a star-spoked lantern near his waist in the right half. Smaller suited Hatchling on left",
+      "refs": [
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 80,
+      "key": "K080",
+      "name": "vault",
+      "shot": "S41",
+      "time": 141,
+      "pose": "Prisoner tilts neck forward, visitor steps in with offered open gloved hand, dim light in lantern",
+      "camera": "slow dolly through foreground jamb into the cramped room, mint light from below",
+      "title": "门里的漫长岁月",
+      "set": "Narrow aged timber vault under pointed arch with bronze triangle, low bench and tiny faded lake carving. One broken-antler Prisoner in red patterned shawl grips a star-spoked lantern near his waist in the right half. Smaller suited Hatchling on left",
+      "refs": [
+        79,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 81,
+      "key": "K081",
+      "name": "offer",
+      "shot": "S42",
+      "time": 141,
+      "pose": "glove tips approach brass grip, long fingers tighten on lantern, eyes watch hands",
+      "camera": "slide from touching hands toward face, gold glow from center left",
+      "title": "把一路交给他",
+      "set": "Chest level between two figures in same tight prison; large green fingers at right grip lantern handle, visitor at left braces gloved palms on a brass memory staff. A tiny bead of light links them",
+      "refs": [
+        80,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 82,
+      "key": "K082",
+      "name": "offer",
+      "shot": "S42",
+      "time": 145,
+      "pose": "gloved hands close securely, staff sends three mint beads into a delicate projected cone between faces, first reflected gold on eyes",
+      "camera": "slide from touching hands toward face, gold glow from center left",
+      "title": "把一路交给他",
+      "set": "Chest level between two figures in same tight prison; large green fingers at right grip lantern handle, visitor at left braces gloved palms on a brass memory staff. A tiny bead of light links them",
+      "refs": [
+        81,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 83,
+      "key": "K083",
+      "name": "memoryship",
+      "shot": "S43",
+      "time": 145,
+      "pose": "the familiar three mint beads about to reach tiny operator, projector haze on knuckles",
+      "camera": "track with mint pulse to right in projected space, green and gold side light",
+      "title": "记忆中的接收",
+      "set": "View past the edge of the Prisoner's long hand and lantern in dark cell. Inside a translucent cone suspended above staff, a small luminous diorama of the SAME Y-window bridge and Nomai at left. Fine floating mint and gold dust marks this as a memory",
+      "refs": [
+        27,
+        80,
+        "P"
+      ]
+    },
+    {
+      "id": 84,
+      "key": "K084",
+      "name": "memoryship",
+      "shot": "S43",
+      "time": 148.5,
+      "pose": "operator catches light over brass desk, turning upward as halo spreads over long trembling fingers outside the diorama",
+      "camera": "track with mint pulse to right in projected space, green and gold side light",
+      "title": "记忆中的接收",
+      "set": "View past the edge of the Prisoner's long hand and lantern in dark cell. Inside a translucent cone suspended above staff, a small luminous diorama of the SAME Y-window bridge and Nomai at left. Fine floating mint and gold dust marks this as a memory",
+      "refs": [
+        83,
+        "P"
+      ]
+    },
+    {
+      "id": 85,
+      "key": "K085",
+      "name": "memoryline",
+      "shot": "S44",
+      "time": 148.5,
+      "pose": "younger hands about to receive the golden tool from elder, three beads suspended above",
+      "camera": "move gently right at finger height, gold reflection below",
+      "title": "记忆中的传承",
+      "set": "In this same translucent memory beam above open hands in cell, illuminated miniature Nomai workshop with three-eyed bust, two generations in robes and probe orbit high overhead. Vault wall behind in darkness",
+      "refs": [
+        39,
+        80,
+        "N"
+      ]
+    },
+    {
+      "id": 86,
+      "key": "K086",
+      "name": "memoryline",
+      "shot": "S44",
+      "time": 152,
+      "pose": "tool passes, little golden probe launches over their tiny heads, motes of gold travel over the real lantern rim in foreground",
+      "camera": "move gently right at finger height, gold reflection below",
+      "title": "记忆中的传承",
+      "set": "In this same translucent memory beam above open hands in cell, illuminated miniature Nomai workshop with three-eyed bust, two generations in robes and probe orbit high overhead. Vault wall behind in darkness",
+      "refs": [
+        85,
+        "N"
+      ]
+    },
+    {
+      "id": 87,
+      "key": "K087",
+      "name": "memoryhome",
+      "shot": "S45",
+      "time": 152,
+      "pose": "small visitor at the unfinished blue spiral with scanner angled down, doorway distant",
+      "camera": "advance with projected figure toward center, orange meets mint rim",
+      "title": "记忆中的来路",
+      "set": "In the tapering projection cone before dark carved cell wall, miniature suited visitor following a spiral trail from ruins past a warm timber hearth up to a tiny exact pointed doorway. Foreground tips of long fingers and warm lantern",
+      "refs": [
+        66,
+        80,
+        "A"
+      ]
+    },
+    {
+      "id": 88,
+      "key": "K088",
+      "name": "memoryhome",
+      "shot": "S45",
+      "time": 155.5,
+      "pose": "figure reaches the three dark seals and raises an orange light, familiar silhouette repeated on glowing palm, background goes dark",
+      "camera": "advance with projected figure toward center, orange meets mint rim",
+      "title": "记忆中的来路",
+      "set": "In the tapering projection cone before dark carved cell wall, miniature suited visitor following a spiral trail from ruins past a warm timber hearth up to a tiny exact pointed doorway. Foreground tips of long fingers and warm lantern",
+      "refs": [
+        87,
+        "A"
+      ]
+    },
+    {
+      "id": 89,
+      "key": "K089",
+      "name": "answer",
+      "shot": "S46",
+      "time": 155.5,
+      "pose": "lowered eyes narrowed toward grip, neck bent and shoulders pulled in, white knuckles under feathers, bead approaching",
+      "camera": "固定中近景，提灯与三角楣稳定，视线向左上，薄金光照亮眉羽",
+      "title": "认出那道信号",
+      "set": "Intimate frontal medium close-up in that wooden vault. Only one broken-antler Prisoner centered a little right, seated, lowered head and tense feather brows, star lantern handle clamped in hand at lower center, sliver of small gold visor on far left, both antlers fully in frame, shallow focus. Three mint beads echoed in pale eyes",
+      "refs": [
+        80,
+        "P"
+      ]
+    },
+    {
+      "id": 90,
+      "key": "K090",
+      "name": "answer",
+      "shot": "S46",
+      "time": 159.5,
+      "pose": "gaze halfway up toward left, eyes widening, brow plumes lift unevenly in disbelief, fingers part a fraction on handle, chest expanding, head still moving upward",
+      "camera": "固定中近景，提灯与三角楣稳定，视线向左上，薄金光照亮眉羽",
+      "title": "认出那道信号",
+      "set": "Intimate frontal medium close-up in that wooden vault. Only one broken-antler Prisoner centered a little right, seated, lowered head and tense feather brows, star lantern handle clamped in hand at lower center, sliver of small gold visor on far left, both antlers fully in frame, shallow focus. Three mint beads echoed in pale eyes",
+      "refs": [
+        89,
+        "P"
+      ]
+    },
+    {
+      "id": 91,
+      "key": "K091",
+      "name": "answer",
+      "shot": "S47",
+      "time": 163.5,
+      "pose": "neck straightens suddenly and recoils a little with a deep inhalation, eyes fully open, lashes shining, shoulders shake and free hand rises against chest, grip loosening, brows high in wonder",
+      "camera": "从固定景别接入极轻微前移再收住，金光从左侧掠过眉羽",
+      "title": "终于知道有人听见",
+      "set": "same frontal medium close view in wood cell, single Prisoner with lantern handle, visor sliver left. Reflections of mint beads spread to stars of gold and orange",
+      "refs": [
+        90,
+        "P"
+      ]
+    },
+    {
+      "id": 92,
+      "key": "K092",
+      "name": "stars",
+      "shot": "S48",
+      "time": 163.5,
+      "pose": "hands very close together sheltering the three small beads above the lantern",
+      "camera": "lift only a little, macro, the hands remain at opposite sides, lit by the expanding miniature star field",
+      "title": "掌心星海",
+      "set": "Extreme detail on the same two feathered hands only. The upper hand enters from upper right, lower hand from lower left. Timber wall in soft darkness. No faces in shot. A real projection expands between the hands",
+      "refs": [
+        82,
+        86,
+        "P"
+      ]
+    },
+    {
+      "id": 93,
+      "key": "K093",
+      "name": "stars",
+      "shot": "S48",
+      "time": 167,
+      "pose": "long fingers open apart revealing entire projected star sea between two palms, light travels across skin and wooden bands",
+      "camera": "lift only a little, macro, the hands remain at opposite sides, lit by the expanding miniature star field",
+      "title": "掌心星海",
+      "set": "Extreme detail on the same two feathered hands only. The upper hand enters from upper right, lower hand from lower left. Timber wall in soft darkness. No faces in shot. A real projection expands between the hands",
+      "refs": [
+        92,
+        "P"
+      ]
+    },
+    {
+      "id": 94,
+      "key": "K094",
+      "name": "release",
+      "shot": "S49",
+      "time": 167,
+      "pose": "breath caught, free hand reaching to chest, neck high in astonishment and eyes bright, shoulders taut",
+      "camera": "give room by slight dolly back, saturated gold falling to cool teal",
+      "title": "压抑后的释放",
+      "set": "Return to the very same broken-antler face in tight vault, lantern securely supported by lap and one hand. Luminous watery eyes, subtle small feather beak. Shadow of tiny projection stars",
+      "refs": [
+        91,
+        "P"
+      ]
+    },
+    {
+      "id": 95,
+      "key": "K095",
+      "name": "release",
+      "shot": "S49",
+      "time": 170.5,
+      "pose": "shoulders collapse with a shuddering exhale, head bows to lantern, eyes squeezed closed, brow feathers fold and long free fingers press over heart, mantle falls after body",
+      "camera": "give room by slight dolly back, saturated gold falling to cool teal",
+      "title": "压抑后的释放",
+      "set": "Return to the very same broken-antler face in tight vault, lantern securely supported by lap and one hand. Luminous watery eyes, subtle small feather beak. Shadow of tiny projection stars",
+      "refs": [
+        94,
+        "P"
+      ]
+    },
+    {
+      "id": 96,
+      "key": "K096",
+      "name": "palms",
+      "shot": "S50",
+      "time": 170.5,
+      "pose": "long fingertips trembling over upturned padded glove, spark field bright",
+      "camera": "descend with hand and settle, amber from palm meets teal side",
+      "title": "两双手",
+      "set": "Extreme detail only. Long fingers of one hand entering from upper right touch one padded glove entering from lower left. Miniature galaxy fades to a mote. Do not cut away to faces.",
+      "refs": [
+        82,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 97,
+      "key": "K097",
+      "name": "palms",
+      "shot": "S50",
+      "time": 174,
+      "pose": "fingers settle gently into the open gloved palm under their own weight, stars dwindle to one warm bead, wood grain returns",
+      "camera": "descend with hand and settle, amber from palm meets teal side",
+      "title": "两双手",
+      "set": "Extreme detail only. Long fingers of one hand entering from upper right touch one padded glove entering from lower left. Miniature galaxy fades to a mote. Do not cut away to faces.",
+      "refs": [
+        96,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 98,
+      "key": "K098",
+      "name": "regard",
+      "shot": "S51",
+      "time": 174,
+      "pose": "feathered head still bowed recovering breath, visitor patiently inclined",
+      "camera": "ease backward past dark timber edges, gold reflection fades leaving mint rim",
+      "title": "凝望",
+      "set": "Close two-shot in narrow vault, visitor on left angled right, much taller Prisoner now seated on right at same eye level. Hands still joined and lantern secure on lap",
+      "refs": [
+        80,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 99,
+      "key": "K099",
+      "name": "regard",
+      "shot": "S51",
+      "time": 178,
+      "pose": "pale eyes rise to meet mirrored gold visor, brows soften, both nod almost imperceptibly, quiet silhouettes and one last firefly",
+      "camera": "ease backward past dark timber edges, gold reflection fades leaving mint rim",
+      "title": "凝望",
+      "set": "Close two-shot in narrow vault, visitor on left angled right, much taller Prisoner now seated on right at same eye level. Hands still joined and lantern secure on lap",
+      "refs": [
+        98,
+        "P",
+        "A"
+      ]
+    },
+    {
+      "id": 100,
+      "key": "K100",
+      "name": "giant",
+      "shot": "S52",
+      "time": 178,
+      "pose": "visitor drifting down through green specks draws knees up, helmet angled to faint gold instrument",
+      "camera": "track down and right with bubbles going up, soft emerald overhead",
+      "title": "深巨星水下",
+      "set": "Inside a deep emerald ocean below a swirling storm planet. Giant jellyfish and curved lightning barrier far above. Suited Hatchling tethered to dark gold probe tracking module below",
+      "refs": [
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 101,
+      "key": "K101",
+      "name": "giant",
+      "shot": "S52",
+      "time": 182,
+      "pose": "boots settle on module rail, one glove catches handle, porthole glows invitingly",
+      "camera": "track down and right with bubbles going up, soft emerald overhead",
+      "title": "深巨星水下",
+      "set": "Inside a deep emerald ocean below a swirling storm planet. Giant jellyfish and curved lightning barrier far above. Suited Hatchling tethered to dark gold probe tracking module below",
+      "refs": [
+        100,
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 102,
+      "key": "K102",
+      "name": "display",
+      "shot": "S53",
+      "time": 182,
+      "pose": "gloved fingers begin turning the control under panel, right edge of wrist rotates toward us",
+      "camera": "fixed square to display for precision, warm light rises from below",
+      "title": "终点的三组路径",
+      "set": "Front-on tracking module instrument in ocean. Match earlier dark coordinate reading glass. Wide blank flat midnight blue rectangular glass plate occupies centered middle 60 percent of picture inside gold rim, straight on, visitors visor edge at far left and glove below, green water in outer corners",
+      "refs": [
+        68,
+        101,
+        "A"
+      ]
+    },
+    {
+      "id": 103,
+      "key": "K103",
+      "name": "display",
+      "shot": "S53",
+      "time": 185.5,
+      "pose": "glove finishes turning, eases grip and pulls back a fraction, blue pinpoint follows a clockwise arc around the rim to upper right and teal reflections roll over visor. No writing or obstructions on flat blank glass",
+      "camera": "fixed square to display for precision, warm light rises from below",
+      "title": "终点的三组路径",
+      "set": "Front-on tracking module instrument in ocean. Match earlier dark coordinate reading glass. Wide blank flat midnight blue rectangular glass plate occupies centered middle 60 percent of picture inside gold rim, straight on, visitors visor edge at far left and glove below, green water in outer corners",
+      "refs": [
+        102,
+        "A"
+      ]
+    },
+    {
+      "id": 104,
+      "key": "K104",
+      "name": "reach",
+      "shot": "S54",
+      "time": 185.5,
+      "pose": "the two separated hands open, palms approaching handles. Wrist angle adjusts independently",
+      "camera": "first person, shift a few centimeters toward core while bracing, cool violet from center lights both palms",
+      "title": "两手握紧把柄",
+      "set": "First-person view of the astronaut, two ochre sleeves from bottom corners ending in two thick black gloves. The glass hourglass with two upright gold handgrips is locked into the brass mount in the center. Behind it are gold masks. No other hands or people.",
+      "refs": [
+        41,
+        "A"
+      ]
+    },
+    {
+      "id": 105,
+      "key": "K105",
+      "name": "reach",
+      "shot": "S54",
+      "time": 188.5,
+      "pose": "both gloves close firmly on corresponding handles, thumbs oppose the fingers, elbows draw slightly inward as stops release. Hands stay in contact",
+      "camera": "first person, shift a few centimeters toward core while bracing, cool violet from center lights both palms",
+      "title": "两手握紧把柄",
+      "set": "First-person view of the astronaut, two ochre sleeves from bottom corners ending in two thick black gloves. The glass hourglass with two upright gold handgrips is locked into the brass mount in the center. Behind it are gold masks. No other hands or people.",
+      "refs": [
+        104,
+        "A"
+      ]
+    },
+    {
+      "id": 106,
+      "key": "K106",
+      "name": "take",
+      "shot": "S55",
+      "time": 188.5,
+      "pose": "both grips locked inside mittens, knees flexed and shoulders bear weight of core in open clamps",
+      "camera": "track backward with load, remaining light from carried core",
+      "title": "取出跃迁核心",
+      "set": "Identical hourglass with dark and white orb and brass handles in the mask chamber, same visitor left, socket at right",
+      "refs": [
+        105,
+        "A"
+      ]
+    },
+    {
+      "id": 107,
+      "key": "K107",
+      "name": "take",
+      "shot": "S55",
+      "time": 192,
+      "pose": "core slides entirely up and out toward left at constant physical scale, visitor steps back to counterbalance, pulls it against torso with both hands. Empty pedestal, masks go dim.",
+      "camera": "track backward with load, remaining light from carried core",
+      "title": "取出跃迁核心",
+      "set": "Identical hourglass with dark and white orb and brass handles in the mask chamber, same visitor left, socket at right",
+      "refs": [
+        106,
+        "A"
+      ]
+    },
+    {
+      "id": 108,
+      "key": "K108",
+      "name": "return",
+      "shot": "S56",
+      "time": 192,
+      "pose": "tiny explorer floating left of breach body extended toward torn rib",
+      "camera": "follow through dark forked thorn foreground toward breach, cold blue above",
+      "title": "重返黑棘",
+      "set": "The same dead ivory fork Vessel with large port-side V gash below Y window and thorn penetrating it. White dimensional fog. One tiny suited traveler with bright core among the trunk-sized roots",
+      "refs": [
+        31,
+        "A"
+      ]
+    },
+    {
+      "id": 109,
+      "key": "K109",
+      "name": "return",
+      "shot": "S56",
+      "time": 195.5,
+      "pose": "explorer jets into open V, legs lagging after torso, white light rakes torn brass pieces",
+      "camera": "follow through dark forked thorn foreground toward breach, cold blue above",
+      "title": "重返黑棘",
+      "set": "The same dead ivory fork Vessel with large port-side V gash below Y window and thorn penetrating it. White dimensional fog. One tiny suited traveler with bright core among the trunk-sized roots",
+      "refs": [
+        108,
+        "A"
+      ]
+    },
+    {
+      "id": 110,
+      "key": "K110",
+      "name": "repair",
+      "shot": "S57",
+      "time": 195.5,
+      "pose": "torso leans in with weight over front boot, core vertical a few inches short of matching socket",
+      "camera": "short move left following core, violet rises from contact",
+      "title": "填补空位",
+      "set": "Abandoned Vessel bridge, ruined Y window and left brass diamond, dormant split horseshoe. Empty narrow cradle in center. Suited visitor holds matching opposed-orb hourglass by its two brass grips",
+      "refs": [
+        27,
+        107,
+        "A"
+      ]
+    },
+    {
+      "id": 111,
+      "key": "K111",
+      "name": "repair",
+      "shot": "S57",
+      "time": 199,
+      "pose": "hourglass slides home, clamps close on it, fingers release, brass contact rings relight toward the desk",
+      "camera": "short move left following core, violet rises from contact",
+      "title": "填补空位",
+      "set": "Abandoned Vessel bridge, ruined Y window and left brass diamond, dormant split horseshoe. Empty narrow cradle in center. Suited visitor holds matching opposed-orb hourglass by its two brass grips",
+      "refs": [
+        110,
+        "A"
+      ]
+    },
+    {
+      "id": 112,
+      "key": "K112",
+      "name": "returnbridge",
+      "shot": "S58",
+      "time": 199,
+      "pose": "operator spot at left of console still empty, visitor just rising alongside core socket",
+      "camera": "repeat slow move over left shoulder from reception, new amber from below",
+      "title": "当初的位置",
+      "set": "Exact same bridge composition centered on tall Y window, suspended diamond at left, old damage and black thorn fog beyond, empty except for one small Hearthian in gold helmet, horseshoe control desk",
+      "refs": [
+        27,
+        111,
+        "A"
+      ]
+    },
+    {
+      "id": 113,
+      "key": "K113",
+      "name": "returnbridge",
+      "shot": "S58",
+      "time": 202.5,
+      "pose": "visitor steps into exact old operator position on left and turns toward console, guidance globe glows alive",
+      "camera": "repeat slow move over left shoulder from reception, new amber from below",
+      "title": "当初的位置",
+      "set": "Exact same bridge composition centered on tall Y window, suspended diamond at left, old damage and black thorn fog beyond, empty except for one small Hearthian in gold helmet, horseshoe control desk",
+      "refs": [
+        112,
+        "A"
+      ]
+    },
+    {
+      "id": 114,
+      "key": "K114",
+      "name": "input",
+      "shot": "S59",
+      "time": 202.5,
+      "pose": "gloved index on leftmost control below glass, other fingers curled securely",
+      "camera": "locked camera square to display, gold leading edge and violet back wall",
+      "title": "三组路径输入",
+      "set": "Matching frontal close-up of Vessel console with broad empty dark flat blue glass centered occupying 60 percent of picture, fine gold rim. Three small recessed selectors on rail along lower edge below display. Thick padded glove from bottom left, old Y in background. All marks added in post",
+      "refs": [
+        103,
+        113,
+        "A"
+      ]
+    },
+    {
+      "id": 115,
+      "key": "K115",
+      "name": "input",
+      "shot": "S59",
+      "time": 206.5,
+      "pose": "glove has traced lower rail to the rightmost control and pressed it, warm halo runs along border, glass empty for optical insert",
+      "camera": "locked camera square to display, gold leading edge and violet back wall",
+      "title": "三组路径输入",
+      "set": "Matching frontal close-up of Vessel console with broad empty dark flat blue glass centered occupying 60 percent of picture, fine gold rim. Three small recessed selectors on rail along lower edge below display. Thick padded glove from bottom left, old Y in background. All marks added in post",
+      "refs": [
+        114,
+        "A"
+      ]
+    },
+    {
+      "id": 116,
+      "key": "K116",
+      "name": "again",
+      "shot": "S60",
+      "time": 206.5,
+      "pose": "glove gripping the same glowing amber orb, visor lifted",
+      "camera": "repeat original forward rush toward Y, violet reflections from front",
+      "title": "第二次跃迁",
+      "set": "Same Y bridge and gold diamond, single suited operator left of frame standing in exact position of former Nomai, black thorn outside",
+      "refs": [
+        29,
+        113,
+        "A"
+      ]
+    },
+    {
+      "id": 117,
+      "key": "K117",
+      "name": "again",
+      "shot": "S60",
+      "time": 209.5,
+      "pose": "orb pushed forward to stop, black gravity well blooms beyond Y window, one figure leans backward with acceleration",
+      "camera": "repeat original forward rush toward Y, violet reflections from front",
+      "title": "第二次跃迁",
+      "set": "Same Y bridge and gold diamond, single suited operator left of frame standing in exact position of former Nomai, black thorn outside",
+      "refs": [
+        116,
+        "A"
+      ]
+    },
+    {
+      "id": 118,
+      "key": "K118",
+      "name": "arrive",
+      "shot": "S61",
+      "time": 209.5,
+      "pose": "the last streaks of travel peeling away as the storm globe appears outside, steady hands braced",
+      "camera": "float toward window easing softly, blue light above",
+      "title": "迟了二十八万年的抵达",
+      "set": "Same old scarred bridge looking through Y shaped window and raised golden rails. Single suited visitor back to us under huge glass. Violet storm planet and great branching iris beyond",
+      "refs": [
+        113,
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 119,
+      "key": "K119",
+      "name": "arrive",
+      "shot": "S61",
+      "time": 213,
+      "pose": "globe emerges clear surrounded by great cosmic iris and violet lightning, small visitor straightens and opens both hands",
+      "camera": "float toward window easing softly, blue light above",
+      "title": "迟了二十八万年的抵达",
+      "set": "Same old scarred bridge looking through Y shaped window and raised golden rails. Single suited visitor back to us under huge glass. Violet storm planet and great branching iris beyond",
+      "refs": [
+        118,
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 120,
+      "key": "K120",
+      "name": "gate",
+      "shot": "S62",
+      "time": 213,
+      "pose": "visitor about to cross threshold, dust around one planted foot",
+      "camera": "rise behind the traveler up to rock lintel, rim light violet overhead",
+      "title": "只有一人",
+      "set": "Indigo rock desert, immense split rock arch in foreground. Only one tiny gold-visored figure walking from lower center into the arch. Above a black cosmic vortex fringed in violet branching lightning. Planet's horizon arcs into darkness",
+      "refs": [
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 121,
+      "key": "K121",
+      "name": "gate",
+      "shot": "S62",
+      "time": 216.5,
+      "pose": "figure past lintel, reaches up and tips head, sparks climbing from the ground, iris expanding overhead",
+      "camera": "rise behind the traveler up to rock lintel, rim light violet overhead",
+      "title": "只有一人",
+      "set": "Indigo rock desert, immense split rock arch in foreground. Only one tiny gold-visored figure walking from lower center into the arch. Above a black cosmic vortex fringed in violet branching lightning. Planet's horizon arcs into darkness",
+      "refs": [
+        120,
+        "A",
+        "Y"
+      ]
+    },
+    {
+      "id": 122,
+      "key": "K122",
+      "name": "above",
+      "shot": "S63",
+      "time": 216.5,
+      "pose": "foreground arch low, vortex opens directly over person, dust rising",
+      "camera": "soar upward over arch and into vortex without spin, violet gives way to orange",
+      "title": "越过岩门",
+      "set": "Same arch seen from just higher with person almost invisible under it, great deep black Eye at zenith with flickering violet lightning and innumerable violet branches",
+      "refs": [
+        121,
+        "Y"
+      ]
+    },
+    {
+      "id": 123,
+      "key": "K123",
+      "name": "above",
+      "shot": "S63",
+      "time": 220,
+      "pose": "camera clears lintel, storm bends inward and one orange spark shines inside immense dark iris",
+      "camera": "soar upward over arch and into vortex without spin, violet gives way to orange",
+      "title": "越过岩门",
+      "set": "Same arch seen from just higher with person almost invisible under it, great deep black Eye at zenith with flickering violet lightning and innumerable violet branches",
+      "refs": [
+        122,
+        "Y"
+      ]
+    },
+    {
+      "id": 124,
+      "key": "K124",
+      "name": "drum",
+      "shot": "S64",
+      "time": 220,
+      "pose": "one hand raised in preparation and other on drum rim",
+      "camera": "move sideways with tiny rocking body, fire uplight left",
+      "title": "第一下鼓声",
+      "set": "First person memory by an orange fire on pine logs in a void of stars, intimate angle on tiny seated traveler in red domed space helmet and padded fabric suit, both short gloved hands directly over a taut round travel drum strapped across knees, coals in foreground",
+      "refs": [
+        "A"
+      ]
+    },
+    {
+      "id": 125,
+      "key": "K125",
+      "name": "drum",
+      "shot": "S64",
+      "time": 222.75,
+      "pose": "right hand lands on membrane as left rises for following soft stroke, wrists relax, helmet dips forward to beat",
+      "camera": "move sideways with tiny rocking body, fire uplight left",
+      "title": "第一下鼓声",
+      "set": "First person memory by an orange fire on pine logs in a void of stars, intimate angle on tiny seated traveler in red domed space helmet and padded fabric suit, both short gloved hands directly over a taut round travel drum strapped across knees, coals in foreground",
+      "refs": [
+        124,
+        "A"
+      ]
+    },
+    {
+      "id": 126,
+      "key": "K126",
+      "name": "banjo",
+      "shot": "S65",
+      "time": 222.75,
+      "pose": "right thumb and fingertips touch strings and prepare to pluck",
+      "camera": "track from banjo head to helmet, fire from lower right",
+      "title": "瑞拜克接入",
+      "set": "Same memory clearing. Broad seated traveler in patched canvas suit with yellow-black helmet, round white banjo on lap, left hand wrapped around fretboard and other hand next to bridge, low fire",
+      "refs": [
+        125,
+        "A"
+      ]
+    },
+    {
+      "id": 127,
+      "key": "K127",
+      "name": "banjo",
+      "shot": "S65",
+      "time": 225.625,
+      "pose": "fingers pluck a rising figure while left changes chord along frets, shoulders lean into the groove",
+      "camera": "track from banjo head to helmet, fire from lower right",
+      "title": "瑞拜克接入",
+      "set": "Same memory clearing. Broad seated traveler in patched canvas suit with yellow-black helmet, round white banjo on lap, left hand wrapped around fretboard and other hand next to bridge, low fire",
+      "refs": [
+        126,
+        "A"
+      ]
+    },
+    {
+      "id": 128,
+      "key": "K128",
+      "name": "flute",
+      "shot": "S66",
+      "time": 225.625,
+      "pose": "flute lifted to lower lip as shoulders inhale",
+      "camera": "drift right across fire edge, warm left rim",
+      "title": "加布罗换气",
+      "set": "Seated blue Hearthian with relaxed shoulders in green padded gear, open helmet, long dark transverse flute supported across lip by both gloved hands, same starlit camp",
+      "refs": [
+        127,
+        "A",
+        "H"
+      ]
+    },
+    {
+      "id": 129,
+      "key": "K129",
+      "name": "flute",
+      "shot": "S66",
+      "time": 228.5,
+      "pose": "head tips, fingers alternately cover tone holes and shoulders subside on exhale",
+      "camera": "drift right across fire edge, warm left rim",
+      "title": "加布罗换气",
+      "set": "Seated blue Hearthian with relaxed shoulders in green padded gear, open helmet, long dark transverse flute supported across lip by both gloved hands, same starlit camp",
+      "refs": [
+        128,
+        "A",
+        "H"
+      ]
+    },
+    {
+      "id": 130,
+      "key": "K130",
+      "name": "reed",
+      "shot": "S67",
+      "time": 228.5,
+      "pose": "hands cupped loosely around harmonica as player leans into breath",
+      "camera": "short focus shift from sparks to hands, amber underlight",
+      "title": "费尔德斯巴",
+      "set": "Close on one blue four-eyed musician with orange open helmet, holding a small rectangular harmonica to lips. Other players outside frame.",
+      "refs": [
+        129,
+        "A",
+        "H"
+      ]
+    },
+    {
+      "id": 131,
+      "key": "K131",
+      "name": "reed",
+      "shot": "S67",
+      "time": 231.25,
+      "pose": "player rocks across instrument, fingers uncup a fraction, harmonica stays against lips, glancing to neighbor",
+      "camera": "short focus shift from sparks to hands, amber underlight",
+      "title": "费尔德斯巴",
+      "set": "Close on one blue four-eyed musician with orange open helmet, holding a small rectangular harmonica to lips. Other players outside frame.",
+      "refs": [
+        130,
+        "A",
+        "H"
+      ]
+    },
+    {
+      "id": 132,
+      "key": "K132",
+      "name": "whistle",
+      "shot": "S68",
+      "time": 231.25,
+      "pose": "eyes glance at neighbor, chin lifts and mouth purses to whistle",
+      "camera": "small rise toward face, fire underlight right",
+      "title": "埃斯科",
+      "set": "Older small blue freckled four-eyed Hearthian in a soft cap and faded brown vest seated at same fire, ears notched, hands folded on knees",
+      "refs": [
+        131,
+        "H",
+        "F"
+      ]
+    },
+    {
+      "id": 133,
+      "key": "K133",
+      "name": "whistle",
+      "shot": "S68",
+      "time": 234,
+      "pose": "gentle cheeks relax then form next whistle as one hand taps the knee",
+      "camera": "small rise toward face, fire underlight right",
+      "title": "埃斯科",
+      "set": "Older small blue freckled four-eyed Hearthian in a soft cap and faded brown vest seated at same fire, ears notched, hands folded on knees",
+      "refs": [
+        132,
+        "H",
+        "F"
+      ]
+    },
+    {
+      "id": 134,
+      "key": "K134",
+      "name": "piano",
+      "shot": "S69",
+      "time": 234,
+      "pose": "a free hand reaches down to ivory keys, shoulders round",
+      "camera": "slow track along keys from left, gold underlight",
+      "title": "所莱内姆加入",
+      "set": "Same camp, Solanum in three diamond mask seated facing viewer, staff propped at her left on screen right beside a low ancient stone keyboard of glowing chimes",
+      "refs": [
+        133,
+        "L"
+      ]
+    },
+    {
+      "id": 135,
+      "key": "K135",
+      "name": "piano",
+      "shot": "S69",
+      "time": 236.83333333333334,
+      "pose": "fingers depress a soft chord, three lenses tip toward neighbors as other hand lands on adjacent key",
+      "camera": "slow track along keys from left, gold underlight",
+      "title": "所莱内姆加入",
+      "set": "Same camp, Solanum in three diamond mask seated facing viewer, staff propped at her left on screen right beside a low ancient stone keyboard of glowing chimes",
+      "refs": [
+        134,
+        "L"
+      ]
+    },
+    {
+      "id": 136,
+      "key": "K136",
+      "name": "bow",
+      "shot": "S70",
+      "time": 236.83333333333334,
+      "pose": "bow hair contacts strings near heel, torso yielding forward, eyes down",
+      "camera": "small lateral slide with bow, orange from left and green lantern on ground",
+      "title": "幽禁者加入",
+      "set": "Same clearing. Seated broken-antler Prisoner with red patterned shawl facing camera, slim dark wooden vertical string instrument braced between knees, one hand on neck, other holds bow at frog crossing strings",
+      "refs": [
+        135,
+        "P"
+      ]
+    },
+    {
+      "id": 137,
+      "key": "K137",
+      "name": "bow",
+      "shot": "S70",
+      "time": 240,
+      "pose": "arm draws bow steadily to tip, curved fingers shift on neck, head lifts toward others",
+      "camera": "small lateral slide with bow, orange from left and green lantern on ground",
+      "title": "幽禁者加入",
+      "set": "Same clearing. Seated broken-antler Prisoner with red patterned shawl facing camera, slim dark wooden vertical string instrument braced between knees, one hand on neck, other holds bow at frog crossing strings",
+      "refs": [
+        136,
+        "P"
+      ]
+    },
+    {
+      "id": 138,
+      "key": "K138",
+      "name": "circle",
+      "shot": "S71",
+      "time": 240,
+      "pose": "all seven already playing, the bow moving inward, drum hand high, seated silhouettes well separated",
+      "camera": "very slow backward drift from center of circle at human eye height. Warm firelight bounces off every instrument",
+      "title": "七人合奏",
+      "set": "First-person wide view across fire in memory. Exactly seven separate seated players in one open horseshoe around small orange flames. Left to right red-helmet drummer, big yellow-helmet banjo, blue green-suited flute, blue orange-suited harmonica, old blue whistler, gold-mask Solanum playing stone keys, one broken-antler Prisoner bowing upright strings at right. Space between players. Midnight pine clearing, teal lantern, warm fire, stars",
+      "refs": [
+        137,
+        135,
+        125,
+        "H",
+        "A"
+      ]
+    },
+    {
+      "id": 139,
+      "key": "K139",
+      "name": "circle",
+      "shot": "S71",
+      "time": 244,
+      "pose": "bow goes outward, hand meets drum, heads glance toward each other, sparks start to spiral between seated musicians",
+      "camera": "very slow backward drift from center of circle at human eye height. Warm firelight bounces off every instrument",
+      "title": "七人合奏",
+      "set": "First-person wide view across fire in memory. Exactly seven separate seated players in one open horseshoe around small orange flames. Left to right red-helmet drummer, big yellow-helmet banjo, blue green-suited flute, blue orange-suited harmonica, old blue whistler, gold-mask Solanum playing stone keys, one broken-antler Prisoner bowing upright strings at right. Space between players. Midnight pine clearing, teal lantern, warm fire, stars",
+      "refs": [
+        138,
+        "H",
+        "A"
+      ]
+    },
+    {
+      "id": 140,
+      "key": "K140",
+      "name": "duet",
+      "shot": "S72",
+      "time": 244,
+      "pose": "short bow returning with elbow folding, Solanum's right hand held over keys",
+      "camera": "slide left behind orange embers, teal side and orange key",
+      "title": "眼神",
+      "set": "Same memory tighter on two seated guests at right side of fire circle. Gold masked keyboard player on left, broken-antler player on right with vertical fiddle between knees",
+      "refs": [
+        139,
+        137,
+        "L",
+        "P"
+      ]
+    },
+    {
+      "id": 141,
+      "key": "K141",
+      "name": "duet",
+      "shot": "S72",
+      "time": 248,
+      "pose": "bow reverses, both meet gaze at edge of plume, Solanum presses next chord and lamp glows",
+      "camera": "slide left behind orange embers, teal side and orange key",
+      "title": "眼神",
+      "set": "Same memory tighter on two seated guests at right side of fire circle. Gold masked keyboard player on left, broken-antler player on right with vertical fiddle between knees",
+      "refs": [
+        140,
+        "L",
+        "P"
+      ]
+    },
+    {
+      "id": 142,
+      "key": "K142",
+      "name": "friends",
+      "shot": "S73",
+      "time": 248,
+      "pose": "banjo player's hand begins downward roll, drum fingers lifting, flutist inhaling",
+      "camera": "slide right slowly following exchanged look, low orange",
+      "title": "节拍",
+      "set": "Same memory, seated red-helmet drum, big banjo and relaxed green flute players shoulder to shoulder seen over low coals",
+      "refs": [
+        139,
+        127,
+        129
+      ]
+    },
+    {
+      "id": 143,
+      "key": "K143",
+      "name": "friends",
+      "shot": "S73",
+      "time": 252,
+      "pose": "banjo hand rebounds, drummer alternates hand and flutist tilts toward the banjo with lips still at flute",
+      "camera": "slide right slowly following exchanged look, low orange",
+      "title": "节拍",
+      "set": "Same memory, seated red-helmet drum, big banjo and relaxed green flute players shoulder to shoulder seen over low coals",
+      "refs": [
+        142
+      ]
+    },
+    {
+      "id": 144,
+      "key": "K144",
+      "name": "wide",
+      "shot": "S74",
+      "time": 252,
+      "pose": "music swelling, seven separate figures changing bowing and finger positions around central fire",
+      "camera": "slow dolly backward already underway, green and orange reflections from fire",
+      "title": "最后一次回应",
+      "set": "Same seven seated musicians with same positions and instruments around the fire in a small clearing, penumbra of pine trunks, overhead constellations flare. An observer's point of view, no eighth person",
+      "refs": [
+        139,
+        "P",
+        "L"
+      ]
+    },
+    {
+      "id": 145,
+      "key": "K145",
+      "name": "wide",
+      "shot": "S74",
+      "time": 256,
+      "pose": "fire grows, bow lifts slightly after chord and returns, stream of turquoise and amber sparks converges toward sky",
+      "camera": "slow dolly backward already underway, green and orange reflections from fire",
+      "title": "最后一次回应",
+      "set": "Same seven seated musicians with same positions and instruments around the fire in a small clearing, penumbra of pine trunks, overhead constellations flare. An observer's point of view, no eighth person",
+      "refs": [
+        144,
+        "P",
+        "L"
+      ]
+    },
+    {
+      "id": 146,
+      "key": "K146",
+      "name": "wide",
+      "shot": "S75",
+      "time": 260.25,
+      "pose": "the seven players much smaller with orange fire still visible beneath a broad glowing stream of stars and hanging pine branches",
+      "camera": "continue retreat through pines and rise a little, fire below and dark indigo rim",
+      "title": "拉远",
+      "set": "Same clearing now smaller, same seven silhouettes playing continuously and tiny sparks spiraling into rough arms of a galaxy high over the fire",
+      "refs": [
+        145
+      ]
+    },
+    {
+      "id": 147,
+      "key": "K147",
+      "name": "ember",
+      "shot": "S76",
+      "time": 260.25,
+      "pose": "small campfire is brightest point far beneath rising sparks",
+      "camera": "drift upward amidst slowly accelerating embers, warm key centered",
+      "title": "火星成星群",
+      "set": "Extremely wide overhead from same retreat, faint forest island containing tiny arc of musicians. Nearer orange embers mix with mint and gold lights. Dark sky swept diagonally by swirling stardust",
+      "refs": [
+        146,
+        "Y"
+      ]
+    },
+    {
+      "id": 148,
+      "key": "K148",
+      "name": "ember",
+      "shot": "S76",
+      "time": 264.75,
+      "pose": "sparks drawn toward one pearl of light surrounded by spiral stellar dust, camp reduced to an amber pinprick",
+      "camera": "drift upward amidst slowly accelerating embers, warm key centered",
+      "title": "火星成星群",
+      "set": "Extremely wide overhead from same retreat, faint forest island containing tiny arc of musicians. Nearer orange embers mix with mint and gold lights. Dark sky swept diagonally by swirling stardust",
+      "refs": [
+        147,
+        "Y"
+      ]
+    },
+    {
+      "id": 149,
+      "key": "K149",
+      "name": "born",
+      "shot": "S77",
+      "time": 264.75,
+      "pose": "macro view inside the incandescent pearl, cinders flying inward, near black edges framing the compressed molten center",
+      "camera": "back away as the newborn wave expands, radiant center",
+      "title": "第一束光",
+      "set": "Cosmic scale empty midnight sky strewn with warm scattering grains, single pearl centered at confluence of mint, purple and amber tendrils",
+      "refs": [
+        148,
+        "Y"
+      ]
+    },
+    {
+      "id": 150,
+      "key": "K150",
+      "name": "born",
+      "shot": "S77",
+      "time": 268.5,
+      "pose": "first golden light erupts in a thin expanding sphere of thousands of stars, dark corners retained and fine rays escaping",
+      "camera": "back away as the newborn wave expands, radiant center",
+      "title": "第一束光",
+      "set": "Cosmic scale empty midnight sky strewn with warm scattering grains, single pearl centered at confluence of mint, purple and amber tendrils",
+      "refs": [
+        149,
+        "Y"
+      ]
+    },
+    {
+      "id": 151,
+      "key": "K151",
+      "name": "galaxy",
+      "shot": "S78",
+      "time": 268.5,
+      "pose": "orange filaments still streaming out in slender arms",
+      "camera": "slow rising drift across dense right edge, low amber glow",
+      "title": "新的星海",
+      "set": "Single new spiral galaxy formed of those fine stars, seen obliquely above indigo dust. Thin gold shock ring crosses a family of newborn suns. Dark clear negative space at left",
+      "refs": [
+        150,
+        "Y"
+      ]
+    },
+    {
+      "id": 152,
+      "key": "K152",
+      "name": "galaxy",
+      "shot": "S78",
+      "time": 272.5,
+      "pose": "stars ignite along expanding gold arm one after another, luminous dust coalesces to planets at right",
+      "camera": "slow rising drift across dense right edge, low amber glow",
+      "title": "新的星海",
+      "set": "Single new spiral galaxy formed of those fine stars, seen obliquely above indigo dust. Thin gold shock ring crosses a family of newborn suns. Dark clear negative space at left",
+      "refs": [
+        151,
+        "Y"
+      ]
+    },
+    {
+      "id": 153,
+      "key": "K153",
+      "name": "dawn",
+      "shot": "S79",
+      "time": 272.5,
+      "pose": "distant first sun just touches serrated horizon, faint ripples on water",
+      "camera": "very slow approach to water at original lake angle, bright from right",
+      "title": "另一片天",
+      "set": "A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits",
+      "refs": [
+        152,
+        "Y"
+      ]
+    },
+    {
+      "id": 154,
+      "key": "K154",
+      "name": "dawn",
+      "shot": "S79",
+      "time": 276.5,
+      "pose": "gold rays reach shore and run across pine tops, one crimson firefly drifts into view and settles above the lake",
+      "camera": "very slow approach to water at original lake angle, bright from right",
+      "title": "另一片天",
+      "set": "A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits",
+      "refs": [
+        153,
+        "Y"
+      ]
+    },
+    {
+      "id": 155,
+      "key": "K155",
+      "name": "dawn",
+      "shot": "S80",
+      "time": 280,
+      "pose": "one last mote touches the reflection, sending three concentric small golden ripples into the dawn, filaments of sunlight illuminate mist still moving",
+      "camera": "continue near water and ease to rest on widening ripples, gold from right",
+      "title": "回应",
+      "set": "Same wide valley and new ringed world reflected in the lake, several soft golden motes near water",
+      "refs": [
+        154,
+        "Y"
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "shot": "S01",
+      "name": "lake",
+      "join": false,
+      "title": "星下的第一声",
+      "a": 0,
+      "b": 4,
+      "from": "one long-fingered hand balances the telescope, head bent, first glint in the glass, calm mirror water",
+      "to": "head rises following three clear pulses to upper right, fingers grip the rim, a concentric ripple crosses the reflected rings",
+      "camera": "slow track right at water level, turquoise rim from sky right",
+      "sound": "water",
+      "set": "On a moon, misty spruce valley and still lake under a vast apricot ringed planet reflected in water. On left third a tall twin-antler resident at a wooden telescope facing right, above right tree line a tiny violet branching iris with three trailing mint beads",
+      "k1": "K000",
+      "k2": "K001"
+    },
+    {
+      "shot": "S02",
+      "name": "forest",
+      "join": false,
+      "title": "耗尽的森林",
+      "a": 4,
+      "b": 7.5,
+      "from": "the last pine has begun falling to the right and the worker pulls a hoist rope",
+      "to": "the log swings clear to the right on the taut cable, revealing the barren valley and completed ring, worker leans back",
+      "camera": "tilt up from sap rings toward ship, raking amber light right",
+      "sound": "timber",
+      "set": "Same moon, low stump in foreground, hundreds of newly cut stumps leading up to construction gantries and the towering wooden and black metal ring habitat, copper sail vanes within a circular outer rim. One antlered worker handles the final log on a cable",
+      "k1": "K002",
+      "k2": "K003"
+    },
+    {
+      "shot": "S03",
+      "name": "stranger",
+      "join": false,
+      "title": "漂走的家园",
+      "a": 7.5,
+      "b": 11.5,
+      "from": "vanes edge-on and closed, habitat rising just above the moon",
+      "to": "vanes flare open catching green light, ship drifts right on a diagonal toward a thin streak of light, moon recedes",
+      "camera": "follow laterally past falling ice parallax, backlit right",
+      "sound": "sail",
+      "set": "Orbital wide vista of that colossal black ring ship, inner forest band and square copper sun sails. Tiny skeletal structures and the deforested moon below, soft ringed giant far behind",
+      "k1": "K004",
+      "k2": "K005"
+    },
+    {
+      "shot": "S04",
+      "name": "vision",
+      "join": false,
+      "title": "看见了尽头",
+      "a": 11.5,
+      "b": 15.5,
+      "from": "first resident reaches long fingers into image of small living worlds, second watches",
+      "to": "little projected stars burn away into cold ash in the lens, first recoils, second covers face and ducks, room dims",
+      "camera": "creep toward their profiles then rack focus to ash, light from lens below right",
+      "sound": "project",
+      "set": "Dark circular timber observatory inside ring ship. Two tall owl residents with intact antlers lean in from left over a slanted green projection lens. A luminous miniature solar system hangs in its cone of light, a violet branching iris beyond",
+      "k1": "K006",
+      "k2": "K007"
+    },
+    {
+      "shot": "S05",
+      "name": "screen",
+      "join": false,
+      "title": "蒙住信号",
+      "a": 15.5,
+      "b": 18.5,
+      "from": "wide gap in wooden crescent shutters shows the iris transmitting ripples",
+      "to": "the last three beads fade completely out as the shutter closes to a thin emerald edge, absolute signal silence",
+      "camera": "close past foreground rim leftward, cold green edge from right",
+      "sound": "iris",
+      "set": "Deep indigo space, a tiny violet branching iris high on right, a dark segmented circular signal blocking satellite between it and camera. Three mint beads traveling diagonally left across the field are the signal",
+      "k1": "K008",
+      "k2": "K009"
+    },
+    {
+      "shot": "S06",
+      "name": "sleep",
+      "join": false,
+      "title": "借火入梦",
+      "a": 18.5,
+      "b": 22.5,
+      "from": "twin-antler figures facing the fire bring lanterns in against their chests, eyes still open",
+      "to": "torsos sink into chairs at slightly different times, eyes close, emerald tongues connect their lanterns to fire and distant wooded river becomes visible through the light",
+      "camera": "drift clockwise from low right to left, center fire uplight",
+      "sound": "dream",
+      "set": "A subterranean circular lodge with a green campfire, reclining carved wood chairs. Tall long-neck owl residents at varying angles holding peculiar dark metal lanterns. At left the broken-antler Prisoner is in his chair",
+      "k1": "K010",
+      "k2": "K011"
+    },
+    {
+      "shot": "S07",
+      "name": "dream",
+      "join": false,
+      "title": "失去的故乡",
+      "a": 22.5,
+      "b": 25,
+      "from": "two residents step from a dark shore into the remembered landscape, foreground hands cradle green light",
+      "to": "the nearer figure lets one hand fall, cloak swinging as both walk toward a distant raft, shore rippling",
+      "camera": "follow over lamps at walking speed, cool halo from upper right",
+      "sound": "water",
+      "set": "An unreal luminous emerald echo of the original lake with the untouched trees and familiar ringed planet, sylvan cabins and thin mint haze, two antlered silhouettes each carrying a green lamp",
+      "k1": "K012",
+      "k2": "K013"
+    },
+    {
+      "shot": "S08",
+      "name": "wake",
+      "join": false,
+      "title": "独醒",
+      "a": 25,
+      "b": 28.5,
+      "from": "eyes nearly shut, shoulders heavy, tips of long fingers slack over lantern handle",
+      "to": "two pale eyes open, brow feathers lift, neck straightens, chest and lantern move away from chair, looking down right at switch",
+      "camera": "advance slowly through sleeping silhouettes, cool fire from lower right",
+      "sound": "breath",
+      "set": "Inside the same dark fire lodge, medium frontal view of the only broken-antler resident in his chair amid twin-antler sleepers. Same lantern and red patterned mantle",
+      "k1": "K014",
+      "k2": "K015"
+    },
+    {
+      "shot": "S09",
+      "name": "lever",
+      "join": false,
+      "title": "那只迟疑的手",
+      "a": 28.5,
+      "b": 32,
+      "from": "eyes lowered, fingertips hover two inches from upright switch, bent neck, braced wrist",
+      "to": "shoulder shifts forward, fingers curl against switch and press it down to the stop, eyes lift a fraction at the green glint",
+      "camera": "push gently right keeping face and switch sharp, green bounce from below",
+      "sound": "lever",
+      "set": "Same broken-antler owl in frontal three quarter, lantern in anatomical right hand at screen left, other long fingers extend down toward an ivory switch in a black crescent housing on screen right. Dormant green lamps in distance",
+      "k1": "K016",
+      "k2": "K017"
+    },
+    {
+      "shot": "S10",
+      "name": "escape",
+      "join": false,
+      "title": "短暂的缺口",
+      "a": 32,
+      "b": 35,
+      "from": "only a hairline of violet between leaves. Empty black sky at left, no beads yet",
+      "to": "a narrow open sector releases one separated packet of three bright mint beads in a spreading circular ripple to the left, gleam on vanes",
+      "camera": "camera follows the escaping pulse left, iris on right, violet backlight",
+      "sound": "signal",
+      "set": "Return to the identical black eclipse satellite, violet branching iris behind its partition, the same orbital scale",
+      "k1": "K018",
+      "k2": "K019"
+    },
+    {
+      "shot": "S11",
+      "name": "recall",
+      "join": false,
+      "title": "掐断",
+      "a": 35,
+      "b": 37.5,
+      "from": "one guard seizes lowered lever, head whips around, other braces against post, glow in window",
+      "to": "guard snaps lever upright and green-edged shutter closes over the bright source in the window, other guard pulls back",
+      "camera": "fast close toward wrist, mint reflected light extinguished from right",
+      "sound": "iris",
+      "set": "Same control stand and crescent switch, two twin-antler guards in red cloaks. The window directly behind the lever frames the circular satellite suspended before violet glow",
+      "k1": "K020",
+      "k2": "K021"
+    },
+    {
+      "shot": "S12",
+      "name": "door",
+      "join": false,
+      "title": "三把锁",
+      "a": 37.5,
+      "b": 40.5,
+      "from": "in the doorway the broken antler prisoner holds a glowing lantern, two guards push each leaf toward center. All three clasps still unlatched",
+      "to": "door shut on him, three clasp bars now spanning seam top to bottom, exactly three round mint seals glowing in a vertical column, hands releasing",
+      "camera": "advance down axis, turquoise edge from behind the door, no camera roll",
+      "sound": "locks",
+      "set": "Front on, oppressive corridor. ONE coffin-shaped tall dark wooden prison door in an ochre pointed stone arch, bronze triangular lintel. Three thick horizontal metal clasps stacked vertically with aligned round turquoise medallions down the center seam. Two intact-antler guards flank the door",
+      "k1": "K022",
+      "k2": "K023"
+    },
+    {
+      "shot": "S13",
+      "name": "retreat",
+      "join": false,
+      "title": "又归于梦",
+      "a": 40.5,
+      "b": 43.375,
+      "from": "last two guards lower themselves into carved chairs, heads bowed, lanterns aloft",
+      "to": "they fold long fingers around lanterns and close their eyes in turn, the empty chair stays prominent",
+      "camera": "slide left from empty chair, firelight flickers from bottom center",
+      "sound": "dream",
+      "set": "Same fire lodge seen from the empty seat, green flames and twin-antler residents facing camera across fire",
+      "k1": "K024",
+      "k2": "K025"
+    },
+    {
+      "shot": "S14",
+      "name": "bridge",
+      "join": false,
+      "title": "接收",
+      "a": 43.375,
+      "b": 47.5,
+      "from": "operator stooped over a dim receiver, three small mint beads arrive in the window from right",
+      "to": "three identical mint beads in circular echo blazing now above desk, operator whips head up and reaches across, colleague turns late",
+      "camera": "slow forward move over left shoulder to window, gold underlight violet rim",
+      "sound": "receive",
+      "set": "The Vessel command bridge looking forward, tall hexagonal window with a prominent brass Y mullion, split horseshoe instrument desk and a single suspended diamond inlay on left. Three-lens gold masked Nomai crew in teal, one operator at left of desk facing stars",
+      "k1": "K026",
+      "k2": "K027"
+    },
+    {
+      "shot": "S15",
+      "name": "jump",
+      "join": false,
+      "title": "仓促跃迁",
+      "a": 47.5,
+      "b": 51,
+      "from": "hands lower toward amber orb while both operators look ahead. Sudden movement of the lead palm drives the orb forward",
+      "to": "orb driven forward, gravity well expands into a brilliant violet rim filling Y window, crew lean back under acceleration",
+      "camera": "drive directly toward Y at increasing speed, blue reflections from front",
+      "sound": "warp",
+      "set": "Same immaculate Vessel bridge with Y window and horseshoe desk, operator forward at left, colleague behind bracing. A black circular gravity well forms exactly beyond window",
+      "k1": "K028",
+      "k2": "K029"
+    },
+    {
+      "shot": "S16",
+      "name": "wreck",
+      "join": false,
+      "title": "黑棘撕裂",
+      "a": 51,
+      "b": 54.5,
+      "from": "Vessel emerges bow first rightward, engine alive, a huge forked thorn touches underside of left hull below the Y window",
+      "to": "thorn wedged through deep V shaped wound below window on port side, dust and torn brass strips flying, engine lights go dark",
+      "camera": "track hull to right, abrupt inertia at impact, blue rim from above",
+      "sound": "break",
+      "set": "Huge ancient Nomai Vessel exterior, ivory triangular hull, swept golden ribs, split fork nose with amber Y bridge window, large circular port engine. Dense dimensional white fog and immense thorny black roots",
+      "k1": "K030",
+      "k2": "K031"
+    },
+    {
+      "shot": "S17",
+      "name": "pods",
+      "join": false,
+      "title": "三次弹射",
+      "a": 54.5,
+      "b": 57.75,
+      "from": "two pods climbing upper right, single remaining one departing the lower hatch",
+      "to": "two pods with ion trails climb together through luminous opening top right, third pod low left snags in forked dark roots and goes dim",
+      "camera": "stable wide shot, cold light in opening, keep the lower hatch and stranded third pod",
+      "sound": "pods",
+      "set": "Dense thorn fog around same ruined forked Vessel and V breach. Exactly three white bronze striped conical escape pods with round blue engine faces",
+      "k1": "K032",
+      "k2": "K033"
+    },
+    {
+      "shot": "S18",
+      "name": "homes",
+      "join": false,
+      "title": "两束光",
+      "a": 57.75,
+      "b": 60.75,
+      "from": "two white pods diverging from sky center in opposite directions, one toward each world",
+      "to": "paths divide, one pod entering each atmosphere, two distinct bright trails, mist left behind",
+      "camera": "steady wide framing, sunset glint upper left, two diverging diagonals",
+      "sound": "air",
+      "set": "Clear space beyond white thorn knot. A fractured violet crust world with a deep blue interior occupies left, a small ochre canyon world on right, both in one perspective. Two striped escape pods only",
+      "k1": "K034",
+      "k2": "K035"
+    },
+    {
+      "shot": "S19",
+      "name": "hanging",
+      "join": false,
+      "title": "倒悬城",
+      "a": 60.75,
+      "b": 64,
+      "from": "a shorter apprentice raises a guide pole toward a swinging bridge while elder plants feet",
+      "to": "bridge settles in supports, elder takes the pole and points across new illuminated homes to the apprentice",
+      "camera": "slide beneath span at slow walking speed, blue below and gold lamps left",
+      "sound": "stone",
+      "set": "Beneath the fractured violet planet crust, inverted stone terraces and hanging bridges, the embedded escape pod high on a ledge. Two different generations of robed Nomai hauling a brass span",
+      "k1": "K036",
+      "k2": "K037"
+    },
+    {
+      "shot": "S20",
+      "name": "workshop",
+      "join": false,
+      "title": "沙城工坊",
+      "a": 64,
+      "b": 67.5,
+      "from": "elder holds an engraving tool to the forehead eye, apprentice cups the chin",
+      "to": "apprentice takes the tool as elder hand withdraws, exactly three eyes carved but unlit, delicate round gold diagram above head",
+      "camera": "slowly approach dead center on head through window, amber left",
+      "sound": "chisel",
+      "set": "Ochre canyon settlement with landed striped pod and circular masonry windows. Inside the sunlit workshop an aged Nomai and smaller Nomai work on a carved warm stone three-eyed goat head on a wood pedestal",
+      "k1": "K038",
+      "k2": "K039"
+    },
+    {
+      "shot": "S21",
+      "name": "core",
+      "join": false,
+      "title": "灰烬双星计划",
+      "a": 67.5,
+      "b": 70.5,
+      "from": "a Nomai engineer braces the hourglass vertically just outside twin circular clamps",
+      "to": "clamps cradle core socket as engineer withdraws fingers, fine gold circuit threads spread to masks",
+      "camera": "move inward down axis to contact, gold from floor and cool violet from core",
+      "sound": "engine",
+      "set": "Circular black rock chamber ringed with bronze rails and precisely aligned pairs of hanging gold memory masks. Twin sand planets visible as a small moving orrery. Center socket with a metallic hourglass warp core with opposed black and white orbs under glass and two brass handles",
+      "k1": "K040",
+      "k2": "K041"
+    },
+    {
+      "shot": "S22",
+      "name": "cannon",
+      "join": false,
+      "title": "轨道探测炮",
+      "a": 70.5,
+      "b": 73.5,
+      "from": "final ring section being aligned by two small construction lights",
+      "to": "locking collar rotates, aperture opens showing a blue probe at rest ready to fire, distant sun unchanged",
+      "camera": "lateral drift to reveal bore, green underlight",
+      "sound": "ratchet",
+      "set": "Emerald ocean planet wreathed in cyclone clouds and thin satellites, in orbit a long hollow gold lattice probe launcher with twin rotating hoops and three petal fins",
+      "k1": "K042",
+      "k2": "K043"
+    },
+    {
+      "shot": "S23",
+      "name": "station",
+      "join": false,
+      "title": "太阳站没有点燃太阳",
+      "a": 73.5,
+      "b": 76.5,
+      "from": "a concentrated blue ray from the right tower meets the surface and flickers",
+      "to": "beam dwindles to nothing, tower lights fade but the sun remains identical in size and steady glow, spent mechanism retracting",
+      "camera": "slow retreat along shadowed tower, warm lower rim",
+      "sound": "fail",
+      "set": "Long gold sun station of two squat brass towers joined by a thin bridge suspended above calm orange photosphere, distinct from the cannon",
+      "k1": "K044",
+      "k2": "K045"
+    },
+    {
+      "shot": "S24",
+      "name": "comet",
+      "join": false,
+      "title": "闯入者",
+      "a": 76.5,
+      "b": 80,
+      "from": "hard frosted shell vibrates with thin frozen cracks, no station in view",
+      "to": "cracks burst outward from within the core spewing a fan of brilliant green crystalline vapor and ice fragments into the starfield",
+      "camera": "rapid withdrawal as pressurized vapor surges toward camera, cyan interior",
+      "sound": "crack",
+      "set": "Far on a separate frozen comet, an ice cavern inside a white-blue tumbling nucleus with a turquoise crystal sphere imprisoned at center. Distant small sun visible through fissure, starlit comet tail",
+      "k1": "K046",
+      "k2": "K047"
+    },
+    {
+      "shot": "S25",
+      "name": "writing",
+      "join": false,
+      "title": "没写完的那一行",
+      "a": 80,
+      "b": 83.875,
+      "from": "fingers suspending stylus against unfinished end of curl as green crystal wave approaches through town",
+      "to": "a green wave overruns the room. Write one last blue stroke, release the stylus abruptly, torso slumps out of frame as the teal and gold mask and robes collapse against the base of the wall. No gore",
+      "camera": "track falling stylus down right then hold on missing stroke, violent green from window",
+      "sound": "ghost",
+      "set": "Ochre Nomai city in same workshop, giant open stone window. Foreground Nomai writing a spiral of blue geometric strokes on stone at right, other robed figures on terrace",
+      "k1": "K048",
+      "k2": "K049"
+    },
+    {
+      "shot": "S26",
+      "name": "dust",
+      "join": false,
+      "title": "二十八万年",
+      "a": 83.875,
+      "b": 86.75,
+      "from": "a thread of green vapor vanishes, sand reaching abandoned brass nib",
+      "to": "sand pours past crumbling sill and covers nib, sunlight cuts through empty ruins onto last intact curve",
+      "camera": "continue direction down right, slowly settling, ochre shaft from left",
+      "sound": "sand",
+      "set": "The very same empty room with same broken blue spiral and dropped stylus, cracked masonry and sun-bleached dry Nomai robes full of dust",
+      "k1": "K050",
+      "k2": "K051"
+    },
+    {
+      "shot": "S27",
+      "name": "sun",
+      "join": false,
+      "title": "自然终老",
+      "a": 86.75,
+      "b": 89.75,
+      "from": "old star swollen and deep red, convection streams falling inward",
+      "to": "star collapses to a white blue core and a huge curved luminous shell expands toward twin planets",
+      "camera": "pull out slightly, blue dawn comes from right",
+      "sound": "nova",
+      "set": "Vast old red giant fills half the frame. A distant pair of tiny sand planets hangs at lower left. Clear sky without technology, white granular surface rising",
+      "k1": "K052",
+      "k2": "K053"
+    },
+    {
+      "shot": "S28",
+      "name": "masks",
+      "join": false,
+      "title": "沉睡的计划",
+      "a": 89.75,
+      "b": 93,
+      "from": "dust shakes as blue light pours down through ancient stone louvers",
+      "to": "rings spin up, pairs of mask eyes ignite gold toward the lens, spiraling light flows backward through glass hourglass",
+      "camera": "move forward on old workshop axis, violet from core",
+      "sound": "engine",
+      "set": "Same black spherical chamber now ancient and empty with twin-planet orrery. Brass handles of hourglass core locked on axis, peripheral masks and gold rails",
+      "k1": "K054",
+      "k2": "K055"
+    },
+    {
+      "shot": "S29",
+      "name": "loop",
+      "join": false,
+      "title": "重过同一片天",
+      "a": 93,
+      "b": 96.5,
+      "from": "barrel aimed upper right, slender blue probe just leaving, cloud banks curling slowly",
+      "to": "new probe high to the left of its previous trail, barrel pivoted, fine blue ballistic filaments fanning in the same sky",
+      "camera": "almost locked to planet horizon, quick recoil, emerald light from below",
+      "sound": "launch",
+      "set": "Exact same view of the double hooped gold launcher against green cyclone planet, fixed stars at the right, distant claw shaped nebula. Hairline light streaks left by a previous launch",
+      "k1": "K056",
+      "k2": "K057"
+    },
+    {
+      "shot": "S30",
+      "name": "loop",
+      "join": true,
+      "title": "另一个方向",
+      "a": 96.5,
+      "b": 100,
+      "from": "new probe high to the left of its previous trail, barrel pivoted, fine blue ballistic filaments fanning in the same sky",
+      "to": "a new trajectory extends down right past the cloud limb, the other thin blue trails recede",
+      "camera": "track the rightward trajectory with slight yaw, emerald light below",
+      "sound": "launch",
+      "set": "Same sky and same horizon. Thin earlier trails visible on either side, only one probe moving at once",
+      "k1": "K057",
+      "k2": "K058"
+    },
+    {
+      "shot": "S31",
+      "name": "target",
+      "join": false,
+      "title": "第九百三十一万八千零五十四次",
+      "a": 100,
+      "b": 103.25,
+      "from": "probe bright pinpoint drawing a fine true blue line, right side target dormant",
+      "to": "single distinct blue line locks and gold triangular markers surround far iris, halo rippling once",
+      "camera": "follow the pinpoint to right, blue light skims lens",
+      "sound": "lockon",
+      "set": "Distant indigo void, blue probe curves from lower left toward a small dark branching violet cosmic iris high right. Several faint paths dissipate past it",
+      "k1": "K059",
+      "k2": "K060"
+    },
+    {
+      "shot": "S32",
+      "name": "statue",
+      "join": false,
+      "title": "三只眼睛",
+      "a": 103.25,
+      "b": 106.5,
+      "from": "all three lids down in carved warm stone, faint glint in forehead",
+      "to": "head tips up and turns a little, exactly three eyes open and glow warm, delicate gold memory dots drifting past",
+      "camera": "push forward on head matching workshop, gold from left",
+      "sound": "pair",
+      "set": "Three-eyed stone face of the memory sculpture on timber pedestal, centered, warm observatory. Three eyes only; one in forehead",
+      "k1": "K061",
+      "k2": "K062"
+    },
+    {
+      "shot": "S33",
+      "name": "face",
+      "join": false,
+      "title": "四只眼睛",
+      "a": 106.5,
+      "b": 110,
+      "from": "four eyes half blinking down screen left in awe, blue fingertips resting against shirt",
+      "to": "all four eyes widen together and catch golden dots of light, shoulders lift, hand reaches toward lens",
+      "camera": "slow push toward eyes with warm bounce from left",
+      "sound": "breath",
+      "set": "Reverse close shot of unhelmeted Hearthian inside timber observatory, dusty orange afternoon through round window, blue freckled skin, two pairs of eyes and notched ears, coarse brown shirt with three cross fasteners",
+      "k1": "K063",
+      "k2": "K064"
+    },
+    {
+      "shot": "S34",
+      "name": "read",
+      "join": false,
+      "title": "没有收笔的螺旋",
+      "a": 110,
+      "b": 114,
+      "from": "gloved hand brings scanner to first stroke, visor turned to wall",
+      "to": "lens follows blue curl to its abrupt cutoff, gold connection lights map to a tiny three-eyed mask and orbit diagram, head tilts",
+      "camera": "slow track right along writing, daylight sliver on visor",
+      "sound": "scan",
+      "set": "Same ruined empty ochre city and broken writing spiral, now weathered. Gold-visored suited Hatchling at left examines it with a handheld timber translator with brass ring lens",
+      "k1": "K065",
+      "k2": "K066"
+    },
+    {
+      "shot": "S35",
+      "name": "chart",
+      "join": false,
+      "title": "坐标留下来",
+      "a": 114,
+      "b": 117.5,
+      "from": "glove touches small round stud at base of empty glass, visor inclined",
+      "to": "hologram probe reaches iris, gold light traces the edge of empty glass, glove transfers result onto a slate and draws it back",
+      "camera": "look over wrist, square to glass, held still for legibility, gold light left",
+      "sound": "lockon",
+      "set": "Inside ruin. The suited traveler is left in profile holding the wooden reader before three round nozzles, tiny hologram of probe and distant violet iris high right. Broad blank dark reading glass centered in front for optical insert",
+      "k1": "K067",
+      "k2": "K068"
+    },
+    {
+      "shot": "S36",
+      "name": "moon",
+      "join": false,
+      "title": "量子卫星",
+      "a": 117.5,
+      "b": 121.5,
+      "from": "visitor bends slightly and extends a carved slate with two open gloved hands. Solanum looks down",
+      "to": "Solanum's free hand reaches to the slate corner, supporting it, staff stays planted",
+      "camera": "track right slowly at belt height, pale violet light from above",
+      "sound": "stone",
+      "set": "Quantum moon, wind rippling a gray violet dust plain with tall onyx formations, smoke-veiled vortex above. Suited Hatchling on left lower than Solanum standing on right facing us, staff vertical planted at screen right in her own left hand. Stone tablet at chest height between them",
+      "k1": "K069",
+      "k2": "K070"
+    },
+    {
+      "shot": "S37",
+      "name": "question",
+      "join": false,
+      "title": "谁在看",
+      "a": 121.5,
+      "b": 125.25,
+      "from": "free forefinger indicates observer carving on tablet held by gloved hands",
+      "to": "free palm turns upward toward distant vortex, face starts to follow, visitor lifts visor",
+      "camera": "tilt up from slate to her mask, backlit silver from upper right",
+      "sound": "chisel",
+      "set": "Tighter on the same encounter, three diamond lenses and gold ring of Solanum mask. Same vertical staff screen right in her left, stone tablet below with a simple eye and tiny figure carved. Hatchling at left",
+      "k1": "K071",
+      "k2": "K072"
+    },
+    {
+      "shot": "S38",
+      "name": "look",
+      "join": false,
+      "title": "等待回答",
+      "a": 125.25,
+      "b": 129.5,
+      "from": "Hatchling has drawn tablet against padded chest with both hands and begins to look up as Solanum finishes the open palm gesture",
+      "to": "palm relaxes, both gazes high, robe and air hose drift in breeze, a quiet beat of waiting",
+      "camera": "rise above a foreground rock and ease to rest toward sky, cold rim above",
+      "sound": "air",
+      "set": "Low wide view of the two on the ash moon beneath a huge silent violet vortex behind pillars. Keep Solanum right and visitor left, same staff",
+      "k1": "K073",
+      "k2": "K074"
+    },
+    {
+      "shot": "S39",
+      "name": "enter",
+      "join": false,
+      "title": "提灯入梦",
+      "a": 129.5,
+      "b": 133,
+      "from": "white mitten settles on a dark artifact bearing a tiny green flame, shoulders forward kneeling at fire",
+      "to": "helmet lowers, green flame swells to envelop visor and materializes distant bronze lintel in green mist",
+      "camera": "push close along sightline into flame, turquoise from below",
+      "sound": "dream",
+      "set": "Warm visor of suited visitor in the same lodge of green flame with deserted seats. Reflected in the green haze is the pointed triangular arch deep below",
+      "k1": "K075",
+      "k2": "K076"
+    },
+    {
+      "shot": "S40",
+      "name": "unseal",
+      "join": false,
+      "title": "回到三锁门前",
+      "a": 133,
+      "b": 137,
+      "from": "three clasps engaged as the gloved visitor raises the green flame to their level",
+      "to": "all three seals are now dark and swung free one after the next, door leaf cracked open, amber rim on glove",
+      "camera": "advance slowly down the old axis, narrow turquoise lower left light",
+      "sound": "unlocks",
+      "set": "Identical pointed vault door and three stacked round turquoise seals in the same exact frontal framing, worn by centuries. Suited visitor lower left holds green lantern",
+      "k1": "K077",
+      "k2": "K078"
+    },
+    {
+      "shot": "S41",
+      "name": "vault",
+      "join": false,
+      "title": "门里的漫长岁月",
+      "a": 137,
+      "b": 141,
+      "from": "tall figure hunched in shadow looks warily down at arrival, visitor knees slightly bent in doorway",
+      "to": "Prisoner tilts neck forward, visitor steps in with offered open gloved hand, dim light in lantern",
+      "camera": "slow dolly through foreground jamb into the cramped room, mint light from below",
+      "sound": "wood",
+      "set": "Narrow aged timber vault under pointed arch with bronze triangle, low bench and tiny faded lake carving. One broken-antler Prisoner in red patterned shawl grips a star-spoked lantern near his waist in the right half. Smaller suited Hatchling on left",
+      "k1": "K079",
+      "k2": "K080"
+    },
+    {
+      "shot": "S42",
+      "name": "offer",
+      "join": false,
+      "title": "把一路交给他",
+      "a": 141,
+      "b": 145,
+      "from": "glove tips approach brass grip, long fingers tighten on lantern, eyes watch hands",
+      "to": "gloved hands close securely, staff sends three mint beads into a delicate projected cone between faces, first reflected gold on eyes",
+      "camera": "slide from touching hands toward face, gold glow from center left",
+      "sound": "project",
+      "set": "Chest level between two figures in same tight prison; large green fingers at right grip lantern handle, visitor at left braces gloved palms on a brass memory staff. A tiny bead of light links them",
+      "k1": "K081",
+      "k2": "K082"
+    },
+    {
+      "shot": "S43",
+      "name": "memoryship",
+      "join": false,
+      "title": "记忆中的接收",
+      "a": 145,
+      "b": 148.5,
+      "from": "the familiar three mint beads about to reach tiny operator, projector haze on knuckles",
+      "to": "operator catches light over brass desk, turning upward as halo spreads over long trembling fingers outside the diorama",
+      "camera": "track with mint pulse to right in projected space, green and gold side light",
+      "sound": "receive",
+      "set": "View past the edge of the Prisoner's long hand and lantern in dark cell. Inside a translucent cone suspended above staff, a small luminous diorama of the SAME Y-window bridge and Nomai at left. Fine floating mint and gold dust marks this as a memory",
+      "k1": "K083",
+      "k2": "K084"
+    },
+    {
+      "shot": "S44",
+      "name": "memoryline",
+      "join": false,
+      "title": "记忆中的传承",
+      "a": 148.5,
+      "b": 152,
+      "from": "younger hands about to receive the golden tool from elder, three beads suspended above",
+      "to": "tool passes, little golden probe launches over their tiny heads, motes of gold travel over the real lantern rim in foreground",
+      "camera": "move gently right at finger height, gold reflection below",
+      "sound": "chisel",
+      "set": "In this same translucent memory beam above open hands in cell, illuminated miniature Nomai workshop with three-eyed bust, two generations in robes and probe orbit high overhead. Vault wall behind in darkness",
+      "k1": "K085",
+      "k2": "K086"
+    },
+    {
+      "shot": "S45",
+      "name": "memoryhome",
+      "join": false,
+      "title": "记忆中的来路",
+      "a": 152,
+      "b": 155.5,
+      "from": "small visitor at the unfinished blue spiral with scanner angled down, doorway distant",
+      "to": "figure reaches the three dark seals and raises an orange light, familiar silhouette repeated on glowing palm, background goes dark",
+      "camera": "advance with projected figure toward center, orange meets mint rim",
+      "sound": "project",
+      "set": "In the tapering projection cone before dark carved cell wall, miniature suited visitor following a spiral trail from ruins past a warm timber hearth up to a tiny exact pointed doorway. Foreground tips of long fingers and warm lantern",
+      "k1": "K087",
+      "k2": "K088"
+    },
+    {
+      "shot": "S46",
+      "name": "answer",
+      "join": false,
+      "title": "认出那道信号",
+      "a": 155.5,
+      "b": 159.5,
+      "from": "lowered eyes narrowed toward grip, neck bent and shoulders pulled in, white knuckles under feathers, bead approaching",
+      "to": "gaze halfway up toward left, eyes widening, brow plumes lift unevenly in disbelief, fingers part a fraction on handle, chest expanding, head still moving upward",
+      "camera": "固定中近景，提灯与三角楣稳定，视线向左上，薄金光照亮眉羽",
+      "sound": "breath",
+      "set": "Intimate frontal medium close-up in that wooden vault. Only one broken-antler Prisoner centered a little right, seated, lowered head and tense feather brows, star lantern handle clamped in hand at lower center, sliver of small gold visor on far left, both antlers fully in frame, shallow focus. Three mint beads echoed in pale eyes",
+      "k1": "K089",
+      "k2": "K090"
+    },
+    {
+      "shot": "S47",
+      "name": "answer",
+      "join": true,
+      "title": "终于知道有人听见",
+      "a": 159.5,
+      "b": 163.5,
+      "from": "gaze halfway up toward left, eyes widening, brow plumes lift unevenly in disbelief, fingers part a fraction on handle, chest expanding, head still moving upward",
+      "to": "neck straightens suddenly and recoils a little with a deep inhalation, eyes fully open, lashes shining, shoulders shake and free hand rises against chest, grip loosening, brows high in wonder",
+      "camera": "从固定景别接入极轻微前移再收住，金光从左侧掠过眉羽",
+      "sound": "answer",
+      "set": "same frontal medium close view in wood cell, single Prisoner with lantern handle, visor sliver left. Reflections of mint beads spread to stars of gold and orange",
+      "k1": "K090",
+      "k2": "K091"
+    },
+    {
+      "shot": "S48",
+      "name": "stars",
+      "join": false,
+      "title": "掌心星海",
+      "a": 163.5,
+      "b": 167,
+      "from": "hands very close together sheltering the three small beads above the lantern",
+      "to": "long fingers open apart revealing entire projected star sea between two palms, light travels across skin and wooden bands",
+      "camera": "lift only a little, macro, the hands remain at opposite sides, lit by the expanding miniature star field",
+      "sound": "project",
+      "set": "Extreme detail on the same two feathered hands only. The upper hand enters from upper right, lower hand from lower left. Timber wall in soft darkness. No faces in shot. A real projection expands between the hands",
+      "k1": "K092",
+      "k2": "K093"
+    },
+    {
+      "shot": "S49",
+      "name": "release",
+      "join": false,
+      "title": "压抑后的释放",
+      "a": 167,
+      "b": 170.5,
+      "from": "breath caught, free hand reaching to chest, neck high in astonishment and eyes bright, shoulders taut",
+      "to": "shoulders collapse with a shuddering exhale, head bows to lantern, eyes squeezed closed, brow feathers fold and long free fingers press over heart, mantle falls after body",
+      "camera": "give room by slight dolly back, saturated gold falling to cool teal",
+      "sound": "sigh",
+      "set": "Return to the very same broken-antler face in tight vault, lantern securely supported by lap and one hand. Luminous watery eyes, subtle small feather beak. Shadow of tiny projection stars",
+      "k1": "K094",
+      "k2": "K095"
+    },
+    {
+      "shot": "S50",
+      "name": "palms",
+      "join": false,
+      "title": "两双手",
+      "a": 170.5,
+      "b": 174,
+      "from": "long fingertips trembling over upturned padded glove, spark field bright",
+      "to": "fingers settle gently into the open gloved palm under their own weight, stars dwindle to one warm bead, wood grain returns",
+      "camera": "descend with hand and settle, amber from palm meets teal side",
+      "sound": "touch",
+      "set": "Extreme detail only. Long fingers of one hand entering from upper right touch one padded glove entering from lower left. Miniature galaxy fades to a mote. Do not cut away to faces.",
+      "k1": "K096",
+      "k2": "K097"
+    },
+    {
+      "shot": "S51",
+      "name": "regard",
+      "join": false,
+      "title": "凝望",
+      "a": 174,
+      "b": 178,
+      "from": "feathered head still bowed recovering breath, visitor patiently inclined",
+      "to": "pale eyes rise to meet mirrored gold visor, brows soften, both nod almost imperceptibly, quiet silhouettes and one last firefly",
+      "camera": "ease backward past dark timber edges, gold reflection fades leaving mint rim",
+      "sound": "breath",
+      "set": "Close two-shot in narrow vault, visitor on left angled right, much taller Prisoner now seated on right at same eye level. Hands still joined and lantern secure on lap",
+      "k1": "K098",
+      "k2": "K099"
+    },
+    {
+      "shot": "S52",
+      "name": "giant",
+      "join": false,
+      "title": "深巨星水下",
+      "a": 178,
+      "b": 182,
+      "from": "visitor drifting down through green specks draws knees up, helmet angled to faint gold instrument",
+      "to": "boots settle on module rail, one glove catches handle, porthole glows invitingly",
+      "camera": "track down and right with bubbles going up, soft emerald overhead",
+      "sound": "water",
+      "set": "Inside a deep emerald ocean below a swirling storm planet. Giant jellyfish and curved lightning barrier far above. Suited Hatchling tethered to dark gold probe tracking module below",
+      "k1": "K100",
+      "k2": "K101"
+    },
+    {
+      "shot": "S53",
+      "name": "display",
+      "join": false,
+      "title": "终点的三组路径",
+      "a": 182,
+      "b": 185.5,
+      "from": "gloved fingers begin turning the control under panel, right edge of wrist rotates toward us",
+      "to": "glove finishes turning, eases grip and pulls back a fraction, blue pinpoint follows a clockwise arc around the rim to upper right and teal reflections roll over visor. No writing or obstructions on flat blank glass",
+      "camera": "fixed square to display for precision, warm light rises from below",
+      "sound": "lockon",
+      "set": "Front-on tracking module instrument in ocean. Match earlier dark coordinate reading glass. Wide blank flat midnight blue rectangular glass plate occupies centered middle 60 percent of picture inside gold rim, straight on, visitors visor edge at far left and glove below, green water in outer corners",
+      "k1": "K102",
+      "k2": "K103"
+    },
+    {
+      "shot": "S54",
+      "name": "reach",
+      "join": false,
+      "title": "两手握紧把柄",
+      "a": 185.5,
+      "b": 188.5,
+      "from": "the two separated hands open, palms approaching handles. Wrist angle adjusts independently",
+      "to": "both gloves close firmly on corresponding handles, thumbs oppose the fingers, elbows draw slightly inward as stops release. Hands stay in contact",
+      "camera": "first person, shift a few centimeters toward core while bracing, cool violet from center lights both palms",
+      "sound": "ratchet",
+      "set": "First-person view of the astronaut, two ochre sleeves from bottom corners ending in two thick black gloves. The glass hourglass with two upright gold handgrips is locked into the brass mount in the center. Behind it are gold masks. No other hands or people.",
+      "k1": "K104",
+      "k2": "K105"
+    },
+    {
+      "shot": "S55",
+      "name": "take",
+      "join": false,
+      "title": "取出跃迁核心",
+      "a": 188.5,
+      "b": 192,
+      "from": "both grips locked inside mittens, knees flexed and shoulders bear weight of core in open clamps",
+      "to": "core slides entirely up and out toward left at constant physical scale, visitor steps back to counterbalance, pulls it against torso with both hands. Empty pedestal, masks go dim.",
+      "camera": "track backward with load, remaining light from carried core",
+      "sound": "engine",
+      "set": "Identical hourglass with dark and white orb and brass handles in the mask chamber, same visitor left, socket at right",
+      "k1": "K106",
+      "k2": "K107"
+    },
+    {
+      "shot": "S56",
+      "name": "return",
+      "join": false,
+      "title": "重返黑棘",
+      "a": 192,
+      "b": 195.5,
+      "from": "tiny explorer floating left of breach body extended toward torn rib",
+      "to": "explorer jets into open V, legs lagging after torso, white light rakes torn brass pieces",
+      "camera": "follow through dark forked thorn foreground toward breach, cold blue above",
+      "sound": "air",
+      "set": "The same dead ivory fork Vessel with large port-side V gash below Y window and thorn penetrating it. White dimensional fog. One tiny suited traveler with bright core among the trunk-sized roots",
+      "k1": "K108",
+      "k2": "K109"
+    },
+    {
+      "shot": "S57",
+      "name": "repair",
+      "join": false,
+      "title": "填补空位",
+      "a": 195.5,
+      "b": 199,
+      "from": "torso leans in with weight over front boot, core vertical a few inches short of matching socket",
+      "to": "hourglass slides home, clamps close on it, fingers release, brass contact rings relight toward the desk",
+      "camera": "short move left following core, violet rises from contact",
+      "sound": "engine",
+      "set": "Abandoned Vessel bridge, ruined Y window and left brass diamond, dormant split horseshoe. Empty narrow cradle in center. Suited visitor holds matching opposed-orb hourglass by its two brass grips",
+      "k1": "K110",
+      "k2": "K111"
+    },
+    {
+      "shot": "S58",
+      "name": "returnbridge",
+      "join": false,
+      "title": "当初的位置",
+      "a": 199,
+      "b": 202.5,
+      "from": "operator spot at left of console still empty, visitor just rising alongside core socket",
+      "to": "visitor steps into exact old operator position on left and turns toward console, guidance globe glows alive",
+      "camera": "repeat slow move over left shoulder from reception, new amber from below",
+      "sound": "receive",
+      "set": "Exact same bridge composition centered on tall Y window, suspended diamond at left, old damage and black thorn fog beyond, empty except for one small Hearthian in gold helmet, horseshoe control desk",
+      "k1": "K112",
+      "k2": "K113"
+    },
+    {
+      "shot": "S59",
+      "name": "input",
+      "join": false,
+      "title": "三组路径输入",
+      "a": 202.5,
+      "b": 206.5,
+      "from": "gloved index on leftmost control below glass, other fingers curled securely",
+      "to": "glove has traced lower rail to the rightmost control and pressed it, warm halo runs along border, glass empty for optical insert",
+      "camera": "locked camera square to display, gold leading edge and violet back wall",
+      "sound": "keys",
+      "set": "Matching frontal close-up of Vessel console with broad empty dark flat blue glass centered occupying 60 percent of picture, fine gold rim. Three small recessed selectors on rail along lower edge below display. Thick padded glove from bottom left, old Y in background. All marks added in post",
+      "k1": "K114",
+      "k2": "K115"
+    },
+    {
+      "shot": "S60",
+      "name": "again",
+      "join": false,
+      "title": "第二次跃迁",
+      "a": 206.5,
+      "b": 209.5,
+      "from": "glove gripping the same glowing amber orb, visor lifted",
+      "to": "orb pushed forward to stop, black gravity well blooms beyond Y window, one figure leans backward with acceleration",
+      "camera": "repeat original forward rush toward Y, violet reflections from front",
+      "sound": "warp",
+      "set": "Same Y bridge and gold diamond, single suited operator left of frame standing in exact position of former Nomai, black thorn outside",
+      "k1": "K116",
+      "k2": "K117"
+    },
+    {
+      "shot": "S61",
+      "name": "arrive",
+      "join": false,
+      "title": "迟了二十八万年的抵达",
+      "a": 209.5,
+      "b": 213,
+      "from": "the last streaks of travel peeling away as the storm globe appears outside, steady hands braced",
+      "to": "globe emerges clear surrounded by great cosmic iris and violet lightning, small visitor straightens and opens both hands",
+      "camera": "float toward window easing softly, blue light above",
+      "sound": "arrival",
+      "set": "Same old scarred bridge looking through Y shaped window and raised golden rails. Single suited visitor back to us under huge glass. Violet storm planet and great branching iris beyond",
+      "k1": "K118",
+      "k2": "K119"
+    },
+    {
+      "shot": "S62",
+      "name": "gate",
+      "join": false,
+      "title": "只有一人",
+      "a": 213,
+      "b": 216.5,
+      "from": "visitor about to cross threshold, dust around one planted foot",
+      "to": "figure past lintel, reaches up and tips head, sparks climbing from the ground, iris expanding overhead",
+      "camera": "rise behind the traveler up to rock lintel, rim light violet overhead",
+      "sound": "air",
+      "set": "Indigo rock desert, immense split rock arch in foreground. Only one tiny gold-visored figure walking from lower center into the arch. Above a black cosmic vortex fringed in violet branching lightning. Planet's horizon arcs into darkness",
+      "k1": "K120",
+      "k2": "K121"
+    },
+    {
+      "shot": "S63",
+      "name": "above",
+      "join": false,
+      "title": "越过岩门",
+      "a": 216.5,
+      "b": 220,
+      "from": "foreground arch low, vortex opens directly over person, dust rising",
+      "to": "camera clears lintel, storm bends inward and one orange spark shines inside immense dark iris",
+      "camera": "soar upward over arch and into vortex without spin, violet gives way to orange",
+      "sound": "arrival",
+      "set": "Same arch seen from just higher with person almost invisible under it, great deep black Eye at zenith with flickering violet lightning and innumerable violet branches",
+      "k1": "K122",
+      "k2": "K123"
+    },
+    {
+      "shot": "S64",
+      "name": "drum",
+      "join": false,
+      "title": "第一下鼓声",
+      "a": 220,
+      "b": 222.75,
+      "from": "one hand raised in preparation and other on drum rim",
+      "to": "right hand lands on membrane as left rises for following soft stroke, wrists relax, helmet dips forward to beat",
+      "camera": "move sideways with tiny rocking body, fire uplight left",
+      "sound": "fire",
+      "set": "First person memory by an orange fire on pine logs in a void of stars, intimate angle on tiny seated traveler in red domed space helmet and padded fabric suit, both short gloved hands directly over a taut round travel drum strapped across knees, coals in foreground",
+      "k1": "K124",
+      "k2": "K125"
+    },
+    {
+      "shot": "S65",
+      "name": "banjo",
+      "join": false,
+      "title": "瑞拜克接入",
+      "a": 222.75,
+      "b": 225.625,
+      "from": "right thumb and fingertips touch strings and prepare to pluck",
+      "to": "fingers pluck a rising figure while left changes chord along frets, shoulders lean into the groove",
+      "camera": "track from banjo head to helmet, fire from lower right",
+      "sound": "fire",
+      "set": "Same memory clearing. Broad seated traveler in patched canvas suit with yellow-black helmet, round white banjo on lap, left hand wrapped around fretboard and other hand next to bridge, low fire",
+      "k1": "K126",
+      "k2": "K127"
+    },
+    {
+      "shot": "S66",
+      "name": "flute",
+      "join": false,
+      "title": "加布罗换气",
+      "a": 225.625,
+      "b": 228.5,
+      "from": "flute lifted to lower lip as shoulders inhale",
+      "to": "head tips, fingers alternately cover tone holes and shoulders subside on exhale",
+      "camera": "drift right across fire edge, warm left rim",
+      "sound": "fire",
+      "set": "Seated blue Hearthian with relaxed shoulders in green padded gear, open helmet, long dark transverse flute supported across lip by both gloved hands, same starlit camp",
+      "k1": "K128",
+      "k2": "K129"
+    },
+    {
+      "shot": "S67",
+      "name": "reed",
+      "join": false,
+      "title": "费尔德斯巴",
+      "a": 228.5,
+      "b": 231.25,
+      "from": "hands cupped loosely around harmonica as player leans into breath",
+      "to": "player rocks across instrument, fingers uncup a fraction, harmonica stays against lips, glancing to neighbor",
+      "camera": "short focus shift from sparks to hands, amber underlight",
+      "sound": "fire",
+      "set": "Close on one blue four-eyed musician with orange open helmet, holding a small rectangular harmonica to lips. Other players outside frame.",
+      "k1": "K130",
+      "k2": "K131"
+    },
+    {
+      "shot": "S68",
+      "name": "whistle",
+      "join": false,
+      "title": "埃斯科",
+      "a": 231.25,
+      "b": 234,
+      "from": "eyes glance at neighbor, chin lifts and mouth purses to whistle",
+      "to": "gentle cheeks relax then form next whistle as one hand taps the knee",
+      "camera": "small rise toward face, fire underlight right",
+      "sound": "fire",
+      "set": "Older small blue freckled four-eyed Hearthian in a soft cap and faded brown vest seated at same fire, ears notched, hands folded on knees",
+      "k1": "K132",
+      "k2": "K133"
+    },
+    {
+      "shot": "S69",
+      "name": "piano",
+      "join": false,
+      "title": "所莱内姆加入",
+      "a": 234,
+      "b": 236.83333333333334,
+      "from": "a free hand reaches down to ivory keys, shoulders round",
+      "to": "fingers depress a soft chord, three lenses tip toward neighbors as other hand lands on adjacent key",
+      "camera": "slow track along keys from left, gold underlight",
+      "sound": "fire",
+      "set": "Same camp, Solanum in three diamond mask seated facing viewer, staff propped at her left on screen right beside a low ancient stone keyboard of glowing chimes",
+      "k1": "K134",
+      "k2": "K135"
+    },
+    {
+      "shot": "S70",
+      "name": "bow",
+      "join": false,
+      "title": "幽禁者加入",
+      "a": 236.83333333333334,
+      "b": 240,
+      "from": "bow hair contacts strings near heel, torso yielding forward, eyes down",
+      "to": "arm draws bow steadily to tip, curved fingers shift on neck, head lifts toward others",
+      "camera": "small lateral slide with bow, orange from left and green lantern on ground",
+      "sound": "fire",
+      "set": "Same clearing. Seated broken-antler Prisoner with red patterned shawl facing camera, slim dark wooden vertical string instrument braced between knees, one hand on neck, other holds bow at frog crossing strings",
+      "k1": "K136",
+      "k2": "K137"
+    },
+    {
+      "shot": "S71",
+      "name": "circle",
+      "join": false,
+      "title": "七人合奏",
+      "a": 240,
+      "b": 244,
+      "from": "all seven already playing, the bow moving inward, drum hand high, seated silhouettes well separated",
+      "to": "bow goes outward, hand meets drum, heads glance toward each other, sparks start to spiral between seated musicians",
+      "camera": "very slow backward drift from center of circle at human eye height. Warm firelight bounces off every instrument",
+      "sound": "fire",
+      "set": "First-person wide view across fire in memory. Exactly seven separate seated players in one open horseshoe around small orange flames. Left to right red-helmet drummer, big yellow-helmet banjo, blue green-suited flute, blue orange-suited harmonica, old blue whistler, gold-mask Solanum playing stone keys, one broken-antler Prisoner bowing upright strings at right. Space between players. Midnight pine clearing, teal lantern, warm fire, stars",
+      "k1": "K138",
+      "k2": "K139"
+    },
+    {
+      "shot": "S72",
+      "name": "duet",
+      "join": false,
+      "title": "眼神",
+      "a": 244,
+      "b": 248,
+      "from": "short bow returning with elbow folding, Solanum's right hand held over keys",
+      "to": "bow reverses, both meet gaze at edge of plume, Solanum presses next chord and lamp glows",
+      "camera": "slide left behind orange embers, teal side and orange key",
+      "sound": "fire",
+      "set": "Same memory tighter on two seated guests at right side of fire circle. Gold masked keyboard player on left, broken-antler player on right with vertical fiddle between knees",
+      "k1": "K140",
+      "k2": "K141"
+    },
+    {
+      "shot": "S73",
+      "name": "friends",
+      "join": false,
+      "title": "节拍",
+      "a": 248,
+      "b": 252,
+      "from": "banjo player's hand begins downward roll, drum fingers lifting, flutist inhaling",
+      "to": "banjo hand rebounds, drummer alternates hand and flutist tilts toward the banjo with lips still at flute",
+      "camera": "slide right slowly following exchanged look, low orange",
+      "sound": "fire",
+      "set": "Same memory, seated red-helmet drum, big banjo and relaxed green flute players shoulder to shoulder seen over low coals",
+      "k1": "K142",
+      "k2": "K143"
+    },
+    {
+      "shot": "S74",
+      "name": "wide",
+      "join": false,
+      "title": "最后一次回应",
+      "a": 252,
+      "b": 256,
+      "from": "music swelling, seven separate figures changing bowing and finger positions around central fire",
+      "to": "fire grows, bow lifts slightly after chord and returns, stream of turquoise and amber sparks converges toward sky",
+      "camera": "slow dolly backward already underway, green and orange reflections from fire",
+      "sound": "fire",
+      "set": "Same seven seated musicians with same positions and instruments around the fire in a small clearing, penumbra of pine trunks, overhead constellations flare. An observer's point of view, no eighth person",
+      "k1": "K144",
+      "k2": "K145"
+    },
+    {
+      "shot": "S75",
+      "name": "wide",
+      "join": true,
+      "title": "拉远",
+      "a": 256,
+      "b": 260.25,
+      "from": "fire grows, bow lifts slightly after chord and returns, stream of turquoise and amber sparks converges toward sky",
+      "to": "the seven players much smaller with orange fire still visible beneath a broad glowing stream of stars and hanging pine branches",
+      "camera": "continue retreat through pines and rise a little, fire below and dark indigo rim",
+      "sound": "fire",
+      "set": "Same clearing now smaller, same seven silhouettes playing continuously and tiny sparks spiraling into rough arms of a galaxy high over the fire",
+      "k1": "K145",
+      "k2": "K146"
+    },
+    {
+      "shot": "S76",
+      "name": "ember",
+      "join": false,
+      "title": "火星成星群",
+      "a": 260.25,
+      "b": 264.75,
+      "from": "small campfire is brightest point far beneath rising sparks",
+      "to": "sparks drawn toward one pearl of light surrounded by spiral stellar dust, camp reduced to an amber pinprick",
+      "camera": "drift upward amidst slowly accelerating embers, warm key centered",
+      "sound": "spark",
+      "set": "Extremely wide overhead from same retreat, faint forest island containing tiny arc of musicians. Nearer orange embers mix with mint and gold lights. Dark sky swept diagonally by swirling stardust",
+      "k1": "K147",
+      "k2": "K148"
+    },
+    {
+      "shot": "S77",
+      "name": "born",
+      "join": false,
+      "title": "第一束光",
+      "a": 264.75,
+      "b": 268.5,
+      "from": "macro view inside the incandescent pearl, cinders flying inward, near black edges framing the compressed molten center",
+      "to": "first golden light erupts in a thin expanding sphere of thousands of stars, dark corners retained and fine rays escaping",
+      "camera": "back away as the newborn wave expands, radiant center",
+      "sound": "nova",
+      "set": "Cosmic scale empty midnight sky strewn with warm scattering grains, single pearl centered at confluence of mint, purple and amber tendrils",
+      "k1": "K149",
+      "k2": "K150"
+    },
+    {
+      "shot": "S78",
+      "name": "galaxy",
+      "join": false,
+      "title": "新的星海",
+      "a": 268.5,
+      "b": 272.5,
+      "from": "orange filaments still streaming out in slender arms",
+      "to": "stars ignite along expanding gold arm one after another, luminous dust coalesces to planets at right",
+      "camera": "slow rising drift across dense right edge, low amber glow",
+      "sound": "spark",
+      "set": "Single new spiral galaxy formed of those fine stars, seen obliquely above indigo dust. Thin gold shock ring crosses a family of newborn suns. Dark clear negative space at left",
+      "k1": "K151",
+      "k2": "K152"
+    },
+    {
+      "shot": "S79",
+      "name": "dawn",
+      "join": false,
+      "title": "另一片天",
+      "a": 272.5,
+      "b": 276.5,
+      "from": "distant first sun just touches serrated horizon, faint ripples on water",
+      "to": "gold rays reach shore and run across pine tops, one crimson firefly drifts into view and settles above the lake",
+      "camera": "very slow approach to water at original lake angle, bright from right",
+      "sound": "water",
+      "set": "A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits",
+      "k1": "K153",
+      "k2": "K154"
+    },
+    {
+      "shot": "S80",
+      "name": "dawn",
+      "join": true,
+      "title": "回应",
+      "a": 276.5,
+      "b": 280,
+      "from": "gold rays reach shore and run across pine tops, one crimson firefly drifts into view and settles above the lake",
+      "to": "one last mote touches the reflection, sending three concentric small golden ripples into the dawn, filaments of sunlight illuminate mist still moving",
+      "camera": "continue near water and ease to rest on widening ripples, gold from right",
+      "sound": "water",
+      "set": "Same wide valley and new ringed world reflected in the lake, several soft golden motes near water",
+      "k1": "K154",
+      "k2": "K155"
+    }
+  ]
+}

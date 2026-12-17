@@ -1,0 +1,20 @@
+{
+  "id": "S43v01_1",
+  "shot": "S43",
+  "seed": 93223550,
+  "raw": "Runs/tela-20261217-025341-kg7erhe9/shot-01-v01-s93223550.mp4",
+  "six": "Runs/tela-20261217-025341-kg7erhe9/shot-01-v01-s93223550.jpg",
+  "run": "Runs/tela-20261217-025341-kg7erhe9/run.json",
+  "request": 553.826,
+  "startup": 198.455,
+  "trim": 1.179,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.239,
+  "max_change": 2.608,
+  "frame_min": 32.264,
+  "pan95": 1.38
+}

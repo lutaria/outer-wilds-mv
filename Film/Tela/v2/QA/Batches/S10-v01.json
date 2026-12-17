@@ -1,0 +1,36 @@
+{
+  "shot": "S10",
+  "revision": 1,
+  "command": [
+    "python3",
+    "/home/kurisu/.codex/skills/tela-video/scripts/render.py",
+    "--ref",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K018.png",
+    "--ref",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K019.png",
+    "--prompt-file",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K018-K019.txt",
+    "--out",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs",
+    "--count",
+    "2",
+    "--seed",
+    "93190550"
+  ],
+  "start": "2026-12-16T03:00:49.465004+08:00",
+  "finish": "2026-12-16T03:13:41.691118+08:00",
+  "run": "Runs/tela-S10-recovered-tv-lbt387i7/run.json",
+  "seeds": [
+    93190550
+  ],
+  "start_s": 214.651,
+  "request_s": [
+    608.147
+  ],
+  "trim_s": [
+    1.098
+  ],
+  "total_s": 823.8969999999999,
+  "partial": true,
+  "note": "Terminal status 143. Kept original guarded job and copied its completed results after service exit."
+}

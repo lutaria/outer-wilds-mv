@@ -1,0 +1,20 @@
+{
+  "id": "S68v01_2",
+  "shot": "S68",
+  "seed": 93248551,
+  "raw": "Runs/tela-20261217-104117-pp0vrov9/shot-01-v02-s93248551.mp4",
+  "six": "Runs/tela-20261217-104117-pp0vrov9/shot-01-v02-s93248551.jpg",
+  "run": "Runs/tela-20261217-104117-pp0vrov9/run.json",
+  "request": 497.723,
+  "startup": 210.634,
+  "trim": 1.206,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.435,
+  "max_change": 4.904,
+  "frame_min": 30.288,
+  "pan95": 2.94
+}

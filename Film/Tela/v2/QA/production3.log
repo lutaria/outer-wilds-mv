@@ -1,0 +1,21 @@
+2026-12-16T02:46:49+08:00 S09 Waiting for headroom {'ram': 13.7785, 'commit': 9.2065, 'volume': 9.3955, 'blender': 0.0, 'tela': 0, 'e_free': 293.86}
+2026-12-16T02:47:47+08:00 S09 Waiting for headroom {'ram': 13.8125, 'commit': 9.2515, 'volume': 9.3951, 'blender': 0.0, 'tela': 0, 'e_free': 293.86}
+START S09-v02 2026-12-16T02:48:44.022896+08:00
+WSL job tv-5c7gt11x. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-5c7gt11x.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.7244, 10.368, 9.395]
+Launched tela-bench-tv-5c7gt11x.service at 2026-12-15T18:48:50.1952576Z
+sfumato tela 0.5.20 (abi v5), ready in 215.504 s
+Rendering shot-01-v01-s93189560.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93189560.mp4 in 494.49 s, cache_hit=False
+Minimum host free GiB [10.5676, 4.4836, 9.3937]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261216-025948-1c8k906o
+2026-12-16T02:59:48+08:00 S09 verified batch complete
+2026-12-16T02:59:53+08:00 S10 Waiting for headroom {'ram': 12.103, 'commit': 7.4844, 'volume': 9.3938, 'blender': 0.0, 'tela': 0, 'e_free': 293.86}
+START S10-v01 2026-12-16T03:00:49.465004+08:00
+WSL job tv-lbt387i7. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-lbt387i7.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.399, 10.0396, 9.3937]
+Launched tela-bench-tv-lbt387i7.service at 2026-12-15T19:00:57.3927170Z
+sfumato tela 0.5.20 (abi v5), ready in 214.651 s
+Rendering shot-01-v01-s93190550.mp4

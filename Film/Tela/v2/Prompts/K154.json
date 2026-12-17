@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: identity-preserve. Edit image 1 to show the next distinct moment of one continuous shot. Preserve camera side, sets, wardrobe, identities, and count. Replace the previous pose and motion state as specified, do not return the unchanged image. Reference 1 — exact edit target, advance this existing shot. Reference 2 — star distribution and orientation only. Setting: A new pristine valley of strange faceted stone pillars and silver forest beside a tranquil lake, twin tiny moons and an emerging ringed world at upper right, distant spiral galaxy, empty sky at left for credits. Depict this precise instant: gold rays reach shore and run across pine tops, one crimson firefly drifts into view and settles above the lake. Cinematography: very slow approach to water at original lake angle, bright from right. No characters, no telescope.",
+  "referenced_image_paths": [
+    "Keyframes/K153.png",
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: compositing. Important NEW CAMERA. Use the empty room in image 1, exact glass hourglass and brass grips shown. A pure FIRST PERSON POV shot from the eyes of the small astronaut. Image 2 is solely the reference for ochre sleeves and thick black cream gloves. We only see two forearms coming from bottom corners. No astronaut heads, no bodies. Left gloved palm open and hovering to left of left handle, right gloved palm open hovering beside right handle. Central intact purple hourglass of power locked upright in two brass fork clamps. The two arms are physically connected to the viewer, straight toward the handles from below. Nobody else. Symmetrical 35mm first person view.",
+  "referenced_image_paths": [
+    "Keyframes/K055.png",
+    "../../../Reference/Tela/HatchlingSuit.png"
+  ],
+  "transparent_background": false
+}

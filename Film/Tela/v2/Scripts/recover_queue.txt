@@ -1,0 +1,18 @@
+  # A rejected preflight performed no work. If availability changed during
+  # the launch, defer the same batch and require full checks again. Never
+  # automatically restart a killed worker, a partial take or a monitor error.
+  logfile=Q/'Batches'/(shot+'-v%02d.txt'%args.revision)
+  while True:
+   mark=logfile.stat().st_size if logfile.exists() else 0
+   ret=sp.call(cmd)
+   if not ret:break
+   if not logfile.exists():sys.exit(ret)
+   with logfile.open('rb') as src:
+    src.seek(mark);attempt=src.read().decode(errors='replace')
+   if 'Launched ' in attempt or 'Rendering ' in attempt or 'STOP headroom too low to start' not in attempt:sys.exit(ret)
+   with open(Q/'guard.log','a') as f: print(stamp(),shot,'no worker launched: waiting after failed preflight',attempt[-320:],file=f)
+   while True:
+    time.sleep(90)
+    ok,vals=free()
+    with open(Q/'guard.log','a') as f: print(stamp(),shot,'recheck',json.dumps(vals),file=f)
+    if ok:break

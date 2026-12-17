@@ -1,0 +1,20 @@
+{
+  "id": "S08v01_2",
+  "shot": "S08",
+  "seed": 93188551,
+  "raw": "Runs/tela-20261215-231734-4dipetco/shot-01-v02-s93188551.mp4",
+  "six": "Runs/tela-20261215-231734-4dipetco/shot-01-v02-s93188551.jpg",
+  "run": "Runs/tela-20261215-231734-4dipetco/run.json",
+  "request": 507.978,
+  "startup": 215.877,
+  "trim": 1.337,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.481,
+  "max_change": 3.454,
+  "frame_min": 26.57,
+  "pan95": 1.27
+}

@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (screen), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — star distribution and orientation only. Setting: Return to the identical black eclipse satellite, violet branching iris behind its partition, the same orbital scale. Depict this precise instant: a very fine wedge of violet appears between bronze shutter leaves. Cinematography: camera follows the escaping pulse left, iris on right, violet backlight. Critical initial state: at this instant the screen has only JUST started to open. There are NO BEADS in space, NO GREEN BEAM OR OUTBOUND LIGHT TRAILS at all. Across the disk is only a tiny thin violet hairline opening. Bare starfield. Wait before the pulse is released.",
+  "referenced_image_paths": [
+    "Keyframes/K009.png",
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "S42v01_2",
+  "shot": "S42",
+  "seed": 93222551,
+  "raw": "Runs/tela-20261217-023306-xuo1e40r/shot-01-v02-s93222551.mp4",
+  "six": "Runs/tela-20261217-023306-xuo1e40r/shot-01-v02-s93222551.jpg",
+  "run": "Runs/tela-20261217-023306-xuo1e40r/run.json",
+  "request": 466.691,
+  "startup": 198.92,
+  "trim": 1.237,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 3.589,
+  "max_change": 5.835,
+  "frame_min": 26.726,
+  "pan95": 1.65
+}

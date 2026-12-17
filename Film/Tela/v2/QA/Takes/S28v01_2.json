@@ -1,0 +1,20 @@
+{
+  "id": "S28v01_2",
+  "shot": "S28",
+  "seed": 93208551,
+  "raw": "Runs/tela-20261216-110852-kyk2vatm/shot-01-v02-s93208551.mp4",
+  "six": "Runs/tela-20261216-110852-kyk2vatm/shot-01-v02-s93208551.jpg",
+  "run": "Runs/tela-20261216-110852-kyk2vatm/run.json",
+  "request": 509.233,
+  "startup": 217.369,
+  "trim": 1.401,
+  "cached": true,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 4.274,
+  "max_change": 7.259,
+  "frame_min": 28.929,
+  "pan95": 0.67
+}

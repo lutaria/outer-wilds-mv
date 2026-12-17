@@ -1,0 +1,11 @@
+2026-12-17T16:21:06,132481643+08:00
+{'batches': 89, 'selected': 80, 'takes': 174, 'shots': 80, 'bootstrap_s': 18876.885, 'generation_s': 95026.643, 'trim_s': 222.466, 'cached': 85, 'first_mean_s': 592.0413707865168, 'cached_mean_s': 498.05836470588235, 'warnings': []}
+Motion-review.mp4 delta range 0.0 frames 6720 dark [] dup 0 dup out of cadence [] flash [] abrupt [] 5 medians {'0': 1.8276, '1': 1.8687, '2': 1.85, '3': 1.8593, '4': 1.8651}
+/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/QA/Frames-Motion-review 320 62
+decoded QA/Motion-review.mp4 13440000 13440000
+maximum absolute sample error 0 minimum correlation 0.9994871616363525
+2026-12-17T16:21:39,103928713+08:00
+played Motion-review.mp4 full wall 280.4
+2026-12-17T16:25:54,184687471+08:00
+played Motion-review.mp4 silent wall 280.4
+2026-12-17T16:30:11,915611262+08:00

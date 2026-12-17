@@ -1,0 +1,20 @@
+{
+  "id": "S52v01_1",
+  "shot": "S52",
+  "seed": 93232550,
+  "raw": "Runs/tela-20261217-052425-u0wf3515/shot-01-v01-s93232550.mp4",
+  "six": "Runs/tela-20261217-052425-u0wf3515/shot-01-v01-s93232550.jpg",
+  "run": "Runs/tela-20261217-052425-u0wf3515/run.json",
+  "request": 571.68,
+  "startup": 202.929,
+  "trim": 1.227,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 1.5,
+  "max_change": 2.46,
+  "frame_min": 25.871,
+  "pan95": 1.05
+}

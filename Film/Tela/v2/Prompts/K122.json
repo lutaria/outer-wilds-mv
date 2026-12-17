@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — approved continuity reference (gate), repeat the architecture, colors and shapes relevant to this shot but apply the new framing and subject. Reference 2 — star distribution and orientation only. Setting: Same arch seen from just higher with person almost invisible under it, great deep black Eye at zenith with flickering violet lightning and innumerable violet branches. Depict this precise instant: foreground arch low, vortex opens directly over person, dust rising. Cinematography: soar upward over arch and into vortex without spin, violet gives way to orange.",
+  "referenced_image_paths": [
+    "Keyframes/K121.png",
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

@@ -1,0 +1,37 @@
+{
+  "shot": "S08",
+  "revision": 1,
+  "command": [
+    "python3",
+    "/home/kurisu/.codex/skills/tela-video/scripts/render.py",
+    "--ref",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K014.png",
+    "--ref",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Keyframes/K015.png",
+    "--prompt-file",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Prompts/K014-K015.txt",
+    "--out",
+    "/home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs",
+    "--count",
+    "2",
+    "--seed",
+    "93188550"
+  ],
+  "start": "2026-12-15T22:56:51.986610+08:00",
+  "finish": "2026-12-15T23:17:34.542999+08:00",
+  "run": "Runs/tela-20261215-231734-4dipetco/run.json",
+  "seeds": [
+    93188550,
+    93188551
+  ],
+  "start_s": 215.877,
+  "request_s": [
+    602.779,
+    507.978
+  ],
+  "trim_s": [
+    1.312,
+    1.337
+  ],
+  "total_s": 1331.75
+}

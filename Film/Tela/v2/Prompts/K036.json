@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — Nomai proportions and costume only, gold halo-shaped mask with three diamond lenses, shoulder hose, backpack and green robe. Setting: Beneath the fractured violet planet crust, inverted stone terraces and hanging bridges, the embedded escape pod high on a ledge. Two different generations of robed Nomai hauling a brass span. Depict this precise instant: a shorter apprentice raises a guide pole toward a swinging bridge while elder plants feet. Cinematography: slide beneath span at slow walking speed, blue below and gold lamps left.",
+  "referenced_image_paths": [
+    "../../../Reference/Tela/Nomai.png"
+  ],
+  "transparent_background": false
+}

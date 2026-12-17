@@ -1,0 +1,8 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. First-person memory from the fire looking at a single SEATED musician. Reference 1 only for lighting, fire and camp aesthetic. Replace keyboard player ENTIRELY with the one figure from Image 2 only. No keys. This is the broken antlered alien with long owl neck, right antler broken on IMAGE LEFT, full antler on IMAGE RIGHT. Same red mantle and pale eyes. Playing a vertical slim dark wooden bowed string instrument upright between knees, one long-fingered hand supporting neck and the other draws a wooden bow across strings. Warm campfire and faint green lamp beside the log. Instrument and both hand contacts visible. Keep FULL antlers inside frame with large 15% clear dark starlit area above and around.",
+  "referenced_image_paths": [
+    "Keyframes/K135.png",
+    "../../../Reference/Tela/Prisoner.png"
+  ],
+  "transparent_background": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "S25v01_1",
+  "shot": "S25",
+  "seed": 93205550,
+  "raw": "Runs/tela-20261216-100142-ameqdesv/shot-01-v01-s93205550.mp4",
+  "six": "Runs/tela-20261216-100142-ameqdesv/shot-01-v01-s93205550.jpg",
+  "run": "Runs/tela-20261216-100142-ameqdesv/run.json",
+  "request": 610.411,
+  "startup": 216.87,
+  "trim": 1.458,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 2.895,
+  "max_change": 10.147,
+  "frame_min": 48.881,
+  "pan95": 5.35
+}

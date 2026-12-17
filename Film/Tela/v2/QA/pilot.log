@@ -1,0 +1,19 @@
+START S46-v01 2026-12-15T17:49:38.291157+08:00
+WSL job tv-oqa9yu_o. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-oqa9yu_o.host.csv
+Preflight minimum available RAM, commit, C: GiB [14.7345, 10.156, 10.0601]
+Launched tela-bench-tv-oqa9yu_o.service at 2026-12-15T09:49:48.3416306Z
+sfumato tela 0.5.20 (abi v5), ready in 213.776 s
+Rendering shot-01-v01-s93226550.mp4
+Decoder memory allowance enabled
+Verified shot-01-v01-s93226550.mp4 in 599.93 s, cache_hit=False
+Rendering shot-01-v02-s93226551.mp4
+Verified shot-01-v02-s93226551.mp4 in 504.37 s, cache_hit=True
+Minimum host free GiB [10.8265, 4.4929, 10.0599]
+Job return code 0
+Output directory: /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/Runs/tela-20261215-181025-02ppu6j6
+START S47-v01 2026-12-15T18:10:25.679686+08:00
+WSL job tv-_iogxako. Host log: /mnt/e/H3-Local/Tela-WSL/logs/tv-_iogxako.host.csv
+Preflight minimum available RAM, commit, C: GiB [11.9399, 7.0941, 10.0609]
+STOP headroom too low to start
+Minimum host free GiB [11.9399, 7.0941, 10.0609]
+stopped by renderer, inspect /home/kurisu/repo/video_generation/outer-wilds-mv/Film/Tela/after-signal-1215-solo/QA/Batches/S47-v01.txt

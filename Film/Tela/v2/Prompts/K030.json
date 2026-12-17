@@ -1,0 +1,7 @@
+{
+  "prompt": "Single wide 16:9 cinematic still, 1536x864 or 2048x1152, full bleed, no border. A polished handcrafted low-poly MMD animated film, faceted sculpted forms, crisp material boundaries and tactile hand-painted textures, characteristic silhouettes exactly from the supplied reference art, cinematic negative space, rich shadow detail, subtle volume shafts, restrained rim light and floating particles. Moody light with deep Prussian blue blacks, muted reds and aged brass. Keep crucial anatomy and objects comfortably inside 88% action-safe area. A single scene without text, logos, annotations, interface, comic layout, panels, montage, reference sheets or watermarks. Avoid live action, painterly strokes, oversaturation or heavy bloom. Use case: stylized-concept. Single cinematic film frame. Establish spatial relationships clearly. Reference 1 — star distribution and orientation only. Setting: Huge ancient Nomai Vessel exterior, ivory triangular hull, swept golden ribs, split fork nose with amber Y bridge window, large circular port engine. Dense dimensional white fog and immense thorny black roots. Depict this precise instant: Vessel emerges bow first rightward, engine alive, a huge forked thorn touches underside of left hull below the Y window. Cinematography: track hull to right, abrupt inertia at impact, blue rim from above.",
+  "referenced_image_paths": [
+    "../../../Preview/sky.jpg"
+  ],
+  "transparent_background": false
+}

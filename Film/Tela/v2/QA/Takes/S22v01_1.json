@@ -1,0 +1,20 @@
+{
+  "id": "S22v01_1",
+  "shot": "S22",
+  "seed": 93202550,
+  "raw": "Runs/tela-20261216-085324-cl3qjd_6/shot-01-v01-s93202550.mp4",
+  "six": "Runs/tela-20261216-085324-cl3qjd_6/shot-01-v01-s93202550.jpg",
+  "run": "Runs/tela-20261216-085324-cl3qjd_6/run.json",
+  "request": 607.852,
+  "startup": 215.672,
+  "trim": 1.417,
+  "cached": false,
+  "duplicate": [],
+  "black": [],
+  "light_jump": [],
+  "cuts": [],
+  "median_change": 3.016,
+  "max_change": 5.247,
+  "frame_min": 33.1,
+  "pan95": 3.14
+}
